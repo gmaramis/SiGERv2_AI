@@ -1,0 +1,13 @@
+<?php
+
+namespace App\Filament\Pages;
+
+use Filament\Pages\Page;
+
+class Calendar extends Page
+{
+    protected static ?string $navigationIcon = 'heroicon-s-calendar';
+    protected static string $view = 'filament.pages.calendar';
+    protected static ?string $navigationLabel = 'Kalender Rencana Harian';
+    protected static ?string $navigationGroup = 'Rencana Harian';
+}
