@@ -19,7 +19,7 @@ class ListAttendancePbs extends ListRecords
     protected function getHeaderActions(): array
     {
         return [
-            Actions\Action::make('Ketidakhadiran')
+            Actions\Action::make('Ketidak hadiran')
                 // ->color('success')
                 ->slideOver()
                 ->action(function ($data) {

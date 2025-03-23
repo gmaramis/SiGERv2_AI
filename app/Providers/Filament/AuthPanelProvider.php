@@ -39,7 +39,7 @@ class AuthPanelProvider extends PanelProvider
             ->id('auth')
             ->login()
             ->colors([
-                'primary' => Color::Orange,
+                'primary' => Color::Slate,
             ])
             ->topbar(true)
             ->font('Poppins')
@@ -66,22 +66,22 @@ class AuthPanelProvider extends PanelProvider
                     // ->shouldShowDeleteAccountForm(false)
                     ->setIcon('heroicon-o-user')
                     ->shouldShowSanctumTokens(),
-                FilamentBackgroundsPlugin::make()
-                    ->imageProvider(
-                        MyImages::make()
-                            ->directory('images/backgrounds')
-                    ),
+                // FilamentBackgroundsPlugin::make()
+                //     ->imageProvider(
+                //         MyImages::make()
+                //             ->directory('images/backgrounds')
+                //     ),
                 FilamentShieldPlugin::make(),
                 FilamentFullCalendarPlugin::make()
                     ->timezone('Asia/Makassar')
                     ->locale('id'),
                 FilamentApexChartsPlugin::make(),
                 // FilamentSpatieLaravelHealthPlugin::make(),
-                FilamentGeneralSettingsPlugin::make()
-                    ->setIcon('heroicon-o-cog')
-                    ->setNavigationGroup('Settings')
-                    ->setTitle('General Settings')
-                    ->setNavigationLabel('General Settings'),
+                // FilamentGeneralSettingsPlugin::make()
+                //     ->setIcon('heroicon-o-cog')
+                //     ->setNavigationGroup('Settings')
+                //     ->setTitle('General Settings')
+                //     ->setNavigationLabel('General Settings'),
             ])
             ->userMenuItems([
                 'profile' => MenuItem::make()
