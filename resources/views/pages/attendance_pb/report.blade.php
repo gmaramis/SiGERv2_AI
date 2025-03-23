@@ -74,25 +74,20 @@
     <p>&nbsp;</p>
     <div class="text-center">
         <div class="text-lg text-bold">LAPORAN REKAP DATA ABSENSI PENDATANG BARU</div>
-        <div class="text-lg">{{ $tanggal != '' ? $tanggal : '' }} {{ $tanggal_akhir != '' ? $tanggal_akhir : '' }} </div>
+        <div class="text-lg text-bold">{{ strtoupper($attendance_type->name ?? null) }}</div>
+        <div class="text-lg">{{ $tanggal != '' ? \Carbon\Carbon::parse($tanggal)->format('d M Y') : '' }} s/d {{ $tanggal_akhir != '' ? \Carbon\Carbon::parse($tanggal_akhir)->format('d M Y') : '' }} </div>
     </div><br />
 
     <table class="noborder">
     <tr style="border-top: 1px solid; border-bottom: 1px solid;">
         <th>No</th>
-        <th>Member</th>
-        <th>Type</th>
-        {{-- <th>Status</th> --}}
-        <th>Date</th>
-        <th>Time</th>
+        <th>Nama</th>
+        <th>Jam</th>
     </tr>
     @foreach($items as $i => $item)
     <tr>
-        <td style="width: 5%">{{ ++$i; }}</td>
+        <td style="width: 5%">{{ ++$i }}</td>
         <td>{{ $item->nama_lengkap ?? null }}</td>
-        <td>{{ $item->name ?? null }}</td>
-        {{-- <td>{{ $item->status ?? null }}</td> --}}
-        <td>{{ $item->attendance_date ?? null }}</td>
         <td>{{ $item->attendance_time ?? null }}</td>
     </tr>
     @endforeach
