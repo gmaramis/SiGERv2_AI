@@ -82,13 +82,15 @@
     <tr style="border-top: 1px solid; border-bottom: 1px solid;">
         <th>No</th>
         <th>Nama</th>
+        <th>T.I.M.E</th>
         <th>Jumlah<br />Ketidak hadiran</th>
     </tr>
     @foreach($items as $i => $item)
     <tr>
         <td style="width: 5%">{{ ++$i }}</td>
         <td>{{ $item->nama ?? null }}</td>
-        <td>{{ $item->absence_count }}</td>
+        <td>{{ $item->time->nama_time ?? null }}</td>
+        <td>{{ $item->absence_count }} minggu</td>
     </tr>
     @endforeach
     </table>

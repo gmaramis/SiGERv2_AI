@@ -90,7 +90,7 @@
         <td style="width: 5%">{{ ++$i }}</td>
         <td>{{ $item->nama_lengkap ?? null }}</td>
         {{-- <td>{{ $item->attendances[0]->attendance_type->name ?? null }}</td> --}}
-        <td>{{ $item->absence_count }}</td>
+        <td>{{ $item->absence_count }} minggu</td>
     </tr>
     @endforeach
     </table>

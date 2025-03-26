@@ -31,7 +31,6 @@ class AnggotaResource extends Resource
         return $form
             ->schema([
                 Forms\Components\Section::make()
-                    // ->description('Anggota')
                     ->schema([
                         Forms\Components\TextInput::make('no_ktp')
                             ->label('No. KTP')
@@ -48,7 +47,9 @@ class AnggotaResource extends Resource
                             ->label('Pria/Wanita')
                             ->default('Pria')
                             ->required()
+                            ->columnSpanFull()
                             ->inline()
+                            ->inlineLabel(false)
                             ->options(['Pria' => 'Pria', 'Wanita' => 'Wanita']),
                         Forms\Components\MarkdownEditor::make('alamat')
                             ->required()
@@ -78,7 +79,9 @@ class AnggotaResource extends Resource
                                 'Menikah' => 'Menikah',
                                 'Duda / Janda' => 'Duda / Janda',
                             ])
+                            ->columnSpanFull()
                             ->inline()
+                            ->inlineLabel(false)
                             ->default('Single'),
                         Forms\Components\Radio::make('pend_akhir')
                             ->label('Pendidikan Terakhir')
@@ -90,14 +93,18 @@ class AnggotaResource extends Resource
                                 'S-2' => 'S-2',
                                 'S-3' => 'S-3',
                             ])
+                            ->columnSpanFull()
                             ->inline()
+                            ->inlineLabel(false)
                             ->default('SD'),
                         Forms\Components\Radio::make('is_time')
                             ->options([
                                 'Ya' => 'Ya',
                                 'Belum' => 'Belum',
                             ])
+                            ->columnSpanFull()
                             ->inline()
+                            ->inlineLabel(false)
                             ->default('Belum')
                             ->live(),
                         Forms\Components\Select::make('id_time')
@@ -106,10 +113,18 @@ class AnggotaResource extends Resource
                             ->searchable()
                             ->hidden(fn(callable $get): bool => $get('is_time') === 'Belum')
                             ->relationship('time', 'nama_time'),
-                        Forms\Components\Hidden::make('stat_anggota')
-                        ->default('Jemaat Tetap'),
+                        Forms\Components\Radio::make('stat_anggota')
+                            ->default('Jemaat Tetap')
+                            ->columnSpanFull()
+                            ->inline()
+                            ->inlineLabel(false)
+                            ->options([
+                                'Jemaat Tetap' => 'Jemaat Tetap',
+                                'Simpatisan' => 'Simpatisan',
+                            ]),
                         Forms\Components\Toggle::make('st_aktif')
                             ->label('Aktif')
+                            ->columnSpanFull()
                             ->required(),
                         Forms\Components\Select::make('kelas')
                             ->multiple()
@@ -121,9 +136,7 @@ class AnggotaResource extends Resource
                                     ->live(debounce: 500)
                                     ->afterStateUpdated(fn(callable $set, Get $get) => $set('slug', Str::slug($get('nama'))))
                                     ->maxLength(255),
-                                Forms\Components\TextInput::make('slug')
-                                    ->required()
-                                    ->maxLength(255),
+                                Forms\Components\Hidden::make('slug'),
                             ])
                             ->relationship('kelas', 'nama'),
                     ])->columns(2),

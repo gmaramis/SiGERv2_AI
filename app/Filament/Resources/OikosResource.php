@@ -22,6 +22,8 @@ class OikosResource extends Resource
     protected static ?string $model = Oikos::class;
 
     protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
+
+    protected static ?string $navigationGroup = 'Rencana Harian';
     protected static ?string $pluralLabel = 'OIKOS';
     protected static ?string $moelLabel = 'OIKOS';
 
