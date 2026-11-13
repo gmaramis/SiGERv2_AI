@@ -20,4 +20,9 @@ class NewCommers extends Model
     {
         return $this->hasMany(AttendancePb::class, 'id_anggota', 'id');
     }
+
+    public function convertedAnggota()
+    {
+        return $this->belongsTo(Anggota::class, 'converted_anggota_id', 'id');
+    }
 }

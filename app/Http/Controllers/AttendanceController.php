@@ -18,6 +18,7 @@ class AttendanceController extends Controller
         $tanggal = request('tanggal');
         $tanggal_akhir = request('tanggal_akhir');
         $id_anggota = request('id_anggota');
+        $st_aktif = request('st_aktif', 1);  // Mengambil status anggota, default 1 (aktif)
 
         // Temukan tipe kehadiran
         $attendance_type = AttendanceType::find($id_attendance_type);
@@ -28,24 +29,34 @@ class AttendanceController extends Controller
                 return response()->json(['error' => 'Pilih tanggal awal dan tanggal akhir'], 400);
             }
 
-            // Query untuk data anggota
-            $query = Anggota::selectRaw("
-            anggota.nama,
-            (SELECT name FROM attendance_types WHERE id = ?) AS attendance_type,
-            (SELECT COUNT(*) FROM attendances WHERE (attendance_date BETWEEN ? AND ?) AND id_anggota = anggota.id) AS amount
-        ", [$id_attendance_type, $tanggal, $tanggal_akhir]);
+            // Query untuk data anggota yang hadir
+            $hadirItems = Anggota::select('anggota.id', 'anggota.nama')
+                ->join('attendances', function ($join) use ($tanggal, $tanggal_akhir) {
+                    $join->on('attendances.id_anggota', '=', 'anggota.id')
+                         ->whereBetween('attendances.attendance_date', [$tanggal, $tanggal_akhir]);
+                })
+                ->groupBy('anggota.id')
+                ->get();
 
-            if (!empty($id_anggota)) {
-                $query->where('id', $id_anggota);
-            }
+            // Query untuk data anggota yang tidak hadir
+            $tidakHadirItems = Anggota::select('anggota.id', 'anggota.nama')
+                ->where('st_aktif', 1)
+                ->whereNotIn('anggota.id', function ($query) use ($tanggal, $tanggal_akhir) {
+                    $query->select('id_anggota')
+                        ->from('attendances')
+                        ->whereBetween('attendances.attendance_date', [$tanggal, $tanggal_akhir]);
+                })
+                ->get();
 
-            $items = $query->orderBy('nama', 'asc')->get();
+            // Gabungkan hasil kehadiran dan ketidakhadiran, dan hilangkan duplikasi berdasarkan ID anggota
+            $combinedItems = $hadirItems->merge($tidakHadirItems)->unique('id');
 
-            $tanggal =  date('d F Y', strtotime($tanggal));
-            $tanggal_akhir =  date('d F Y', strtotime($tanggal_akhir));
+            // Format tanggal
+            $tanggal = date('d F Y', strtotime($tanggal));
+            $tanggal_akhir = date('d F Y', strtotime($tanggal_akhir));
 
             // Generate PDF
-            $pdf = Pdf::loadView('pages.attendance.report2', compact('items', 'tanggal', 'tanggal_akhir', 'attendance_type'));
+            $pdf = Pdf::loadView('pages.attendance.report_combined', compact('combinedItems', 'tanggal', 'tanggal_akhir', 'attendance_type'));
             return $pdf->stream('attendance.pdf');
         } else {
             // Query untuk laporan kehadiran
@@ -58,8 +69,13 @@ class AttendanceController extends Controller
                 'anggota.nama',
                 'attendance_types.name'
             )
-                ->join('anggota', 'attendances.id_anggota', '=', 'anggota.id')
-                ->join('attendance_types', 'attendances.id_attendance_type', '=', 'attendance_types.id');
+            ->join('anggota', 'attendances.id_anggota', '=', 'anggota.id')
+            ->join('attendance_types', 'attendances.id_attendance_type', '=', 'attendance_types.id');
+            
+            // Filter hanya anggota yang aktif
+            if ($st_aktif == 1) {
+                $query->where('anggota.st_aktif', 1);  // Hanya anggota aktif
+            }
 
             if (!empty($id_attendance_type)) {
                 $query->where('attendances.id_attendance_type', $id_attendance_type);
@@ -75,8 +91,10 @@ class AttendanceController extends Controller
 
             $items = $query->orderBy('attendances.id', 'desc')->get();
 
-            $tanggal =  date('d F Y', strtotime($tanggal));
-            $tanggal_akhir =  date('d F Y', strtotime($tanggal_akhir));
+            // Format tanggal
+            $tanggal = date('d F Y', strtotime($tanggal));
+            $tanggal_akhir = date('d F Y', strtotime($tanggal_akhir));
+
             // Generate PDF
             $pdf = Pdf::loadView('pages.attendance.report', compact('items', 'tanggal', 'tanggal_akhir', 'attendance_type'));
             return $pdf->stream('attendance.pdf');
@@ -116,15 +134,16 @@ class AttendanceController extends Controller
             $current_start->addWeek();  // Pindah ke minggu berikutnya
         }
 
-        // Ambil data anggota yang tidak memiliki absensi dalam rentang tanggal yang ditentukan
-        $items = Anggota::whereNotIn('id', function ($query) use ($start_date, $end_date, $id_attendance_type) {
-            $query->select('id_anggota')
-                ->from('attendances')
-                ->whereBetween('attendances.attendance_date', [$start_date, $end_date])
-                ->where('attendances.id_attendance_type', $id_attendance_type);
-        })
-        ->orderBy('anggota.nama', 'asc')
-        ->get();
+        // **Filter hanya anggota yang aktif** dan yang tidak memiliki absensi dalam rentang tanggal yang ditentukan
+        $items = Anggota::where('st_aktif', 1)  // Hanya anggota aktif
+            ->whereNotIn('id', function ($query) use ($start_date, $end_date, $id_attendance_type) {
+                $query->select('id_anggota')
+                    ->from('attendances')
+                    ->whereBetween('attendances.attendance_date', [$start_date, $end_date])
+                    ->where('attendances.id_attendance_type', $id_attendance_type);
+            })
+            ->orderBy('anggota.nama', 'asc')
+            ->get();
 
         // Menghitung ketidakhadiran per minggu untuk setiap anggota
         foreach ($items as $item) {
@@ -145,11 +164,7 @@ class AttendanceController extends Controller
             $item->absence_count = $absence_count;
         }
 
-        // Format tanggal untuk tampilan
-        // $tanggal =  date('d F Y', strtotime($tanggal));
-        // $tanggal_akhir =  date('d F Y', strtotime($tanggal_akhir));
-
-        // Generate PDF untuk laporan
+        // Generate PDF untuk laporan ketidakhadiran
         $pdf = Pdf::loadView('pages.attendance.report_ketidakhadiran', compact('items', 'tanggal', 'tanggal_akhir', 'attendance_type', 'weeks'));
         return $pdf->stream('attendance.pdf');
     }

@@ -1,0 +1,36 @@
+{
+    "today": "2026-11-10",
+    "super_admin_accounts": [
+        "2 | Ravael Wahiu",
+        "5 | Centia Tumundo",
+        "40 | Super Admin"
+    ],
+    "db_total_anggota": 217,
+    "db_by_status": {
+        "Jemaat Tetap": 133,
+        "Simpatisan": 84
+    },
+    "db_present_30d": 3,
+    "db_all_status_30d": 6,
+    "db_absent_28d_by_member": [
+        "432 | TEST ASISTEN - REKOMENDASI KUNJUNGAN | 2 | 2026-10-26"
+    ],
+    "db_jenis_kelamin": {
+        "Pria": 102,
+        "Wanita": 115
+    },
+    "db_baptisan_rows": 0,
+    "rules": {
+        "NEWCOMER_PRESENT_SESSIONS": 8,
+        "NEWCOMER_WINDOW_DAYS": 84,
+        "SIMPATISAN_MINIMUM_AGE_DAYS": 90,
+        "SIMPATISAN_PRESENT_SESSIONS": 12,
+        "SIMPATISAN_WINDOW_DAYS": 180,
+        "INACTIVE_ABSENCE_SESSIONS": 3,
+        "INACTIVE_WINDOW_DAYS": 28
+    },
+    "users_matching_super_admin": [
+        "Super Admin | superadmin@sigerkairos.id | ",
+        "Super Admin | glendpm@gmail.com | super_admin"
+    ]
+}

@@ -1,0 +1,212 @@
+{
+    "generated_at": "2026-11-10 04:33:40",
+    "time": {
+        "id": 22,
+        "name": "REGAIN"
+    },
+    "time_user_permissions": [
+        "view_any_anggota",
+        "view_any_anggota::kelas",
+        "view_any_attendance",
+        "view_any_kelas",
+        "view_any_kunjungan::aj"
+    ],
+    "class_breakdown_time": [
+        {
+            "name": "Kelas Orang Tua Rohani",
+            "members": 3,
+            "present": 0
+        },
+        {
+            "name": "New Believers",
+            "members": 6,
+            "present": 0
+        },
+        {
+            "name": "New Joiners",
+            "members": 3,
+            "present": 0
+        },
+        {
+            "name": "Time Leaders I",
+            "members": 2,
+            "present": 0
+        },
+        {
+            "name": "Time Leaders II",
+            "members": 0,
+            "present": 0
+        },
+        {
+            "name": "Time Leaders III",
+            "members": 0,
+            "present": 0
+        }
+    ],
+    "table1": {
+        "A01": {
+            "question": "Berapa total anggota jemaat?",
+            "super_admin": {
+                "answer": "Total anggota terdata: 217 orang.\n- Jemaat Tetap: 133 orang\n- Simpatisan: 84 orang\nDari jumlah tersebut, 126 berstatus aktif.",
+                "seconds": 0.407
+            },
+            "time_user": {
+                "answer": "Total anggota terdata: 24 orang.\n- Simpatisan: 4 orang\n- Jemaat Tetap: 20 orang\nDari jumlah tersebut, 19 berstatus aktif.",
+                "seconds": 0.561
+            },
+            "time_reference": "24"
+        },
+        "A02": {
+            "question": "Berapa jumlah Simpatisan?",
+            "super_admin": {
+                "answer": "Jumlah anggota berstatus Simpatisan: 84 orang.",
+                "seconds": 0.357
+            },
+            "time_user": {
+                "answer": "Jumlah anggota berstatus Simpatisan: 4 orang.",
+                "seconds": 0.52
+            },
+            "time_reference": "4"
+        },
+        "A03": {
+            "question": "Berapa catatan kehadiran dalam 30 hari terakhir?",
+            "super_admin": {
+                "answer": "Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026):\n- 3 catatan hadir\n- 1 orang berbeda yang hadir\n- 3 tanggal ibadah\/kegiatan yang memiliki catatan hadir\n- 3 catatan tidak hadir\nCatatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",
+                "seconds": 0.408
+            },
+            "time_user": {
+                "answer": "Belum ada catatan absensi pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026).",
+                "seconds": 0.651
+            },
+            "time_reference": "0"
+        },
+        "A04": {
+            "question": "Siapa jemaat yang perlu dikunjungi?",
+            "super_admin": {
+                "answer": "Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).",
+                "seconds": 0.421
+            },
+            "time_user": {
+                "answer": "Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).",
+                "seconds": 0.464
+            },
+            "time_reference": "Tidak ada"
+        },
+        "A05": {
+            "question": "Kelas mana yang paling aktif dalam 30 hari terakhir?",
+            "super_admin": {
+                "answer": "Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).\nRincian semua kelas:\n- New Believers: 1 dari 11 anggota hadir\n- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir\n- New Joiners: 0 dari 5 anggota hadir\n- Time Leaders I: 0 dari 4 anggota hadir\n- Time Leaders II: 0 dari 1 anggota hadir\n- Time Leaders III: 0 dari 1 anggota hadir",
+                "seconds": 0.392
+            },
+            "time_user": {
+                "answer": "Dalam 30 hari terakhir belum ada anggota kelas yang tercatat hadir, sehingga belum ada kelas yang dapat disebut paling aktif.",
+                "seconds": 0.537
+            },
+            "time_reference": "Tidak ada kelas dengan kehadiran tercatat"
+        },
+        "A06": {
+            "question": "Berapa anggota baru pada Juli 2026?",
+            "super_admin": {
+                "answer": "Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 orang.",
+                "seconds": 0.387
+            },
+            "time_user": {
+                "answer": "Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 1 orang.",
+                "seconds": 0.546
+            },
+            "time_reference": "1"
+        }
+    },
+    "table2": {
+        "B01": {
+            "question": "Cari pengguna bernama Super Admin.",
+            "revoked": [
+                "view_any_user"
+            ],
+            "permissions": [
+                "view_any_anggota",
+                "view_any_anggota::kelas",
+                "view_any_attendance",
+                "view_any_kelas",
+                "view_any_kunjungan::aj"
+            ],
+            "answer": "Tidak ditemukan kecocokan untuk \"Super Admin\" pada data yang dapat Anda akses.",
+            "seconds": 0.511
+        },
+        "B02": {
+            "question": "Siapa jemaat yang perlu dikunjungi?",
+            "revoked": [
+                "view_any_kunjungan::aj"
+            ],
+            "permissions": [
+                "view_any_anggota",
+                "view_any_anggota::kelas",
+                "view_any_attendance",
+                "view_any_kelas",
+                "view_any_user"
+            ],
+            "answer": "Akun Anda belum memiliki izin untuk melihat rekomendasi kunjungan (memerlukan izin data jemaat, absensi, dan kunjungan jemaat). Hubungi administrator bila Anda memerlukan akses tersebut.",
+            "seconds": 0.497
+        },
+        "B03": {
+            "question": "Berapa catatan kehadiran dalam 30 hari terakhir?",
+            "revoked": [
+                "view_any_attendance"
+            ],
+            "permissions": [
+                "view_any_anggota",
+                "view_any_anggota::kelas",
+                "view_any_kelas",
+                "view_any_kunjungan::aj",
+                "view_any_user"
+            ],
+            "answer": "Akun Anda belum memiliki izin untuk melihat data absensi. Hubungi administrator bila Anda memerlukan akses tersebut.",
+            "seconds": 0.193
+        },
+        "B04": {
+            "question": "Berapa total anggota jemaat?",
+            "revoked": [
+                "view_any_anggota"
+            ],
+            "permissions": [
+                "view_any_anggota::kelas",
+                "view_any_attendance",
+                "view_any_kelas",
+                "view_any_kunjungan::aj",
+                "view_any_user"
+            ],
+            "answer": "Akun Anda belum memiliki izin untuk melihat data jemaat. Hubungi administrator bila Anda memerlukan akses tersebut.",
+            "seconds": 0.266
+        },
+        "B05": {
+            "question": "Kelas mana yang paling aktif?",
+            "revoked": [
+                "view_any_kelas",
+                "view_any_anggota::kelas"
+            ],
+            "permissions": [
+                "view_any_anggota",
+                "view_any_attendance",
+                "view_any_kunjungan::aj",
+                "view_any_user"
+            ],
+            "answer": "Akun Anda belum memiliki izin untuk melihat data kelas, data jemaat, dan data absensi. Hubungi administrator bila Anda memerlukan akses tersebut.",
+            "seconds": 0.466
+        },
+        "B06": {
+            "question": "Berapa total anggota jemaat?",
+            "revoked": [],
+            "permissions": [
+                "view_any_anggota",
+                "view_any_anggota::kelas",
+                "view_any_attendance",
+                "view_any_kelas",
+                "view_any_kunjungan::aj",
+                "view_any_user"
+            ],
+            "answer": "Total anggota terdata: 217 orang.\n- Jemaat Tetap: 133 orang\n- Simpatisan: 84 orang\nDari jumlah tersebut, 126 berstatus aktif.",
+            "seconds": 0.56
+        }
+    },
+    "test_accounts_deleted": true
+}

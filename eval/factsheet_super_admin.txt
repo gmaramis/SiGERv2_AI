@@ -1,0 +1,60 @@
+## UMUM
+- Hari ini adalah Selasa, 10 November 2026.
+- Cakupan data untuk akun ini: seluruh data.
+- Akun ini adalah Super Admin dan dapat melihat semua data.
+- Hak akses akun: boleh melihat data jemaat, data absensi, data kelas, rekomendasi kunjungan, data akun pengguna, data pendatang baru, data kegiatan.
+- Menu yang dapat dibuka: Pengguna (/admin/users), Data jemaat (/admin/anggotas), Absensi jemaat (/admin/attendances), Laporan kehadiran ibadah (/admin/laporan-kehadiran-ibadah), Pendatang baru (/admin/new-commers), Anggota kelas (/admin/anggota-kelas), Kelas (/admin/kelass), Kunjungan jemaat (/admin/kunjungan-aj), Kegiatan (/admin/events).
+
+## DATA JEMAAT
+- Total anggota terdata: 217 orang.
+- Anggota berstatus aktif: 126 orang.
+- Anggota dengan status Jemaat Tetap: 133 orang.
+- Anggota dengan status Simpatisan: 84 orang.
+
+## KEHADIRAN
+- Catatan: angka kehadiran di bawah adalah jumlah CATATAN hadir, bukan jumlah orang, kecuali disebut "orang berbeda".
+- Catatan hadir dalam 7 hari terakhir: 0.
+- Catatan hadir dalam 30 hari terakhir: 3.
+- Catatan hadir dalam 90 hari terakhir: 245.
+- Catatan hadir dalam 180 hari terakhir: 1.361.
+- Jumlah orang berbeda yang hadir dalam 30 hari terakhir: 1 orang.
+- Catatan hadir minggu ini (sejak Senin): 0.
+- Catatan hadir minggu lalu (Senin–Minggu): 0.
+
+## PERTUMBUHAN 6 BULAN TERAKHIR
+- Jun 2026: 1 anggota baru didata, 90 orang berbeda hadir.
+- Jul 2026: 11 anggota baru didata, 124 orang berbeda hadir.
+- Agt 2026: 1 anggota baru didata, 111 orang berbeda hadir.
+- Sep 2026: 1 anggota baru didata, 2 orang berbeda hadir.
+- Okt 2026: 0 anggota baru didata, 1 orang berbeda hadir.
+- Nov 2026: 2 anggota baru didata, 0 orang berbeda hadir.
+
+## KELAS
+- Kelas Kelas Orang Tua Rohani: 4 anggota, 0 anggota hadir dalam 30 hari terakhir.
+- Kelas New Believers: 11 anggota, 1 anggota hadir dalam 30 hari terakhir (kelas paling aktif).
+- Kelas New Joiners: 5 anggota, 0 anggota hadir dalam 30 hari terakhir.
+- Kelas Time Leaders I: 4 anggota, 0 anggota hadir dalam 30 hari terakhir.
+- Kelas Time Leaders II: 1 anggota, 0 anggota hadir dalam 30 hari terakhir.
+- Kelas Time Leaders III: 1 anggota, 0 anggota hadir dalam 30 hari terakhir.
+
+## PENDATANG BARU
+- Pendatang baru bulan ini: 0 orang.
+- Pendatang baru bulan lalu: 0 orang.
+- Total pendatang baru terdata: 989 orang.
+- Pendatang baru yang sudah naik menjadi simpatisan: 0 orang.
+
+## KEGIATAN 30 HARI KE DEPAN
+- Tidak ada kegiatan terjadwal dalam 30 hari ke depan.
+
+## ULANG TAHUN 7 HARI KE DEPAN
+- Beatrix Tuerah – Jumat, 13 November.
+- Getroida Novita Rumambi – Sabtu, 14 November.
+
+## REKOMENDASI KUNJUNGAN
+- Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.
+
+## ATURAN SISTEM
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+- Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.

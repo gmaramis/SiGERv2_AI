@@ -1,0 +1,179 @@
+{
+    "generated_at": "2026-11-10 04:20:07",
+    "user": {
+        "id": 2,
+        "name": "Ravael Wahiu"
+    },
+    "context": {
+        "today": "Selasa, 10 November 2026",
+        "access": {
+            "is_super_admin": true,
+            "member_data": true,
+            "attendance_data": true,
+            "class_data": true,
+            "visit_recommendations": true,
+            "user_data": true,
+            "newcomer_data": true,
+            "event_data": true
+        },
+        "scope": "seluruh data",
+        "accessible_pages": [
+            {
+                "name": "Pengguna",
+                "path": "\/admin\/users"
+            },
+            {
+                "name": "Data jemaat",
+                "path": "\/admin\/anggotas"
+            },
+            {
+                "name": "Absensi jemaat",
+                "path": "\/admin\/attendances"
+            },
+            {
+                "name": "Laporan kehadiran ibadah",
+                "path": "\/admin\/laporan-kehadiran-ibadah"
+            },
+            {
+                "name": "Pendatang baru",
+                "path": "\/admin\/new-commers"
+            },
+            {
+                "name": "Anggota kelas",
+                "path": "\/admin\/anggota-kelas"
+            },
+            {
+                "name": "Kelas",
+                "path": "\/admin\/kelass"
+            },
+            {
+                "name": "Kunjungan jemaat",
+                "path": "\/admin\/kunjungan-aj"
+            },
+            {
+                "name": "Kegiatan",
+                "path": "\/admin\/events"
+            }
+        ],
+        "definitions": {
+            "attendance_counts": "Jumlah catatan absensi berstatus hadir (Present), bukan jumlah orang unik. Jendela N hari mencakup hari ini dan N-1 hari sebelumnya."
+        },
+        "rules": {
+            "pendatang_to_simpatisan": "Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).",
+            "simpatisan_to_jemaat_tetap": "Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",
+            "visit_recommendation": "Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.",
+            "schedule": "Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis."
+        },
+        "members": {
+            "total": 217,
+            "active": 126,
+            "by_status": {
+                "Jemaat Tetap": 133,
+                "Simpatisan": 84
+            }
+        },
+        "birthdays_next_7_days": [
+            {
+                "name": "Beatrix Tuerah",
+                "date": "Jumat, 13 November"
+            },
+            {
+                "name": "Getroida Novita Rumambi",
+                "date": "Sabtu, 14 November"
+            }
+        ],
+        "attendance": {
+            "present_7_days": 0,
+            "present_30_days": 3,
+            "present_90_days": 245,
+            "present_180_days": 1361,
+            "unique_attendees_30_days": 1,
+            "this_week": 0,
+            "last_week": 0
+        },
+        "classes": [
+            {
+                "name": "Kelas Orang Tua Rohani",
+                "members": 4,
+                "present_30_days": 0,
+                "attendance_activity": "Belum ada anggota hadir",
+                "most_active": false
+            },
+            {
+                "name": "New Believers",
+                "members": 11,
+                "present_30_days": 1,
+                "attendance_activity": "Ada anggota hadir",
+                "most_active": true
+            },
+            {
+                "name": "New Joiners",
+                "members": 5,
+                "present_30_days": 0,
+                "attendance_activity": "Belum ada anggota hadir",
+                "most_active": false
+            },
+            {
+                "name": "Time Leaders I",
+                "members": 4,
+                "present_30_days": 0,
+                "attendance_activity": "Belum ada anggota hadir",
+                "most_active": false
+            },
+            {
+                "name": "Time Leaders II",
+                "members": 1,
+                "present_30_days": 0,
+                "attendance_activity": "Belum ada anggota hadir",
+                "most_active": false
+            },
+            {
+                "name": "Time Leaders III",
+                "members": 1,
+                "present_30_days": 0,
+                "attendance_activity": "Belum ada anggota hadir",
+                "most_active": false
+            }
+        ],
+        "growth_by_month": [
+            {
+                "month": "Jun 2026",
+                "new_members": 1,
+                "unique_attendees": 90
+            },
+            {
+                "month": "Jul 2026",
+                "new_members": 11,
+                "unique_attendees": 124
+            },
+            {
+                "month": "Agt 2026",
+                "new_members": 1,
+                "unique_attendees": 111
+            },
+            {
+                "month": "Sep 2026",
+                "new_members": 1,
+                "unique_attendees": 2
+            },
+            {
+                "month": "Okt 2026",
+                "new_members": 0,
+                "unique_attendees": 1
+            },
+            {
+                "month": "Nov 2026",
+                "new_members": 2,
+                "unique_attendees": 0
+            }
+        ],
+        "newcomers": {
+            "this_month": 0,
+            "last_month": 0,
+            "total": 989,
+            "converted_to_simpatisan": 0
+        },
+        "upcoming_events": [],
+        "visit_recommendations": []
+    }
+}

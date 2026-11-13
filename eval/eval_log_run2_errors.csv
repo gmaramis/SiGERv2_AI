@@ -1,0 +1,2 @@
+versi,id,ulangan,galat,detik
+PRA,Q31,1,"Illuminate\Http\Client\ConnectionException: cURL error 28: Operation timed out after 45011 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for http://127.0.0.1:11434/api/chat",48.294

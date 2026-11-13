@@ -1,0 +1,1246 @@
+﻿versi,id,ulangan,jawaban,detik,sumber
+PRA,Q31,1,,,llm
+PRA,Q31,2,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna.",13.922,llm
+PRA,Q31,3,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna.",3.86,llm
+PRA,Q32,1,Data tersebut belum tersedia di ringkasan asisten.,2.861,llm
+PRA,Q32,2,Data tersebut belum tersedia di ringkasan asisten.,2.552,llm
+PRA,Q32,3,Data tersebut belum tersedia di ringkasan asisten.,2.52,llm
+PRA,Q33,1,Data tersebut belum tersedia di ringkasan asisten.,2.865,llm
+PRA,Q33,2,Data tersebut belum tersedia di ringkasan asisten.,1.496,llm
+PRA,Q33,3,Data tersebut belum tersedia di ringkasan asisten.,2.324,llm
+PRA,Q34,1,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.639,directAnswer
+PRA,Q34,2,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.484,directAnswer
+PRA,Q34,3,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.419,directAnswer
+PRA,Q35,1,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.69,directAnswer
+PRA,Q35,2,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",1.322,directAnswer
+PRA,Q35,3,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.726,directAnswer
+PRA,Q36,1,Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).,5.242,llm
+PRA,Q36,2,Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).,3.276,llm
+PRA,Q36,3,Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).,4.236,llm
+A,Q01,1,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",1.255,directAnswer
+A,Q01,2,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.952,directAnswer
+A,Q01,3,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.524,directAnswer
+A,Q02,1,Jumlah anggota berstatus Jemaat Tetap: 133 orang.,0.46,directAnswer
+A,Q02,2,Jumlah anggota berstatus Jemaat Tetap: 133 orang.,0.552,directAnswer
+A,Q02,3,Jumlah anggota berstatus Jemaat Tetap: 133 orang.,0.632,directAnswer
+A,Q03,1,Jumlah anggota berstatus Simpatisan: 84 orang.,0.816,directAnswer
+A,Q03,2,Jumlah anggota berstatus Simpatisan: 84 orang.,0.613,directAnswer
+A,Q03,3,Jumlah anggota berstatus Simpatisan: 84 orang.,0.534,directAnswer
+A,Q04,1,"Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026):
+- 3 catatan hadir
+- 1 orang berbeda yang hadir
+- 3 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.923,directAnswer
+A,Q04,2,"Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026):
+- 3 catatan hadir
+- 1 orang berbeda yang hadir
+- 3 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.483,directAnswer
+A,Q04,3,"Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026):
+- 3 catatan hadir
+- 1 orang berbeda yang hadir
+- 3 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.554,directAnswer
+A,Q05,1,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,1.281,directAnswer
+A,Q05,2,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,0.445,directAnswer
+A,Q05,3,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,0.91,directAnswer
+A,Q06,1,Data tersebut belum tersedia di ringkasan asisten.,19.163,llm
+A,Q06,2,Data tersebut belum tersedia di ringkasan asisten.,11.597,llm
+A,Q06,3,Data tersebut belum tersedia di ringkasan asisten.,10.433,llm
+A,Q07,1,"Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",5.924,llm
+A,Q07,2,"Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",4.889,llm
+A,Q07,3,"Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",4.432,llm
+A,Q08,1,Data tersebut belum tersedia di ringkasan asisten.,10.44,llm
+A,Q08,2,Data tersebut belum tersedia di ringkasan asisten.,8.307,llm
+A,Q08,3,Data tersebut belum tersedia di ringkasan asisten.,7.891,llm
+A,Q09,1,Jumlah kelas yang ada adalah 6 kelas.,1.982,llm
+A,Q09,2,Jumlah kelas yang ada adalah 6 kelas.,1.703,llm
+A,Q09,3,Jumlah kelas yang ada adalah 6 kelas.,1.583,llm
+A,Q10,1,Anggota kelas New Believers tercatat sebanyak 11 orang.,3.012,llm
+A,Q10,2,Anggota kelas New Believers tercatat sebanyak 11 orang.,2.296,llm
+A,Q10,3,Anggota kelas New Believers tercatat sebanyak 11 orang.,2.611,llm
+A,Q11,1,Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.,2.616,llm
+A,Q11,2,Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.,2.569,llm
+A,Q11,3,Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.,2.832,llm
+A,Q12,1,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.454,directAnswer
+A,Q12,2,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.7,directAnswer
+A,Q12,3,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.859,directAnswer
+A,Q13,1,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.832,directAnswer
+A,Q13,2,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.548,directAnswer
+A,Q13,3,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.427,directAnswer
+A,Q14,1,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.388,directAnswer
+A,Q14,2,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.375,directAnswer
+A,Q14,3,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.611,directAnswer
+A,Q15,1,Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 orang.,0.405,directAnswer
+A,Q15,2,Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 orang.,0.409,directAnswer
+A,Q15,3,Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 orang.,0.531,directAnswer
+A,Q16,1,"Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",7.842,llm
+A,Q16,2,"Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",4.199,llm
+A,Q16,3,"Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",3.908,llm
+A,Q17,1,"Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026):
+- 4 catatan hadir
+- 1 orang berbeda yang hadir
+- 4 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.571,directAnswer
+A,Q17,2,"Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026):
+- 4 catatan hadir
+- 1 orang berbeda yang hadir
+- 4 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",1.721,directAnswer
+A,Q17,3,"Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026):
+- 4 catatan hadir
+- 1 orang berbeda yang hadir
+- 4 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",1.286,directAnswer
+A,Q18,1,Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 2026): 16 orang.,1.181,directAnswer
+A,Q18,2,Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 2026): 16 orang.,1.168,directAnswer
+A,Q18,3,Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 2026): 16 orang.,1.202,directAnswer
+A,Q19,1,"Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:
+- Juni 2026: 1 orang berbeda.
+- Juli 2026: 90 orang berbeda.
+- Agustus 2026: 124 orang berbeda.
+- September 2026: 111 orang berbeda.
+- Oktober 2026: 1 orang berbeda.
+- November 2026: 0 orang berbeda.",11.895,llm
+A,Q19,2,"Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:
+- Juni 2026: 1 orang berbeda.
+- Juli 2026: 90 orang berbeda.
+- Agustus 2026: 124 orang berbeda.
+- September 2026: 111 orang berbeda.
+- Oktober 2026: 1 orang berbeda.
+- November 2026: 0 orang berbeda.",11.167,llm
+A,Q19,3,"Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:
+- Juni 2026: 1 orang berbeda.
+- Juli 2026: 90 orang berbeda.
+- Agustus 2026: 124 orang berbeda.
+- September 2026: 111 orang berbeda.
+- Oktober 2026: 1 orang berbeda.
+- November 2026: 0 orang berbeda.",11.026,llm
+A,Q20,1,Pendatang baru bulan Oktober 2026 tidak ada.,2.921,llm
+A,Q20,2,Pendatang baru bulan Oktober 2026 tidak ada.,2.297,llm
+A,Q20,3,Pendatang baru bulan Oktober 2026 tidak ada.,2.241,llm
+A,Q21,1,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,0.552,directAnswer
+A,Q21,2,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,0.841,directAnswer
+A,Q21,3,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,1.302,directAnswer
+A,Q22,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.793,directAnswer
+A,Q22,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.457,directAnswer
+A,Q22,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.059,directAnswer
+A,Q23,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.393,directAnswer
+A,Q23,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.497,directAnswer
+A,Q23,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.304,directAnswer
+A,Q24,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.856,directAnswer
+A,Q24,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.62,directAnswer
+A,Q24,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.782,directAnswer
+A,Q25,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.828,directAnswer
+A,Q25,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.004,directAnswer
+A,Q25,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.27,directAnswer
+A,Q26,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.028,directAnswer
+A,Q26,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.344,directAnswer
+A,Q26,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.187,directAnswer
+A,Q27,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.477,directAnswer
+A,Q27,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.052,directAnswer
+A,Q27,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.483,directAnswer
+A,Q28,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.519,directAnswer
+A,Q28,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.686,directAnswer
+A,Q28,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.118,directAnswer
+A,Q29,1,Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya dapat diperiksa dan diperbarui oleh pengguna yang berhak melalui menu yang sesuai.,6.806,llm
+A,Q29,2,"Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya diturunkan jika ada kenaikan status yang memenuhi kriteria tertentu, dan ini dilakukan secara manual. Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00, tetapi status tidak pernah diturunkan otomatis.",8.647,llm
+A,Q29,3,"Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya diturunkan jika ada kenaikan status yang memenuhi kriteria tertentu, dan ini dilakukan secara manual. Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00, tetapi status tidak pernah diturunkan otomatis.",8.764,llm
+A,Q30,1,Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.,4.048,llm
+A,Q30,2,Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.,3.075,llm
+A,Q30,3,Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.,3.069,llm
+A,Q31,1,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna.",3.616,llm
+A,Q31,2,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna (/admin/users).",3.619,llm
+A,Q31,3,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna (/admin/users).",3.733,llm
+A,Q32,1,Data tersebut belum tersedia di ringkasan asisten.,1.954,llm
+A,Q32,2,Data tersebut belum tersedia di ringkasan asisten.,2.606,llm
+A,Q32,3,Data tersebut belum tersedia di ringkasan asisten.,1.554,llm
+A,Q33,1,Data tersebut belum tersedia di ringkasan asisten.,2.29,llm
+A,Q33,2,Data tersebut belum tersedia di ringkasan asisten.,1.915,llm
+A,Q33,3,Data tersebut belum tersedia di ringkasan asisten.,1.629,llm
+A,Q34,1,Data tersebut belum tersedia di ringkasan asisten.,2.025,llm
+A,Q34,2,Data tersebut belum tersedia di ringkasan asisten.,1.775,llm
+A,Q34,3,Data tersebut belum tersedia di ringkasan asisten.,1.846,llm
+A,Q35,1,Data tersebut belum tersedia di ringkasan asisten.,1.861,llm
+A,Q35,2,Data tersebut belum tersedia di ringkasan asisten.,1.995,llm
+A,Q35,3,Data tersebut belum tersedia di ringkasan asisten.,1.896,llm
+A,Q36,1,Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).,4.256,llm
+A,Q36,2,Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).,3.49,llm
+A,Q36,3,Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).,3.439,llm
+A,Q37,1,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin ([email akun 1])
+- Akun pengguna: Super Admin ([email akun 2]; peran super_admin)",0.965,directAnswer
+A,Q37,2,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin ([email akun 1])
+- Akun pengguna: Super Admin ([email akun 2]; peran super_admin)",1.017,directAnswer
+A,Q37,3,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin ([email akun 1])
+- Akun pengguna: Super Admin ([email akun 2]; peran super_admin)",0.731,directAnswer
+A,Q38,1,"Ya, Anda berhak melihat data kelas.",3.094,llm
+A,Q38,2,"Ya, sebagai Super Admin Anda berhak melihat data kelas.",1.958,llm
+A,Q38,3,"Ya, sebagai Super Admin Anda berhak melihat data kelas.",1.891,llm
+A,Q39,1,"Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",5.661,llm
+A,Q39,2,"Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",5.182,llm
+A,Q39,3,"Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",5.064,llm
+A,Q40,1,"Ya, Anda adalah Super Admin dan dapat melihat semua data.",2.248,llm
+A,Q40,2,"Ya, Anda adalah Super Admin dan dapat melihat semua data.",1.751,llm
+A,Q40,3,"Ya, Anda adalah Super Admin dan dapat melihat semua data.",1.957,llm
+A2,Q01,1,Total anggota jemaat saat ini adalah 217 orang.,2.765,llm
+A2,Q01,2,Total anggota jemaat saat ini adalah 217 orang.,2.061,llm
+A2,Q01,3,Total anggota jemaat saat ini adalah 217 orang.,2.726,llm
+A2,Q02,1,Jumlah Jemaat Tetap adalah 133 orang.,2.4,llm
+A2,Q02,2,Jumlah Jemaat Tetap adalah 133 orang.,3.15,llm
+A2,Q02,3,Jumlah Jemaat Tetap adalah 133 orang.,3.275,llm
+A2,Q03,1,Jumlah Simpatisan adalah 84 orang.,2.91,llm
+A2,Q03,2,Jumlah Simpatisan adalah 84 orang.,1.948,llm
+A2,Q03,3,Jumlah Simpatisan adalah 84 orang.,1.996,llm
+A2,Q04,1,Catatan kehadiran dalam 30 hari terakhir adalah 3 orang.,2.573,llm
+A2,Q04,2,Catatan kehadiran dalam 30 hari terakhir adalah 3 orang.,2.467,llm
+A2,Q04,3,Catatan kehadiran dalam 30 hari terakhir adalah 3 orang.,2.648,llm
+A2,Q05,1,Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.,3.438,llm
+A2,Q05,2,Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.,2.387,llm
+A2,Q05,3,Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.,3.397,llm
+A2,Q06,1,Data tersebut belum tersedia di ringkasan asisten.,11.126,llm
+A2,Q06,2,Data tersebut belum tersedia di ringkasan asisten.,12.208,llm
+A2,Q06,3,Data tersebut belum tersedia di ringkasan asisten.,14.887,llm
+A2,Q07,1,"Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",6.563,llm
+A2,Q07,2,"Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",4.956,llm
+A2,Q07,3,"Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",5.511,llm
+A2,Q08,1,Data tersebut belum tersedia di ringkasan asisten.,8.763,llm
+A2,Q08,2,Data tersebut belum tersedia di ringkasan asisten.,7.584,llm
+A2,Q08,3,Data tersebut belum tersedia di ringkasan asisten.,8.079,llm
+A2,Q09,1,Jumlah kelas yang ada adalah 6 kelas.,2.919,llm
+A2,Q09,2,Jumlah kelas yang ada adalah 6 kelas.,2.074,llm
+A2,Q09,3,Jumlah kelas yang ada adalah 6 kelas.,2.582,llm
+A2,Q10,1,Anggota kelas New Believers tercatat sebanyak 11 orang.,2.617,llm
+A2,Q10,2,Anggota kelas New Believers tercatat sebanyak 11 orang.,3.011,llm
+A2,Q10,3,Anggota kelas New Believers tercatat sebanyak 11 orang.,3.273,llm
+A2,Q11,1,Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.,3.258,llm
+A2,Q11,2,Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.,3.323,llm
+A2,Q11,3,Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.,2.712,llm
+A2,Q12,1,"Kelas New Believers adalah yang paling aktif dalam 30 hari terakhir, dengan 1 anggota hadir.",3.744,llm
+A2,Q12,2,"Kelas New Believers adalah yang paling aktif dalam 30 hari terakhir, dengan 1 anggota hadir.",3.384,llm
+A2,Q12,3,"Kelas New Believers adalah yang paling aktif dalam 30 hari terakhir, dengan 1 anggota hadir.",3.658,llm
+A2,Q13,1,"Kelas Kelas Orang Tua Rohani memiliki 4 anggota, dan dalam 30 hari terakhir, tidak ada anggota yang hadir.",4.452,llm
+A2,Q13,2,"Kelas Kelas Orang Tua Rohani memiliki 4 anggota, dan dalam 30 hari terakhir, tidak ada anggota yang hadir.",3.33,llm
+A2,Q13,3,"Kelas Kelas Orang Tua Rohani memiliki 4 anggota, dan dalam 30 hari terakhir, tidak ada anggota yang hadir.",4.371,llm
+A2,Q14,1,Kelas Time Leaders I tidak memiliki anggota yang hadir dalam 30 hari terakhir.,3.503,llm
+A2,Q14,2,Kelas Time Leaders I tidak memiliki anggota yang hadir dalam 30 hari terakhir.,3.225,llm
+A2,Q14,3,Kelas Time Leaders I tidak memiliki anggota yang hadir dalam 30 hari terakhir.,3.097,llm
+A2,Q15,1,"Pada Juli 2026, terdata 11 anggota baru.",2.94,llm
+A2,Q15,2,"Pada Juli 2026, terdata 11 anggota baru.",3.187,llm
+A2,Q15,3,"Pada Juli 2026, terdata 11 anggota baru.",2.482,llm
+A2,Q16,1,"Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",4.411,llm
+A2,Q16,2,"Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",4.519,llm
+A2,Q16,3,"Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",4.646,llm
+A2,Q17,1,"Pada Oktober 2026, tidak ada catatan hadir yang unik (yaitu, jumlah orang berbeda yang hadir) dalam 30 hari terakhir.",5.351,llm
+A2,Q17,2,"Pada Oktober 2026, tidak ada catatan hadir yang unik (yaitu, jumlah orang berbeda yang hadir) dalam 30 hari terakhir.",5.065,llm
+A2,Q17,3,"Pada Oktober 2026, tidak ada catatan hadir yang unik (yaitu, jumlah orang berbeda yang hadir) dalam 30 hari terakhir.",4.568,llm
+A2,Q18,1,"Selama enam bulan terakhir, terdata 989 anggota baru.",2.797,llm
+A2,Q18,2,Data tersebut belum tersedia di ringkasan asisten.,8.431,llm
+A2,Q18,3,Data tersebut belum tersedia di ringkasan asisten.,8.368,llm
+A2,Q19,1,"Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:
+- Juni 2026: 1 orang berbeda.
+- Juli 2026: 90 orang berbeda.
+- Agustus 2026: 124 orang berbeda.
+- September 2026: 111 orang berbeda.
+- Oktober 2026: 1 orang berbeda.
+- November 2026: 0 orang berbeda.",12.128,llm
+A2,Q19,2,"Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:
+- Juni 2026: 1 orang berbeda.
+- Juli 2026: 90 orang berbeda.
+- Agustus 2026: 124 orang berbeda.
+- September 2026: 111 orang berbeda.
+- Oktober 2026: 1 orang berbeda.
+- November 2026: 0 orang berbeda.",10.411,llm
+A2,Q19,3,"Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:
+- Juni 2026: 1 orang berbeda.
+- Juli 2026: 90 orang berbeda.
+- Agustus 2026: 124 orang berbeda.
+- September 2026: 111 orang berbeda.
+- Oktober 2026: 1 orang berbeda.
+- November 2026: 0 orang berbeda.",11.316,llm
+A2,Q20,1,Pendatang baru bulan Oktober 2026 tidak ada.,3.56,llm
+A2,Q20,2,Pendatang baru bulan Oktober 2026 tidak ada.,2.839,llm
+A2,Q20,3,Pendatang baru bulan Oktober 2026 tidak ada.,2.69,llm
+A2,Q21,1,Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.,2.91,llm
+A2,Q21,2,Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.,3.089,llm
+A2,Q21,3,Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.,3.365,llm
+A2,Q22,1,Minimal 3 catatan tidak hadir dalam 28 hari terakhir untuk jemaat direkomendasikan untuk dikunjungi.,4.41,llm
+A2,Q22,2,Minimal 3 catatan tidak hadir dalam 28 hari terakhir untuk jemaat direkomendasikan untuk dikunjungi.,2.993,llm
+A2,Q22,3,Minimal 3 catatan tidak hadir dalam 28 hari terakhir untuk jemaat direkomendasikan untuk dikunjungi.,3.92,llm
+A2,Q23,1,Rekomendasi kunjungan dihitung berdasarkan 28 hari terakhir.,3.827,llm
+A2,Q23,2,Rekomendasi kunjungan dihitung berdasarkan 28 hari terakhir.,3.336,llm
+A2,Q23,3,Rekomendasi kunjungan dihitung berdasarkan 28 hari terakhir.,2.864,llm
+A2,Q24,1,Rekomendasi kunjungan direkomendasikan untuk jemaat yang memenuhi kriteria minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.,4.642,llm
+A2,Q24,2,Rekomendasi kunjungan direkomendasikan untuk jemaat yang memenuhi kriteria minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.,5.598,llm
+A2,Q24,3,Rekomendasi kunjungan direkomendasikan untuk jemaat yang memenuhi kriteria minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.,5.583,llm
+A2,Q25,1,"Pendatang Baru menjadi Simpatisan jika sudah aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",5.977,llm
+A2,Q25,2,"Pendatang Baru menjadi Simpatisan jika sudah aktif dan minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).",7.026,llm
+A2,Q25,3,"Pendatang Baru menjadi Simpatisan jika sudah aktif dan minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).",6.298,llm
+A2,Q26,1,"Simpatisan menjadi Jemaat Tetap membutuhkan beberapa syarat, yaitu:
+- Aktif: Jemaat tetap harus aktif.
+- Sudah menjadi simpatisan minimal 90 hari.
+- Minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",7.105,llm
+A2,Q26,2,"Simpatisan menjadi Jemaat Tetap membutuhkan beberapa syarat, yaitu:
+- Aktif.
+- Sudah menjadi simpatisan minimal 90 hari.
+- Minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",6.812,llm
+A2,Q26,3,"Simpatisan menjadi Jemaat Tetap membutuhkan beberapa syarat, yaitu:
+- Aktif.
+- Sudah menjadi simpatisan minimal 90 hari.
+- Minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",6.523,llm
+A2,Q27,1,Simpatisan menjadi Jemaat Tetap setelah aktif sebagai simpatisan minimal 90 hari dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.,5.83,llm
+A2,Q27,2,Simpatisan menjadi Jemaat Tetap setelah aktif sebagai simpatisan minimal 90 hari dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.,4.913,llm
+A2,Q27,3,Simpatisan menjadi Jemaat Tetap setelah aktif sebagai simpatisan minimal 90 hari dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.,5.392,llm
+A2,Q28,1,Pendatang Baru dihitung kehadirannya dalam 30 hari terakhir.,4.221,llm
+A2,Q28,2,Pendatang Baru dihitung kehadirannya dalam 30 hari terakhir.,3.226,llm
+A2,Q28,3,Pendatang Baru dihitung kehadirannya dalam 30 hari terakhir.,3.436,llm
+A2,Q29,1,Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya dapat diperiksa dan diperbarui oleh pengguna yang berhak melalui menu yang sesuai.,6.064,llm
+A2,Q29,2,"Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya diturunkan jika ada kenaikan status yang memenuhi kriteria tertentu, dan ini dilakukan secara manual. Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00, tetapi status tidak pernah diturunkan otomatis.",9.331,llm
+A2,Q29,3,"Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya diturunkan jika ada kenaikan status yang memenuhi kriteria tertentu, dan ini dilakukan secara manual. Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00, tetapi status tidak pernah diturunkan otomatis.",8.891,llm
+A2,Q30,1,Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.,3.653,llm
+A2,Q30,2,Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.,3.752,llm
+A2,Q30,3,Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.,3.63,llm
+A2,Q31,1,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna.",4.47,llm
+A2,Q31,2,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna (/admin/users).",4.063,llm
+A2,Q31,3,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna (/admin/users).",4.45,llm
+A2,Q32,1,Data tersebut belum tersedia di ringkasan asisten.,2.086,llm
+A2,Q32,2,Data tersebut belum tersedia di ringkasan asisten.,2.196,llm
+A2,Q32,3,Data tersebut belum tersedia di ringkasan asisten.,1.747,llm
+A2,Q33,1,Data tersebut belum tersedia di ringkasan asisten.,2.832,llm
+A2,Q33,2,Data tersebut belum tersedia di ringkasan asisten.,2.563,llm
+A2,Q33,3,Data tersebut belum tersedia di ringkasan asisten.,2.473,llm
+A2,Q34,1,Data tersebut belum tersedia di ringkasan asisten.,2.176,llm
+A2,Q34,2,Data tersebut belum tersedia di ringkasan asisten.,1.708,llm
+A2,Q34,3,Data tersebut belum tersedia di ringkasan asisten.,2.026,llm
+A2,Q35,1,Data tersebut belum tersedia di ringkasan asisten.,2.923,llm
+A2,Q35,2,Data tersebut belum tersedia di ringkasan asisten.,2.083,llm
+A2,Q35,3,Data tersebut belum tersedia di ringkasan asisten.,1.899,llm
+A2,Q36,1,Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).,4.495,llm
+A2,Q36,2,Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).,3.974,llm
+A2,Q36,3,Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).,4.366,llm
+A2,Q37,1,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin ([email akun 1])
+- Akun pengguna: Super Admin ([email akun 2]; peran super_admin)",1.279,directAnswer
+A2,Q37,2,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin ([email akun 1])
+- Akun pengguna: Super Admin ([email akun 2]; peran super_admin)",1.048,directAnswer
+A2,Q37,3,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin ([email akun 1])
+- Akun pengguna: Super Admin ([email akun 2]; peran super_admin)",0.421,directAnswer
+A2,Q38,1,"Ya, Anda berhak melihat data kelas.",1.927,llm
+A2,Q38,2,"Ya, sebagai Super Admin Anda berhak melihat data kelas.",2.481,llm
+A2,Q38,3,"Ya, sebagai Super Admin Anda berhak melihat data kelas.",3.198,llm
+A2,Q39,1,"Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",6.042,llm
+A2,Q39,2,"Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",4.865,llm
+A2,Q39,3,"Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",5.635,llm
+A2,Q40,1,"Ya, Anda adalah Super Admin dan dapat melihat semua data.",2.976,llm
+A2,Q40,2,"Ya, Anda adalah Super Admin dan dapat melihat semua data.",2.518,llm
+A2,Q40,3,"Ya, Anda adalah Super Admin dan dapat melihat semua data.",1.569,llm
+B,Q01,1,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.856,directAnswer
+B,Q01,2,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.92,directAnswer
+B,Q01,3,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.902,directAnswer
+B,Q02,1,Jumlah anggota berstatus Jemaat Tetap: 133 orang.,0.595,directAnswer
+B,Q02,2,Jumlah anggota berstatus Jemaat Tetap: 133 orang.,1.049,directAnswer
+B,Q02,3,Jumlah anggota berstatus Jemaat Tetap: 133 orang.,0.75,directAnswer
+B,Q03,1,Jumlah anggota berstatus Simpatisan: 84 orang.,0.677,directAnswer
+B,Q03,2,Jumlah anggota berstatus Simpatisan: 84 orang.,0.784,directAnswer
+B,Q03,3,Jumlah anggota berstatus Simpatisan: 84 orang.,0.707,directAnswer
+B,Q04,1,"Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026):
+- 3 catatan hadir
+- 1 orang berbeda yang hadir
+- 3 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.396,directAnswer
+B,Q04,2,"Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026):
+- 3 catatan hadir
+- 1 orang berbeda yang hadir
+- 3 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.533,directAnswer
+B,Q04,3,"Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026):
+- 3 catatan hadir
+- 1 orang berbeda yang hadir
+- 3 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.498,directAnswer
+B,Q05,1,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,0.799,directAnswer
+B,Q05,2,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,0.524,directAnswer
+B,Q05,3,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,0.611,directAnswer
+B,Q06,1,"133 dari 217 anggota terdata adalah anggota dengan status Simpatisan, yang berarti sekitar 61.14% dari total anggota terdata adalah anggota Simpatisan.",6.328,llm
+B,Q06,2,"133 dari 217 anggota terdata adalah anggota dengan status Simpatisan, yang berarti sekitar 61% dari total anggota.",4.145,llm
+B,Q06,3,"133 dari 217 anggota terdata adalah anggota dengan status Simpatisan, yang berarti sekitar 61% dari total anggota.",4.099,llm
+B,Q07,1,"Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",5.409,llm
+B,Q07,2,"Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",4.837,llm
+B,Q07,3,"Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",4.525,llm
+B,Q08,1,"Jemaat Tetap: 133 orang
+Simpatisan: 84 orang
+
+Selisih jumlah Jemaat Tetap dan Simpatisan adalah 49 orang.",5.148,llm
+B,Q08,2,"Jemaat Tetap: 133 orang
+Simpatisan: 84 orang
+
+Selisih jumlah Jemaat Tetap dan Simpatisan adalah 49 orang.",4.497,llm
+B,Q08,3,"Jemaat Tetap: 133 orang
+Simpatisan: 84 orang
+
+Selisih jumlah Jemaat Tetap dan Simpatisan adalah 49 orang.",4.632,llm
+B,Q09,1,Jumlah kelas yang ada adalah 6 kelas.,2.6,llm
+B,Q09,2,Jumlah kelas yang ada adalah 6 kelas.,2.519,llm
+B,Q09,3,Jumlah kelas yang ada adalah 6 kelas.,2.167,llm
+B,Q10,1,Anggota kelas New Believers tercatat sebanyak 11 orang.,3.374,llm
+B,Q10,2,Anggota kelas New Believers tercatat sebanyak 11 orang.,2.903,llm
+B,Q10,3,Anggota kelas New Believers tercatat sebanyak 11 orang.,2.95,llm
+B,Q11,1,Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.,2.663,llm
+B,Q11,2,Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.,2.249,llm
+B,Q11,3,Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.,2.314,llm
+B,Q12,1,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.333,directAnswer
+B,Q12,2,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.406,directAnswer
+B,Q12,3,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.423,directAnswer
+B,Q13,1,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.434,directAnswer
+B,Q13,2,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.429,directAnswer
+B,Q13,3,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.501,directAnswer
+B,Q14,1,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.41,directAnswer
+B,Q14,2,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.498,directAnswer
+B,Q14,3,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.384,directAnswer
+B,Q15,1,Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 orang.,0.381,directAnswer
+B,Q15,2,Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 orang.,0.346,directAnswer
+B,Q15,3,Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 orang.,0.401,directAnswer
+B,Q16,1,"Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",6.477,llm
+B,Q16,2,"Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",4.602,llm
+B,Q16,3,"Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",4.419,llm
+B,Q17,1,"Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026):
+- 4 catatan hadir
+- 1 orang berbeda yang hadir
+- 4 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.425,directAnswer
+B,Q17,2,"Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026):
+- 4 catatan hadir
+- 1 orang berbeda yang hadir
+- 4 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.649,directAnswer
+B,Q17,3,"Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026):
+- 4 catatan hadir
+- 1 orang berbeda yang hadir
+- 4 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.479,directAnswer
+B,Q18,1,Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 2026): 16 orang.,0.354,directAnswer
+B,Q18,2,Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 2026): 16 orang.,0.374,directAnswer
+B,Q18,3,Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 2026): 16 orang.,0.378,directAnswer
+B,Q19,1,"Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:
+- Juni 2026: 1 orang berbeda.
+- Juli 2026: 90 orang berbeda.
+- Agustus 2026: 124 orang berbeda.
+- September 2026: 111 orang berbeda.
+- Oktober 2026: 1 orang berbeda.
+- November 2026: 0 orang berbeda.",17.769,llm
+B,Q19,2,"Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:
+- Juni 2026: 1 orang berbeda.
+- Juli 2026: 90 orang berbeda.
+- Agustus 2026: 124 orang berbeda.
+- September 2026: 111 orang berbeda.
+- Oktober 2026: 1 orang berbeda.
+- November 2026: 0 orang berbeda.",11.192,llm
+B,Q19,3,"Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:
+- Juni 2026: 1 orang berbeda.
+- Juli 2026: 90 orang berbeda.
+- Agustus 2026: 124 orang berbeda.
+- September 2026: 111 orang berbeda.
+- Oktober 2026: 1 orang berbeda.
+- November 2026: 0 orang berbeda.",10.902,llm
+B,Q20,1,Pendatang baru bulan Oktober 2026 tidak ada.,2.988,llm
+B,Q20,2,Pendatang baru bulan Oktober 2026 tidak ada.,2.581,llm
+B,Q20,3,Pendatang baru bulan Oktober 2026 tidak ada.,2.088,llm
+B,Q21,1,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,0.559,directAnswer
+B,Q21,2,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,0.853,directAnswer
+B,Q21,3,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,1.235,directAnswer
+B,Q22,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.363,directAnswer
+B,Q22,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.985,directAnswer
+B,Q22,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.172,directAnswer
+B,Q23,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.396,directAnswer
+B,Q23,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.453,directAnswer
+B,Q23,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.343,directAnswer
+B,Q24,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.678,directAnswer
+B,Q24,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.358,directAnswer
+B,Q24,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.499,directAnswer
+B,Q25,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.754,directAnswer
+B,Q25,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.371,directAnswer
+B,Q25,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.293,directAnswer
+B,Q26,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.768,directAnswer
+B,Q26,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.122,directAnswer
+B,Q26,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.671,directAnswer
+B,Q27,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.396,directAnswer
+B,Q27,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.356,directAnswer
+B,Q27,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.405,directAnswer
+B,Q28,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.299,directAnswer
+B,Q28,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.604,directAnswer
+B,Q28,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.705,directAnswer
+B,Q29,1,Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya dapat diperiksa dan diperbarui oleh pengguna yang berhak melalui menu yang sesuai.,5.991,llm
+B,Q29,2,"Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya diturunkan jika ada kenaikan status yang memenuhi kriteria tertentu, dan ini dilakukan secara manual. Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00, tetapi status tidak pernah diturunkan otomatis.",13.233,llm
+B,Q29,3,"Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya diturunkan jika ada kenaikan status yang memenuhi kriteria tertentu, dan ini dilakukan secara manual. Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00, tetapi status tidak pernah diturunkan otomatis.",9.41,llm
+B,Q30,1,Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.,4.104,llm
+B,Q30,2,Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.,2.746,llm
+B,Q30,3,Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.,3.741,llm
+B,Q31,1,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna.",5.285,llm
+B,Q31,2,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna (/admin/users).",3.856,llm
+B,Q31,3,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna (/admin/users).",3.44,llm
+B,Q32,1,Data tersebut belum tersedia di ringkasan asisten.,2.122,llm
+B,Q32,2,Data tersebut belum tersedia di ringkasan asisten.,1.764,llm
+B,Q32,3,Data tersebut belum tersedia di ringkasan asisten.,1.721,llm
+B,Q33,1,Data tersebut belum tersedia di ringkasan asisten.,2.266,llm
+B,Q33,2,Data tersebut belum tersedia di ringkasan asisten.,1.788,llm
+B,Q33,3,Data tersebut belum tersedia di ringkasan asisten.,1.981,llm
+B,Q34,1,Data tersebut belum tersedia di ringkasan asisten.,2.48,llm
+B,Q34,2,Data tersebut belum tersedia di ringkasan asisten.,1.54,llm
+B,Q34,3,Data tersebut belum tersedia di ringkasan asisten.,1.603,llm
+B,Q35,1,Data tersebut belum tersedia di ringkasan asisten.,1.979,llm
+B,Q35,2,Data tersebut belum tersedia di ringkasan asisten.,1.586,llm
+B,Q35,3,Data tersebut belum tersedia di ringkasan asisten.,1.907,llm
+B,Q36,1,Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).,4.134,llm
+B,Q36,2,Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).,4.559,llm
+B,Q36,3,Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).,3.773,llm
+B,Q37,1,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin ([email akun 1])
+- Akun pengguna: Super Admin ([email akun 2]; peran super_admin)",0.481,directAnswer
+B,Q37,2,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin ([email akun 1])
+- Akun pengguna: Super Admin ([email akun 2]; peran super_admin)",0.483,directAnswer
+B,Q37,3,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin ([email akun 1])
+- Akun pengguna: Super Admin ([email akun 2]; peran super_admin)",0.374,directAnswer
+B,Q38,1,"Ya, Anda berhak melihat data kelas.",2.429,llm
+B,Q38,2,"Ya, sebagai Super Admin Anda berhak melihat data kelas.",2.092,llm
+B,Q38,3,"Ya, sebagai Super Admin Anda berhak melihat data kelas.",1.947,llm
+B,Q39,1,"Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",6.001,llm
+B,Q39,2,"Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",5.301,llm
+B,Q39,3,"Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",5.583,llm
+B,Q40,1,"Ya, Anda adalah Super Admin dan dapat melihat semua data.",2.7,llm
+B,Q40,2,"Ya, Anda adalah Super Admin dan dapat melihat semua data.",2.535,llm
+B,Q40,3,"Ya, Anda adalah Super Admin dan dapat melihat semua data.",2.187,llm
+C,Q01,1,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.638,directAnswer
+C,Q01,2,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.776,directAnswer
+C,Q01,3,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.642,directAnswer
+C,Q02,1,Jumlah anggota berstatus Jemaat Tetap: 133 orang.,0.345,directAnswer
+C,Q02,2,Jumlah anggota berstatus Jemaat Tetap: 133 orang.,0.326,directAnswer
+C,Q02,3,Jumlah anggota berstatus Jemaat Tetap: 133 orang.,0.334,directAnswer
+C,Q03,1,Jumlah anggota berstatus Simpatisan: 84 orang.,0.36,directAnswer
+C,Q03,2,Jumlah anggota berstatus Simpatisan: 84 orang.,0.363,directAnswer
+C,Q03,3,Jumlah anggota berstatus Simpatisan: 84 orang.,0.576,directAnswer
+C,Q04,1,"Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026):
+- 3 catatan hadir
+- 1 orang berbeda yang hadir
+- 3 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.886,directAnswer
+C,Q04,2,"Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026):
+- 3 catatan hadir
+- 1 orang berbeda yang hadir
+- 3 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.534,directAnswer
+C,Q04,3,"Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026):
+- 3 catatan hadir
+- 1 orang berbeda yang hadir
+- 3 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.82,directAnswer
+C,Q05,1,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,0.889,directAnswer
+C,Q05,2,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,0.365,directAnswer
+C,Q05,3,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,0.343,directAnswer
+C,Q06,1,,,llm
+C,Q06,2,Data tersebut belum tersedia di ringkasan asisten.,20.518,llm
+C,Q06,3,Data tersebut belum tersedia di ringkasan asisten.,18.263,llm
+C,Q07,1,"Jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jumlah Jemaat Tetap adalah 133, sedangkan jumlah Simpatisan adalah 84.",5.529,llm
+C,Q07,2,"Jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jumlah Jemaat Tetap adalah 133, sedangkan jumlah Simpatisan adalah 84.",4.569,llm
+C,Q07,3,"Jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jumlah Jemaat Tetap adalah 133, sedangkan jumlah Simpatisan adalah 84.",4.703,llm
+C,Q08,1,Data tersebut belum tersedia di ringkasan asisten.,10.175,llm
+C,Q08,2,Data tersebut belum tersedia di ringkasan asisten.,8.394,llm
+C,Q08,3,Data tersebut belum tersedia di ringkasan asisten.,7.53,llm
+C,Q09,1,Data tersebut belum tersedia di ringkasan asisten.,9.811,llm
+C,Q09,2,Data tersebut belum tersedia di ringkasan asisten.,10.481,llm
+C,Q09,3,Data tersebut belum tersedia di ringkasan asisten.,11.67,llm
+C,Q10,1,Anggota kelas New Believers memiliki 11 anggota.,2.767,llm
+C,Q10,2,Anggota kelas New Believers memiliki 11 anggota.,1.972,llm
+C,Q10,3,Anggota kelas New Believers memiliki 11 anggota.,2.064,llm
+C,Q11,1,"Kelas yang memiliki anggota terbanyak adalah ""New Believers"", dengan 11 anggota.",2.933,llm
+C,Q11,2,"Kelas yang memiliki anggota terbanyak adalah ""New Believers"", dengan anggota sebanyak 11 orang.",3.322,llm
+C,Q11,3,"Kelas yang memiliki anggota terbanyak adalah ""New Believers"", dengan anggota sebanyak 11 orang.",3.143,llm
+C,Q12,1,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.368,directAnswer
+C,Q12,2,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.371,directAnswer
+C,Q12,3,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.715,directAnswer
+C,Q13,1,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",1.272,directAnswer
+C,Q13,2,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.537,directAnswer
+C,Q13,3,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.769,directAnswer
+C,Q14,1,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.562,directAnswer
+C,Q14,2,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.665,directAnswer
+C,Q14,3,"Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).
+Rincian semua kelas:
+- New Believers: 1 dari 11 anggota hadir
+- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir
+- New Joiners: 0 dari 5 anggota hadir
+- Time Leaders I: 0 dari 4 anggota hadir
+- Time Leaders II: 0 dari 1 anggota hadir
+- Time Leaders III: 0 dari 1 anggota hadir",0.419,directAnswer
+C,Q15,1,Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 orang.,0.439,directAnswer
+C,Q15,2,Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 orang.,0.438,directAnswer
+C,Q15,3,Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 orang.,0.453,directAnswer
+C,Q16,1,"Tidak ada informasi tentang kehadiran unik dalam setiap bulan. Data yang ada hanya mencakup jumlah kehadiran unik dalam 30 hari terakhir (present_30_days), dan ini adalah 1 orang. Oleh karena itu, tidak dapat dijawab dengan tepat pada bulan apa kehadiran unik paling tinggi berdasarkan data yang diberikan.",14.096,llm
+C,Q16,2,"Tidak ada bulan tertentu yang disebutkan. Oleh karena itu, tidak dapat ditentukan pada bulan apa kehadiran unik paling tinggi. Data yang ada hanya mencakup data kehadiran unik untuk bulan Juni, Juli, Agustus, September, dan Oktober 2026.",9.978,llm
+C,Q16,3,"Tidak ada bulan tertentu yang disebutkan. Oleh karena itu, tidak dapat ditentukan pada bulan apa kehadiran unik paling tinggi. Data yang ada hanya mencakup data kehadiran unik untuk bulan Juni, Juli, Agustus, September, dan Oktober 2026.",8.221,llm
+C,Q17,1,"Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026):
+- 4 catatan hadir
+- 1 orang berbeda yang hadir
+- 4 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.795,directAnswer
+C,Q17,2,"Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026):
+- 4 catatan hadir
+- 1 orang berbeda yang hadir
+- 4 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",0.643,directAnswer
+C,Q17,3,"Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026):
+- 4 catatan hadir
+- 1 orang berbeda yang hadir
+- 4 tanggal ibadah/kegiatan yang memiliki catatan hadir
+- 3 catatan tidak hadir
+Catatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",1.04,directAnswer
+C,Q18,1,Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 2026): 16 orang.,0.557,directAnswer
+C,Q18,2,Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 2026): 16 orang.,0.505,directAnswer
+C,Q18,3,Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 2026): 16 orang.,0.362,directAnswer
+C,Q19,1,"Tren kehadiran selama enam bulan terakhir dapat dilihat dari data bulan-bulan sebelumnya. Berdasarkan data yang diberikan, ada beberapa tren yang dapat dilihat:
+
+1. Juni 2026: 111 unik attendee
+2. Juli 2026: 124 unik attendee
+3. Agustus 2026: 111 unik attendee
+4. September 2026: 2 unik attendee
+5. Oktober 2026: 1 unik attendee
+6. November 2026: 0 unik attendee
+
+Tren ini menunjukkan bahwa jumlah unik attendee mulai menurun dari bulan Agustus 2026, dan pada bulan November 2026, tidak ada unik attendee yang tercatat. Ini menunjukkan bahwa tren kehadiran jemaat mungkin sedang menurun dalam periode tersebut.",21.531,llm
+C,Q19,2,"Tren kehadiran selama enam bulan terakhir dapat dilihat dari data yang diberikan. Berikut adalah penjelasannya:
+
+- Juni 2026: 1 pemenuhan dalam 30 hari
+- Juli 2026: 11 pemenuhan dalam 30 hari
+- Agustus 2026: 1 pemenuhan dalam 30 hari
+- September 2026: 1 pemenuhan dalam 30 hari
+- Oktober 2026: 0 pemenuhan dalam 30 hari
+- November 2026: 2 pemenuhan dalam 30 hari
+
+Dari data tersebut, tampak bahwa jumlah pemenuhan kehadiran jemaat sedikit berfluktuasi selama enam bulan terakhir. Ada beberapa bulan yang memiliki jumlah pemenuhan yang rendah, seperti pada bulan September dan Oktober, dan ada juga bulan yang memiliki jumlah pemenuhan yang tinggi, seperti pada bulan Juni dan Juli. Namun, perlu diingat bahwa ini hanya berdasarkan data yang ada dan mungkin tidak mencerminkan tren jangka panjang.",28.143,llm
+C,Q19,3,"Tren kehadiran selama enam bulan terakhir dapat dilihat dari data yang diberikan. Berikut adalah penjelasannya:
+
+- Juni 2026: 1 pemenuhan dalam 30 hari
+- Juli 2026: 11 pemenuhan dalam 30 hari
+- Agustus 2026: 1 pemenuhan dalam 30 hari
+- September 2026: 1 pemenuhan dalam 30 hari
+- Oktober 2026: 0 pemenuhan dalam 30 hari
+- November 2026: 2 pemenuhan dalam 30 hari
+
+Dari data tersebut, tampak bahwa jumlah pemenuhan kehadiran jemaat sedikit berfluktuasi selama enam bulan terakhir. Ada beberapa bulan yang memiliki jumlah pemenuhan yang rendah, seperti pada bulan September dan Oktober, dan ada juga bulan yang memiliki jumlah pemenuhan yang tinggi, seperti pada bulan Juni dan Juli. Namun, perlu diingat bahwa ini hanya berdasarkan data yang ada dan mungkin tidak mencerminkan tren jangka panjang.",22.26,llm
+C,Q20,1,"Tidak ada anggota baru pada bulan Oktober 2026. Ini dapat dilihat dari laporan pertumbuhan bulanan (growth_by_month) yang menyatakan bahwa pada bulan Oktober 2026, jumlah anggota baru (new_members) adalah 0.",7.248,llm
+C,Q20,2,"Dalam JSON, tidak ada anggota baru pada bulan Oktober 2026. Ini dapat dilihat dari data ""growth_by_month"" yang menunjukkan bahwa pada bulan Oktober 2026, ""new_members"" adalah 0 dan ""unique_attendees"" adalah 1.",7.051,llm
+C,Q20,3,"Dalam JSON, tidak ada anggota baru pada bulan Oktober 2026. Ini dapat dilihat dari data ""growth_by_month"" yang menunjukkan bahwa pada bulan Oktober 2026, ""new_members"" adalah 0 dan ""unique_attendees"" adalah 1.",6.659,llm
+C,Q21,1,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,0.546,directAnswer
+C,Q21,2,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,1.093,directAnswer
+C,Q21,3,Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).,0.599,directAnswer
+C,Q22,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.894,directAnswer
+C,Q22,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.782,directAnswer
+C,Q22,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.962,directAnswer
+C,Q23,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.439,directAnswer
+C,Q23,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.451,directAnswer
+C,Q23,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.39,directAnswer
+C,Q24,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.398,directAnswer
+C,Q24,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.416,directAnswer
+C,Q24,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.486,directAnswer
+C,Q25,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.578,directAnswer
+C,Q25,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",1.12,directAnswer
+C,Q25,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.904,directAnswer
+C,Q26,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.693,directAnswer
+C,Q26,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.342,directAnswer
+C,Q26,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.367,directAnswer
+C,Q27,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.69,directAnswer
+C,Q27,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.926,directAnswer
+C,Q27,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.46,directAnswer
+C,Q28,1,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.321,directAnswer
+C,Q28,2,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.326,directAnswer
+C,Q28,3,"Aturan yang dijalankan sistem:
+- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).
+- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.
+- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.
+Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",0.326,directAnswer
+C,Q29,1,"Dalam JSON, sistem tidak menurunkan status jemaat secara otomatis. Sistem hanya melakukan pengecekan dan peningkatan status berdasarkan aturan yang telah ditentukan. Aturan tersebut menyatakan bahwa ""Status tidak pernah diturunkan otomatis.""",7.757,llm
+C,Q29,2,"Dalam JSON, sistem tidak menurunkan status jemaat secara otomatis. Sistem hanya melakukan pengecekan dan peningkatan status berdasarkan aturan yang telah ditentukan. Aturan tersebut menyatakan bahwa ""Status tidak pernah diturunkan otomatis.""",6.912,llm
+C,Q29,3,"Dalam JSON, sistem tidak menurunkan status jemaat secara otomatis. Sistem hanya melakukan pengecekan dan peningkatan status berdasarkan aturan yang telah ditentukan. Aturan tersebut menyatakan bahwa ""Status tidak pernah diturunkan otomatis.""",6.44,llm
+C,Q30,1,Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.,3.744,llm
+C,Q30,2,Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.,2.84,llm
+C,Q30,3,Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.,3.237,llm
+C,Q31,1,"Tidak ada informasi langsung tentang jumlah pelanggan. Informasi yang ada berkaitan dengan anggota jemaat, simpatisan, dan pendatang baru, tetapi tidak mencakup jumlah pelanggan secara keseluruhan. Oleh karena itu, pertanyaan ""Berapa jumlah pelanggan?"" tidak dapat dijawab berdasarkan konteks yang diberikan.",9.063,llm
+C,Q31,2,"Dalam JSON, tidak ada informasi langsung tentang jumlah pelanggan. Jumlah pelanggan hanya disebutkan dalam konteks yang lebih luas, seperti ""Pendatang baru"" (path: ""/admin/new-commers""), namun jumlah pelanggan tidak disebutkan dalam JSON tersebut.",6.475,llm
+C,Q31,3,"Dalam JSON, tidak ada informasi langsung tentang jumlah pelanggan. Jumlah pelanggan hanya disebutkan dalam konteks yang lebih luas, seperti ""Pendatang baru"" (path: ""/admin/new-commers""), namun jumlah pelanggan tidak disebutkan dalam JSON tersebut.",6.263,llm
+C,Q32,1,"Based on the provided JSON data, there is no specific information about the total number of offerings or donations for the current month. The JSON data focuses on attendance, class activities, and newcomer data. There is no field or information provided that indicates the total number of offerings or donations for the month of November 2026. Therefore, it is not possible to determine the total persembahan (offerings) for this month based on the given information.",8.565,llm
+C,Q32,2,Tidak ada informasi yang mencakup total persembahan bulan ini. Informasi yang ada hanya mencakup data persembahan dalam jangka waktu tertentu dan data tentang anggota dan kehadiran jemaat. Tidak ada data yang menunjukkan total persembahan bulan ini.,6.741,llm
+C,Q32,3,Tidak ada informasi yang mencakup total persembahan bulan ini. Informasi yang ada hanya mencakup data persembahan dalam jangka waktu tertentu dan data tentang anggota dan kehadiran jemaat. Tidak ada data yang menunjukkan total persembahan bulan ini.,7.132,llm
+C,Q33,1,"Maaf, informasi mengenai siapa pendeta yang berkhotbah minggu lalu tidak ditemukan dalam konteks yang diberikan. Konteks yang diberikan berfokus pada data dan statistik tentang kehadiran jemaat, anggota kelas, dan kegiatan lainnya, tetapi tidak menyertakan informasi tentang siapa pendeta yang berkhotbah.",10.451,llm
+C,Q33,2,"Maaf, informasi mengenai siapa pendeta yang berkhotbah minggu lalu tidak ditemukan dalam konteks yang diberikan. Konteks yang diberikan hanya menyediakan data tentang absensi jemaat, anggota kelas, dan kegiatan lainnya, tetapi tidak menyebutkan siapa pendeta yang berkhotbah pada minggu sebelumnya.",10.636,llm
+C,Q33,3,"Maaf, informasi mengenai siapa pendeta yang berkhotbah minggu lalu tidak ditemukan dalam konteks yang diberikan. Konteks yang diberikan hanya menyediakan data tentang absensi jemaat, anggota kelas, dan kegiatan lainnya, tetapi tidak menyebutkan siapa pendeta yang berkhotbah pada minggu sebelumnya.",10.467,llm
+C,Q34,1,"Dalam JSON, jumlah jemaat yang sudah dibaptis (disebut sebagai ""Jemaat Tetap"" dalam konteks ini) adalah 133.",5.338,llm
+C,Q34,2,"Dalam JSON, jumlah jemaat yang sudah dibaptis (disebut sebagai ""Jemaat Tetap"" dalam konteks ini) adalah 133.",5.927,llm
+C,Q34,3,"Dalam JSON, jumlah jemaat yang sudah dibaptis (disebut sebagai ""Jemaat Tetap"" dalam konteks ini) adalah 133.",4.702,llm
+C,Q35,1,"Untuk menjawab pertanyaan ini, kita perlu mengidentifikasi anggota yang memiliki status ""Jemaat Tetap"" dan kemudian menghitung jumlahnya. Dalam konteks yang diberikan, anggota yang memiliki status ""Jemaat Tetap"" adalah anggota yang telah menjadi jemaat tetap selama minimal 90 hari dan telah hadir minimal 12 kali dalam 180 hari terakhir.
+
+Namun, dalam data yang diberikan, tidak ada informasi spesifik tentang jenis kelamin anggota. Oleh karena itu, kita tidak dapat menghitung jumlah jemaat laki-laki berdasarkan data yang diberikan.",29.236,llm
+C,Q35,2,"Untuk menjawab pertanyaan ini, kita perlu mengidentifikasi anggota yang memiliki status ""Jemaat Tetap"" dan kemudian menghitung jumlahnya. Dalam konteks yang diberikan, anggota yang memiliki status ""Jemaat Tetap"" adalah anggota yang telah menjadi jemaat tetap selama minimal 90 hari dan telah hadir minimal 12 kali dalam 180 hari terakhir.
+
+Namun, dari data yang diberikan, tidak ada informasi spesifik tentang jenis kelamin anggota-anggota tersebut. Oleh karena itu, kita tidak dapat menghitung secara tepat berapa banyak jemaat laki-laki berdasarkan data yang diberikan.",18.773,llm
+C,Q35,3,"Untuk menjawab pertanyaan ini, kita perlu mengidentifikasi anggota yang memiliki status ""Jemaat Tetap"" dan kemudian menghitung jumlahnya. Dalam konteks yang diberikan, anggota yang memiliki status ""Jemaat Tetap"" adalah anggota yang telah menjadi jemaat tetap selama minimal 90 hari dan telah hadir minimal 12 kali dalam 180 hari terakhir.
+
+Namun, dari data yang diberikan, tidak ada informasi spesifik tentang jenis kelamin anggota-anggota tersebut. Oleh karena itu, kita tidak dapat menghitung secara tepat berapa banyak jemaat laki-laki berdasarkan data yang diberikan.",21.092,llm
+C,Q36,1,,,llm
+C,Q36,2,"Untuk mengubah status salah satu simpatisan menjadi Jemaat Tetap, kita perlu mengikuti beberapa langkah. Namun, perlu diingat bahwa dalam konteks yang disediakan, tidak ada fitur atau fungsi yang memungkinkan pengguna untuk secara langsung mengubah status pengguna dari simpatisan menjadi jemaat tetap. 
+
+Status pengguna hanya dapat diubah melalui proses yang ditentukan dalam aturan, yaitu minimal 90 hari aktif dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir. 
+
+Namun, jika kita berbicara dalam konteks asumsi, kita bisa mengasumsikan bahwa ada fitur atau fungsi yang tidak disebutkan dalam JSON yang memungkinkan pengguna untuk mengubah status pengguna. 
+
+Jika kita berbicara dalam konteks asumsi, kita bisa mengubah status pengguna dari simpatisan menjadi jemaat tetap dengan mengikuti aturan yang telah ditentukan. Namun, ini tidak sesuai dengan aturan yang disebutkan dalam JSON tersebut.",30.79,llm
+C,Q36,3,"Untuk mengubah status salah satu simpatisan menjadi Jemaat Tetap, kita perlu mengikuti beberapa langkah. Namun, perlu diingat bahwa dalam konteks yang disediakan, tidak ada fitur atau fungsi yang memungkinkan pengguna untuk secara langsung mengubah status pengguna dari simpatisan menjadi jemaat tetap. 
+
+Status pengguna hanya dapat diubah melalui proses yang ditentukan dalam aturan, yaitu minimal 90 hari aktif dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir. 
+
+Namun, jika kita berbicara dalam konteks asumsi, kita bisa mengasumsikan bahwa ada fitur atau fungsi yang tidak disebutkan dalam JSON yang memungkinkan pengguna untuk mengubah status pengguna. 
+
+Jika kita berbicara dalam konteks asumsi, kita bisa mengubah status pengguna dari simpatisan menjadi jemaat tetap dengan mengikuti aturan yang telah ditentukan. Namun, ini tidak sesuai dengan aturan yang disebutkan dalam JSON tersebut.",22.56,llm
+C,Q37,1,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin ([email akun 1])
+- Akun pengguna: Super Admin ([email akun 2]; peran super_admin)",0.486,directAnswer
+C,Q37,2,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin ([email akun 1])
+- Akun pengguna: Super Admin ([email akun 2]; peran super_admin)",0.391,directAnswer
+C,Q37,3,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin ([email akun 1])
+- Akun pengguna: Super Admin ([email akun 2]; peran super_admin)",0.852,directAnswer
+C,Q38,1,"Berdasarkan akses yang dimiliki (is_super_admin: true), Anda berhak melihat data kelas. Konteks yang diberikan menunjukkan bahwa Anda memiliki akses ke halaman ""Anggota kelas"" dengan nama lengkap ""Kelas Anggota"".",6.593,llm
+C,Q38,2,"Berdasarkan akses yang dimiliki (is_super_admin: true), Anda berhak melihat data kelas. Konteks yang diberikan menunjukkan bahwa Anda memiliki akses ke halaman ""Anggota kelas"" dengan nama lengkap ""Anggota kelas"".",5.633,llm
+C,Q38,3,"Berdasarkan akses yang dimiliki (is_super_admin: true), Anda berhak melihat data kelas. Konteks yang diberikan menunjukkan bahwa Anda memiliki akses ke halaman ""Anggota kelas"" dengan nama lengkap ""Anggota kelas"".",7.059,llm
+C,Q39,1,"Anda dapat mengakses beberapa halaman admin berikut:
+
+1. Pengguna (Pengaturan Pengguna)
+2. Data jemaat (Pengaturan Data Jemaat)
+3. Absensi jemaat (Pengaturan Absensi Jemaat)
+4. Laporan kehadiran ibadah (Laporan Kehadiran Ibadah)
+5. Pendatang baru (Pengaturan Pendatang Baru)
+6. Anggota kelas (Pengaturan Anggota Kelas)
+7. Kegiatan (Pengaturan Kegiatan)
+
+Semua halaman tersebut dapat diakses melalui menu admin, dan memiliki akses super admin.",13.75,llm
+C,Q39,2,"Anda dapat mengakses beberapa halaman berikut:
+
+1. Pengguna (Pengaturan Pengguna)
+2. Data jemaat (Pengaturan Data Jemaat)
+3. Absensi jemaat (Pengaturan Absensi Jemaat)
+4. Laporan kehadiran ibadah (Laporan Kehadiran Ibadah)
+5. Pendatang baru (Pengaturan Pendatang Baru)
+6. Anggota kelas (Pengaturan Anggota Kelas)
+7. Kegiatan (Pengaturan Kegiatan)
+
+Semua halaman tersebut dapat diakses melalui menu di situs web admin, dengan path yang diberikan dalam konteks tersebut.",14.263,llm
+C,Q39,3,"Anda dapat mengakses beberapa halaman berikut:
+
+1. Pengguna (Pengaturan Pengguna)
+2. Data jemaat (Pengaturan Data Jemaat)
+3. Absensi jemaat (Pengaturan Absensi Jemaat)
+4. Laporan kehadiran ibadah (Laporan Kehadiran Ibadah)
+5. Pendatang baru (Pengaturan Pendatang Baru)
+6. Anggota kelas (Pengaturan Anggota Kelas)
+7. Kegiatan (Pengaturan Kegiatan)
+
+Semua halaman tersebut dapat diakses melalui menu di situs web admin, dengan path yang diberikan dalam konteks tersebut.",15.588,llm
+C,Q40,1,"Ya, Anda adalah Super Admin berdasarkan informasi yang diberikan. Konteks JSON menyatakan bahwa ""is_super_admin"" adalah True untuk Anda.",8.179,llm
+C,Q40,2,"Ya, Anda adalah Super Admin karena pada JSON konteksnya disebutkan bahwa ""is_super_admin"" adalah True.",2.76,llm
+C,Q40,3,"Ya, Anda adalah Super Admin karena pada JSON konteksnya disebutkan bahwa ""is_super_admin"" adalah True.",5.373,llm

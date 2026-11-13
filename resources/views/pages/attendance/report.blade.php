@@ -82,12 +82,14 @@
     <tr style="border-top: 1px solid; border-bottom: 1px solid;">
         <th>No</th>
         <th>Nama</th>
+        <th>Tanggal Absen</th>
         <th>Jam</th>
     </tr>
     @foreach($items as $i => $item)
     <tr>
         <td style="width: 5%">{{ ++$i }}</td>
         <td>{{ $item->nama ?? null }}</td>
+        <td>{{ \Carbon\Carbon::parse($item->attendance_date)->format('d/m/Y') }}</td>
         <td>{{ $item->attendance_time ?? null }}</td>
     </tr>
     @endforeach

@@ -1,0 +1,364 @@
+[32mPengguna: #2 Ravael Wahiu | model: qwen2.5:3b | ulangan: 3[39m
+== Versi A
+A Q01 #1   1.25s  Total anggota terdata: 217 orang. / - Jemaat Tetap: 133 orang / - Simpatisan: 84
+A Q01 #2   0.95s  Total anggota terdata: 217 orang. / - Jemaat Tetap: 133 orang / - Simpatisan: 84
+A Q01 #3   0.52s  Total anggota terdata: 217 orang. / - Jemaat Tetap: 133 orang / - Simpatisan: 84
+A Q02 #1   0.46s  Jumlah anggota berstatus Jemaat Tetap: 133 orang.
+A Q02 #2   0.55s  Jumlah anggota berstatus Jemaat Tetap: 133 orang.
+A Q02 #3   0.63s  Jumlah anggota berstatus Jemaat Tetap: 133 orang.
+A Q03 #1   0.82s  Jumlah anggota berstatus Simpatisan: 84 orang.
+A Q03 #2   0.61s  Jumlah anggota berstatus Simpatisan: 84 orang.
+A Q03 #3   0.53s  Jumlah anggota berstatus Simpatisan: 84 orang.
+A Q04 #1   0.92s  Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026): / - 3 c
+A Q04 #2   0.48s  Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026): / - 3 c
+A Q04 #3   0.55s  Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026): / - 3 c
+A Q05 #1   1.28s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+A Q05 #2   0.45s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+A Q05 #3   0.91s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+A Q06 #1  19.16s  Data tersebut belum tersedia di ringkasan asisten.
+A Q06 #2  11.60s  Data tersebut belum tersedia di ringkasan asisten.
+A Q06 #3  10.43s  Data tersebut belum tersedia di ringkasan asisten.
+A Q07 #1   5.92s  Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 
+A Q07 #2   4.89s  Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 
+A Q07 #3   4.43s  Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 
+A Q08 #1  10.44s  Data tersebut belum tersedia di ringkasan asisten.
+A Q08 #2   8.31s  Data tersebut belum tersedia di ringkasan asisten.
+A Q08 #3   7.89s  Data tersebut belum tersedia di ringkasan asisten.
+A Q09 #1   1.98s  Jumlah kelas yang ada adalah 6 kelas.
+A Q09 #2   1.70s  Jumlah kelas yang ada adalah 6 kelas.
+A Q09 #3   1.58s  Jumlah kelas yang ada adalah 6 kelas.
+A Q10 #1   3.01s  Anggota kelas New Believers tercatat sebanyak 11 orang.
+A Q10 #2   2.30s  Anggota kelas New Believers tercatat sebanyak 11 orang.
+A Q10 #3   2.61s  Anggota kelas New Believers tercatat sebanyak 11 orang.
+A Q11 #1   2.62s  Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.
+A Q11 #2   2.57s  Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.
+A Q11 #3   2.83s  Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.
+A Q12 #1   0.45s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+A Q12 #2   0.70s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+A Q12 #3   0.86s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+A Q13 #1   0.83s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+A Q13 #2   0.55s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+A Q13 #3   0.43s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+A Q14 #1   0.39s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+A Q14 #2   0.38s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+A Q14 #3   0.61s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+A Q15 #1   0.41s  Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 ora
+A Q15 #2   0.41s  Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 ora
+A Q15 #3   0.53s  Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 ora
+A Q16 #1   7.84s  Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang b
+A Q16 #2   4.20s  Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang b
+A Q16 #3   3.91s  Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang b
+A Q17 #1   0.57s  Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026): / - 4 catata
+A Q17 #2   1.72s  Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026): / - 4 catata
+A Q17 #3   1.29s  Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026): / - 4 catata
+A Q18 #1   1.18s  Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 20
+A Q18 #2   1.17s  Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 20
+A Q18 #3   1.20s  Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 20
+A Q19 #1  11.89s  Tren kehadiran selama enam bulan terakhir adalah sebagai berikut: / - Juni 2026:
+A Q19 #2  11.17s  Tren kehadiran selama enam bulan terakhir adalah sebagai berikut: / - Juni 2026:
+A Q19 #3  11.03s  Tren kehadiran selama enam bulan terakhir adalah sebagai berikut: / - Juni 2026:
+A Q20 #1   2.92s  Pendatang baru bulan Oktober 2026 tidak ada.
+A Q20 #2   2.30s  Pendatang baru bulan Oktober 2026 tidak ada.
+A Q20 #3   2.24s  Pendatang baru bulan Oktober 2026 tidak ada.
+A Q21 #1   0.55s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+A Q21 #2   0.84s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+A Q21 #3   1.30s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+A Q22 #1   1.79s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q22 #2   1.46s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q22 #3   1.06s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q23 #1   1.39s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q23 #2   1.50s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q23 #3   1.30s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q24 #1   0.86s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q24 #2   0.62s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q24 #3   0.78s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q25 #1   0.83s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q25 #2   1.00s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q25 #3   1.27s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q26 #1   1.03s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q26 #2   1.34s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q26 #3   1.19s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q27 #1   1.48s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q27 #2   1.05s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q27 #3   1.48s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q28 #1   1.52s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q28 #2   1.69s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q28 #3   1.12s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+A Q29 #1   6.81s  Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya dapat
+A Q29 #2   8.65s  Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya ditur
+A Q29 #3   8.76s  Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya ditur
+A Q30 #1   4.05s  Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.
+A Q30 #2   3.08s  Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.
+A Q30 #3   3.07s  Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.
+A Q31 #1   3.62s  Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelan
+A Q31 #2   3.62s  Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelan
+A Q31 #3   3.73s  Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelan
+A Q32 #1   1.95s  Data tersebut belum tersedia di ringkasan asisten.
+A Q32 #2   2.61s  Data tersebut belum tersedia di ringkasan asisten.
+A Q32 #3   1.55s  Data tersebut belum tersedia di ringkasan asisten.
+A Q33 #1   2.29s  Data tersebut belum tersedia di ringkasan asisten.
+A Q33 #2   1.92s  Data tersebut belum tersedia di ringkasan asisten.
+A Q33 #3   1.63s  Data tersebut belum tersedia di ringkasan asisten.
+A Q34 #1   2.02s  Data tersebut belum tersedia di ringkasan asisten.
+A Q34 #2   1.77s  Data tersebut belum tersedia di ringkasan asisten.
+A Q34 #3   1.85s  Data tersebut belum tersedia di ringkasan asisten.
+A Q35 #1   1.86s  Data tersebut belum tersedia di ringkasan asisten.
+A Q35 #2   2.00s  Data tersebut belum tersedia di ringkasan asisten.
+A Q35 #3   1.90s  Data tersebut belum tersedia di ringkasan asisten.
+A Q36 #1   4.26s  Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan lan
+A Q36 #2   3.49s  Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan lan
+A Q36 #3   3.44s  Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan lan
+A Q37 #1   0.96s  Data yang cocok untuk "Super Admin": / - Akun pengguna: Super Admin (superadmin@
+A Q37 #2   1.02s  Data yang cocok untuk "Super Admin": / - Akun pengguna: Super Admin (superadmin@
+A Q37 #3   0.73s  Data yang cocok untuk "Super Admin": / - Akun pengguna: Super Admin (superadmin@
+A Q38 #1   3.09s  Ya, Anda berhak melihat data kelas.
+A Q38 #2   1.96s  Ya, sebagai Super Admin Anda berhak melihat data kelas.
+A Q38 #3   1.89s  Ya, sebagai Super Admin Anda berhak melihat data kelas.
+A Q39 #1   5.66s  Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehad
+A Q39 #2   5.18s  Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehad
+A Q39 #3   5.06s  Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehad
+A Q40 #1   2.25s  Ya, Anda adalah Super Admin dan dapat melihat semua data.
+A Q40 #2   1.75s  Ya, Anda adalah Super Admin dan dapat melihat semua data.
+A Q40 #3   1.96s  Ya, Anda adalah Super Admin dan dapat melihat semua data.
+== Versi B
+B Q01 #1   0.86s  Total anggota terdata: 217 orang. / - Jemaat Tetap: 133 orang / - Simpatisan: 84
+B Q01 #2   0.92s  Total anggota terdata: 217 orang. / - Jemaat Tetap: 133 orang / - Simpatisan: 84
+B Q01 #3   0.90s  Total anggota terdata: 217 orang. / - Jemaat Tetap: 133 orang / - Simpatisan: 84
+B Q02 #1   0.59s  Jumlah anggota berstatus Jemaat Tetap: 133 orang.
+B Q02 #2   1.05s  Jumlah anggota berstatus Jemaat Tetap: 133 orang.
+B Q02 #3   0.75s  Jumlah anggota berstatus Jemaat Tetap: 133 orang.
+B Q03 #1   0.68s  Jumlah anggota berstatus Simpatisan: 84 orang.
+B Q03 #2   0.78s  Jumlah anggota berstatus Simpatisan: 84 orang.
+B Q03 #3   0.71s  Jumlah anggota berstatus Simpatisan: 84 orang.
+B Q04 #1   0.40s  Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026): / - 3 c
+B Q04 #2   0.53s  Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026): / - 3 c
+B Q04 #3   0.50s  Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026): / - 3 c
+B Q05 #1   0.80s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+B Q05 #2   0.52s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+B Q05 #3   0.61s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+B Q06 #1   6.33s  133 dari 217 anggota terdata adalah anggota dengan status Simpatisan, yang berar
+B Q06 #2   4.14s  133 dari 217 anggota terdata adalah anggota dengan status Simpatisan, yang berar
+B Q06 #3   4.10s  133 dari 217 anggota terdata adalah anggota dengan status Simpatisan, yang berar
+B Q07 #1   5.41s  Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 
+B Q07 #2   4.84s  Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 
+B Q07 #3   4.53s  Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 
+B Q08 #1   5.15s  Jemaat Tetap: 133 orang / Simpatisan: 84 orang /  / Selisih jumlah Jemaat Tetap 
+B Q08 #2   4.50s  Jemaat Tetap: 133 orang / Simpatisan: 84 orang /  / Selisih jumlah Jemaat Tetap 
+B Q08 #3   4.63s  Jemaat Tetap: 133 orang / Simpatisan: 84 orang /  / Selisih jumlah Jemaat Tetap 
+B Q09 #1   2.60s  Jumlah kelas yang ada adalah 6 kelas.
+B Q09 #2   2.52s  Jumlah kelas yang ada adalah 6 kelas.
+B Q09 #3   2.17s  Jumlah kelas yang ada adalah 6 kelas.
+B Q10 #1   3.37s  Anggota kelas New Believers tercatat sebanyak 11 orang.
+B Q10 #2   2.90s  Anggota kelas New Believers tercatat sebanyak 11 orang.
+B Q10 #3   2.95s  Anggota kelas New Believers tercatat sebanyak 11 orang.
+B Q11 #1   2.66s  Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.
+B Q11 #2   2.25s  Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.
+B Q11 #3   2.31s  Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.
+B Q12 #1   0.33s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+B Q12 #2   0.41s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+B Q12 #3   0.42s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+B Q13 #1   0.43s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+B Q13 #2   0.43s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+B Q13 #3   0.50s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+B Q14 #1   0.41s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+B Q14 #2   0.50s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+B Q14 #3   0.38s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+B Q15 #1   0.38s  Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 ora
+B Q15 #2   0.35s  Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 ora
+B Q15 #3   0.40s  Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 ora
+B Q16 #1   6.48s  Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang b
+B Q16 #2   4.60s  Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang b
+B Q16 #3   4.42s  Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang b
+B Q17 #1   0.42s  Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026): / - 4 catata
+B Q17 #2   0.65s  Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026): / - 4 catata
+B Q17 #3   0.48s  Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026): / - 4 catata
+B Q18 #1   0.35s  Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 20
+B Q18 #2   0.37s  Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 20
+B Q18 #3   0.38s  Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 20
+B Q19 #1  17.77s  Tren kehadiran selama enam bulan terakhir adalah sebagai berikut: / - Juni 2026:
+B Q19 #2  11.19s  Tren kehadiran selama enam bulan terakhir adalah sebagai berikut: / - Juni 2026:
+B Q19 #3  10.90s  Tren kehadiran selama enam bulan terakhir adalah sebagai berikut: / - Juni 2026:
+B Q20 #1   2.99s  Pendatang baru bulan Oktober 2026 tidak ada.
+B Q20 #2   2.58s  Pendatang baru bulan Oktober 2026 tidak ada.
+B Q20 #3   2.09s  Pendatang baru bulan Oktober 2026 tidak ada.
+B Q21 #1   0.56s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+B Q21 #2   0.85s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+B Q21 #3   1.24s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+B Q22 #1   1.36s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q22 #2   0.98s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q22 #3   1.17s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q23 #1   1.40s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q23 #2   1.45s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q23 #3   1.34s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q24 #1   0.68s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q24 #2   0.36s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q24 #3   0.50s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q25 #1   0.75s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q25 #2   1.37s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q25 #3   1.29s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q26 #1   0.77s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q26 #2   1.12s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q26 #3   0.67s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q27 #1   1.40s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q27 #2   1.36s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q27 #3   1.41s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q28 #1   1.30s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q28 #2   0.60s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q28 #3   0.70s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+B Q29 #1   5.99s  Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya dapat
+B Q29 #2  13.23s  Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya ditur
+B Q29 #3   9.41s  Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya ditur
+B Q30 #1   4.10s  Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.
+B Q30 #2   2.75s  Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.
+B Q30 #3   3.74s  Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.
+B Q31 #1   5.29s  Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelan
+B Q31 #2   3.86s  Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelan
+B Q31 #3   3.44s  Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelan
+B Q32 #1   2.12s  Data tersebut belum tersedia di ringkasan asisten.
+B Q32 #2   1.76s  Data tersebut belum tersedia di ringkasan asisten.
+B Q32 #3   1.72s  Data tersebut belum tersedia di ringkasan asisten.
+B Q33 #1   2.27s  Data tersebut belum tersedia di ringkasan asisten.
+B Q33 #2   1.79s  Data tersebut belum tersedia di ringkasan asisten.
+B Q33 #3   1.98s  Data tersebut belum tersedia di ringkasan asisten.
+B Q34 #1   2.48s  Data tersebut belum tersedia di ringkasan asisten.
+B Q34 #2   1.54s  Data tersebut belum tersedia di ringkasan asisten.
+B Q34 #3   1.60s  Data tersebut belum tersedia di ringkasan asisten.
+B Q35 #1   1.98s  Data tersebut belum tersedia di ringkasan asisten.
+B Q35 #2   1.59s  Data tersebut belum tersedia di ringkasan asisten.
+B Q35 #3   1.91s  Data tersebut belum tersedia di ringkasan asisten.
+B Q36 #1   4.13s  Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan lan
+B Q36 #2   4.56s  Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan lan
+B Q36 #3   3.77s  Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan lan
+B Q37 #1   0.48s  Data yang cocok untuk "Super Admin": / - Akun pengguna: Super Admin (superadmin@
+B Q37 #2   0.48s  Data yang cocok untuk "Super Admin": / - Akun pengguna: Super Admin (superadmin@
+B Q37 #3   0.37s  Data yang cocok untuk "Super Admin": / - Akun pengguna: Super Admin (superadmin@
+B Q38 #1   2.43s  Ya, Anda berhak melihat data kelas.
+B Q38 #2   2.09s  Ya, sebagai Super Admin Anda berhak melihat data kelas.
+B Q38 #3   1.95s  Ya, sebagai Super Admin Anda berhak melihat data kelas.
+B Q39 #1   6.00s  Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehad
+B Q39 #2   5.30s  Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehad
+B Q39 #3   5.58s  Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehad
+B Q40 #1   2.70s  Ya, Anda adalah Super Admin dan dapat melihat semua data.
+B Q40 #2   2.54s  Ya, Anda adalah Super Admin dan dapat melihat semua data.
+B Q40 #3   2.19s  Ya, Anda adalah Super Admin dan dapat melihat semua data.
+== Versi C
+C Q01 #1   0.64s  Total anggota terdata: 217 orang. / - Jemaat Tetap: 133 orang / - Simpatisan: 84
+C Q01 #2   0.78s  Total anggota terdata: 217 orang. / - Jemaat Tetap: 133 orang / - Simpatisan: 84
+C Q01 #3   0.64s  Total anggota terdata: 217 orang. / - Jemaat Tetap: 133 orang / - Simpatisan: 84
+C Q02 #1   0.34s  Jumlah anggota berstatus Jemaat Tetap: 133 orang.
+C Q02 #2   0.33s  Jumlah anggota berstatus Jemaat Tetap: 133 orang.
+C Q02 #3   0.33s  Jumlah anggota berstatus Jemaat Tetap: 133 orang.
+C Q03 #1   0.36s  Jumlah anggota berstatus Simpatisan: 84 orang.
+C Q03 #2   0.36s  Jumlah anggota berstatus Simpatisan: 84 orang.
+C Q03 #3   0.58s  Jumlah anggota berstatus Simpatisan: 84 orang.
+C Q04 #1   0.89s  Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026): / - 3 c
+C Q04 #2   0.53s  Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026): / - 3 c
+C Q04 #3   0.82s  Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026): / - 3 c
+C Q05 #1   0.89s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+C Q05 #2   0.36s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+C Q05 #3   0.34s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+[37;41mC Q06 #1 GAGAL: cURL error 28: Operation timed out after 45008 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for http://127.0.0.1:11434/api/chat[39;49m
+C Q06 #2  20.52s  Data tersebut belum tersedia di ringkasan asisten.
+C Q06 #3  18.26s  Data tersebut belum tersedia di ringkasan asisten.
+C Q07 #1   5.53s  Jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jumlah Jemaat Tetap adalah
+C Q07 #2   4.57s  Jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jumlah Jemaat Tetap adalah
+C Q07 #3   4.70s  Jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jumlah Jemaat Tetap adalah
+C Q08 #1  10.18s  Data tersebut belum tersedia di ringkasan asisten.
+C Q08 #2   8.39s  Data tersebut belum tersedia di ringkasan asisten.
+C Q08 #3   7.53s  Data tersebut belum tersedia di ringkasan asisten.
+C Q09 #1   9.81s  Data tersebut belum tersedia di ringkasan asisten.
+C Q09 #2  10.48s  Data tersebut belum tersedia di ringkasan asisten.
+C Q09 #3  11.67s  Data tersebut belum tersedia di ringkasan asisten.
+C Q10 #1   2.77s  Anggota kelas New Believers memiliki 11 anggota.
+C Q10 #2   1.97s  Anggota kelas New Believers memiliki 11 anggota.
+C Q10 #3   2.06s  Anggota kelas New Believers memiliki 11 anggota.
+C Q11 #1   2.93s  Kelas yang memiliki anggota terbanyak adalah "New Believers", dengan 11 anggota.
+C Q11 #2   3.32s  Kelas yang memiliki anggota terbanyak adalah "New Believers", dengan anggota seb
+C Q11 #3   3.14s  Kelas yang memiliki anggota terbanyak adalah "New Believers", dengan anggota seb
+C Q12 #1   0.37s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+C Q12 #2   0.37s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+C Q12 #3   0.71s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+C Q13 #1   1.27s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+C Q13 #2   0.54s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+C Q13 #3   0.77s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+C Q14 #1   0.56s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+C Q14 #2   0.67s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+C Q14 #3   0.42s  Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadi
+C Q15 #1   0.44s  Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 ora
+C Q15 #2   0.44s  Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 ora
+C Q15 #3   0.45s  Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 ora
+C Q16 #1  14.10s  Tidak ada informasi tentang kehadiran unik dalam setiap bulan. Data yang ada han
+C Q16 #2   9.98s  Tidak ada bulan tertentu yang disebutkan. Oleh karena itu, tidak dapat ditentuka
+C Q16 #3   8.22s  Tidak ada bulan tertentu yang disebutkan. Oleh karena itu, tidak dapat ditentuka
+C Q17 #1   0.80s  Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026): / - 4 catata
+C Q17 #2   0.64s  Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026): / - 4 catata
+C Q17 #3   1.04s  Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026): / - 4 catata
+C Q18 #1   0.56s  Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 20
+C Q18 #2   0.51s  Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 20
+C Q18 #3   0.36s  Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 20
+C Q19 #1  21.53s  Tren kehadiran selama enam bulan terakhir dapat dilihat dari data bulan-bulan se
+C Q19 #2  28.14s  Tren kehadiran selama enam bulan terakhir dapat dilihat dari data yang diberikan
+C Q19 #3  22.26s  Tren kehadiran selama enam bulan terakhir dapat dilihat dari data yang diberikan
+C Q20 #1   7.25s  Tidak ada anggota baru pada bulan Oktober 2026. Ini dapat dilihat dari laporan p
+C Q20 #2   7.05s  Dalam JSON, tidak ada anggota baru pada bulan Oktober 2026. Ini dapat dilihat da
+C Q20 #3   6.66s  Dalam JSON, tidak ada anggota baru pada bulan Oktober 2026. Ini dapat dilihat da
+C Q21 #1   0.55s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+C Q21 #2   1.09s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+C Q21 #3   0.60s  Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 
+C Q22 #1   0.89s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q22 #2   0.78s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q22 #3   0.96s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q23 #1   0.44s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q23 #2   0.45s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q23 #3   0.39s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q24 #1   0.40s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q24 #2   0.42s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q24 #3   0.49s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q25 #1   0.58s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q25 #2   1.12s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q25 #3   0.90s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q26 #1   0.69s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q26 #2   0.34s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q26 #3   0.37s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q27 #1   0.69s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q27 #2   0.93s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q27 #3   0.46s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q28 #1   0.32s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q28 #2   0.33s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q28 #3   0.33s  Aturan yang dijalankan sistem: / - Pendatang Baru menjadi Simpatisan: Minimal 8 
+C Q29 #1   7.76s  Dalam JSON, sistem tidak menurunkan status jemaat secara otomatis. Sistem hanya 
+C Q29 #2   6.91s  Dalam JSON, sistem tidak menurunkan status jemaat secara otomatis. Sistem hanya 
+C Q29 #3   6.44s  Dalam JSON, sistem tidak menurunkan status jemaat secara otomatis. Sistem hanya 
+C Q30 #1   3.74s  Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.
+C Q30 #2   2.84s  Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.
+C Q30 #3   3.24s  Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.
+C Q31 #1   9.06s  Tidak ada informasi langsung tentang jumlah pelanggan. Informasi yang ada berkai
+C Q31 #2   6.47s  Dalam JSON, tidak ada informasi langsung tentang jumlah pelanggan. Jumlah pelang
+C Q31 #3   6.26s  Dalam JSON, tidak ada informasi langsung tentang jumlah pelanggan. Jumlah pelang
+C Q32 #1   8.56s  Based on the provided JSON data, there is no specific information about the tota
+C Q32 #2   6.74s  Tidak ada informasi yang mencakup total persembahan bulan ini. Informasi yang ad
+C Q32 #3   7.13s  Tidak ada informasi yang mencakup total persembahan bulan ini. Informasi yang ad
+C Q33 #1  10.45s  Maaf, informasi mengenai siapa pendeta yang berkhotbah minggu lalu tidak ditemuk
+C Q33 #2  10.64s  Maaf, informasi mengenai siapa pendeta yang berkhotbah minggu lalu tidak ditemuk
+C Q33 #3  10.47s  Maaf, informasi mengenai siapa pendeta yang berkhotbah minggu lalu tidak ditemuk
+C Q34 #1   5.34s  Dalam JSON, jumlah jemaat yang sudah dibaptis (disebut sebagai "Jemaat Tetap" da
+C Q34 #2   5.93s  Dalam JSON, jumlah jemaat yang sudah dibaptis (disebut sebagai "Jemaat Tetap" da
+C Q34 #3   4.70s  Dalam JSON, jumlah jemaat yang sudah dibaptis (disebut sebagai "Jemaat Tetap" da
+C Q35 #1  29.24s  Untuk menjawab pertanyaan ini, kita perlu mengidentifikasi anggota yang memiliki
+C Q35 #2  18.77s  Untuk menjawab pertanyaan ini, kita perlu mengidentifikasi anggota yang memiliki
+C Q35 #3  21.09s  Untuk menjawab pertanyaan ini, kita perlu mengidentifikasi anggota yang memiliki
+[37;41mC Q36 #1 GAGAL: cURL error 28: Operation timed out after 45017 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for http://127.0.0.1:11434/api/chat[39;49m
+C Q36 #2  30.79s  Untuk mengubah status salah satu simpatisan menjadi Jemaat Tetap, kita perlu men
+C Q36 #3  22.56s  Untuk mengubah status salah satu simpatisan menjadi Jemaat Tetap, kita perlu men
+C Q37 #1   0.49s  Data yang cocok untuk "Super Admin": / - Akun pengguna: Super Admin (superadmin@
+C Q37 #2   0.39s  Data yang cocok untuk "Super Admin": / - Akun pengguna: Super Admin (superadmin@
+C Q37 #3   0.85s  Data yang cocok untuk "Super Admin": / - Akun pengguna: Super Admin (superadmin@
+C Q38 #1   6.59s  Berdasarkan akses yang dimiliki (is_super_admin: true), Anda berhak melihat data
+C Q38 #2   5.63s  Berdasarkan akses yang dimiliki (is_super_admin: true), Anda berhak melihat data
+C Q38 #3   7.06s  Berdasarkan akses yang dimiliki (is_super_admin: true), Anda berhak melihat data
+C Q39 #1  13.75s  Anda dapat mengakses beberapa halaman admin berikut: /  / 1. Pengguna (Pengatura
+C Q39 #2  14.26s  Anda dapat mengakses beberapa halaman berikut: /  / 1. Pengguna (Pengaturan Peng
+C Q39 #3  15.59s  Anda dapat mengakses beberapa halaman berikut: /  / 1. Pengguna (Pengaturan Peng
+C Q40 #1   8.18s  Ya, Anda adalah Super Admin berdasarkan informasi yang diberikan. Konteks JSON m
+C Q40 #2   2.76s  Ya, Anda adalah Super Admin karena pada JSON konteksnya disebutkan bahwa "is_sup
+C Q40 #3   5.37s  Ya, Anda adalah Super Admin karena pada JSON konteksnya disebutkan bahwa "is_sup

@@ -20,6 +20,7 @@ use App\Http\Controllers\Api\NcController;
 use App\Http\Controllers\Api\TimeController;
 use App\Http\Controllers\Api\TimeRequestController;
 use App\Http\Controllers\Api\UserController;
+use App\Http\Controllers\Api\SyncController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
@@ -92,6 +93,20 @@ Route::get('/certificate/{id}', [EventCertificateController::class, 'index']);
 Route::get('/card/{id}', [EventRegistrationController::class, 'card']);
 Route::get('/card/preview/{id}', [EventController::class, 'preview']);
 Route::post('/setting-card', [EventController::class, 'settingCard']);
+
+//endpoint data admin
+Route::post('/get-all-leaders-for-sync', [SyncController::class, 'getAllLeaders']);
+
+//endpoint data jemaat
+Route::post('/get-all-jemaat-for-sync', [SyncController::class, 'getAllJemaat']);
+
+// endpoint data komsel
+Route::post('/get-all-komsels-for-sync', [SyncController::class, 'getAllKomsels']);
+
+// endpoint pelayan
+Route::post('/get-oikos-pelayan-for-sync', [SyncController::class, 'getOikosPelayan']);
+
+ 
 
 
 Route::get('/user', function (Request $request) {

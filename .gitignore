@@ -17,3 +17,12 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+# OS
+.DS_Store
+
+# File hasil generate (berisi data pribadi jemaat)
+/public/surat_nikah/
+/public/surat_baptisan/
+/public/surat_penyerahan_anak/
+/public/pp/

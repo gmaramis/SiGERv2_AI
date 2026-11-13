@@ -89,6 +89,7 @@
     <tr>
         <td style="width: 5%">{{ ++$i }}</td>
         <td>{{ $item->nama ?? null }}</td>
+        
         {{-- <td>{{ $item->attendance_type ?? null }}</td> --}}
         <td>{{ $item->amount ?? null }}</td>
     </tr>

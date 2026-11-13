@@ -1,0 +1,20 @@
+{
+    "search": "Super Admin",
+    "member_data_available": true,
+    "user_data_available": true,
+    "members": [],
+    "users": [
+        {
+            "name": "Super Admin",
+            "email": "superadmin@sigerkairos.id",
+            "roles": []
+        },
+        {
+            "name": "Super Admin",
+            "email": "glendpm@gmail.com",
+            "roles": [
+                "super_admin"
+            ]
+        }
+    ]
+}

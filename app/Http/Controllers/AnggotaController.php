@@ -10,9 +10,10 @@ class AnggotaController extends Controller
 {
     public function jemaat_tetap()
     {
-        $tgl_lahir = request('tgl_lahir');
-        $status_nikah = request('status_nikah');
-        $pend_akhir = request('pend_akhir');
+        $tgl_lahir = request()->get('tgl_lahir', null);  // Nilai default null
+        $status_nikah = request()->get('status_nikah', null);
+        $pend_akhir = request()->get('pend_akhir', null);
+        $st_aktif = request()->get('st_aktif', null);
 
         $query = Anggota::query();
         if (!empty($tgl_lahir)) {
@@ -23,6 +24,9 @@ class AnggotaController extends Controller
         }
         if (!empty($pend_akhir)) {
             $query->where('pend_akhir', $pend_akhir);
+        }
+        if (!empty($st_aktif)) {
+        $query->where('st_aktif', $st_aktif);  // Filter berdasarkan status aktif
         }
         $items = $query->where('stat_anggota', 'Jemaat Tetap')->get();
 
@@ -32,9 +36,10 @@ class AnggotaController extends Controller
 
     public function simpatisan()
     {
-        $tgl_lahir = request('tgl_lahir');
-        $status_nikah = request('status_nikah');
-        $pend_akhir = request('pend_akhir');
+        $tgl_lahir = request()->get('tgl_lahir', null);  // Nilai default null
+        $status_nikah = request()->get('status_nikah', null);
+        $pend_akhir = request()->get('pend_akhir', null);
+        $st_aktif = request()->get('st_aktif', null);
 
         $query = Anggota::query();
         if (!empty($tgl_lahir)) {
@@ -46,9 +51,13 @@ class AnggotaController extends Controller
         if (!empty($pend_akhir)) {
             $query->where('pend_akhir', $pend_akhir);
         }
+        if (!empty($st_aktif)) {
+        $query->where('st_aktif', $st_aktif);  // Filter berdasarkan status aktif
+        }
         $items = $query->where('stat_anggota', 'Simpatisan')->get();
 
         $pdf = Pdf::loadView('pages.anggota.report2', compact('items'));
             return $pdf->stream('simpatisan.pdf', ['Attachment' => false]);
     }
+    
 }

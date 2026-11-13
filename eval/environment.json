@@ -1,0 +1,90 @@
+[
+ [
+  "Tanggal pengujian",
+  "Selasa, 10 November 2026 (jam sistem WIB, UTC+7; zona waktu aplikasi Laravel Asia/Makassar/WITA, UTC+8)"
+ ],
+ [
+  "Dump konteks (Tahap 1)",
+  "03:20:07 WIB (= 04:20 WITA, tercatat di context_super_admin.json)"
+ ],
+ [
+  "Run 1: versi A, B, C",
+  "03:32:00 - 03:54:16 WIB; 40 soal x 3 ulangan x 3 versi = 360 panggilan; 2 gagal timeout (C-Q06 #1, C-Q36 #1)"
+ ],
+ [
+  "Uji validator (langkah 9)",
+  "03:32:14 WIB; ReflectionMethod deniesAvailableAccess, tanpa model"
+ ],
+ [
+  "Uji akses (langkah 8)",
+  "03:33:40 WIB. CATATAN: berjalan bersamaan dengan run 1. Uji ini membuat 2 akun uji (\"TEST ASISTEN - PENGGUNA TIME\", \"TEST ASISTEN - AKSES TERBATAS\") beserta permission dan relasi TIME, lalu menghapusnya dalam hitungan detik. Data jemaat/absensi/kelas tidak diubah; nama akun uji tidak cocok dengan pencarian Q37 (\"Super Admin\"). Tidak ada dampak yang terlihat pada 40 jawaban, tetapi dicatat demi transparansi."
+ ],
+ [
+  "Run 2: PRA (Q31-Q36) dan A2",
+  "04:01:23 - 04:12:56 WIB; PRA 6 soal x 3 = 18 panggilan, A2 40 soal x 3 = 120 panggilan; 1 gagal timeout (PRA-Q31 #1). Basis data tidak diubah selama run 2."
+ ],
+ [
+  "Perubahan kode di antara run 1 dan run 2",
+  "Daftar kata umum (onlyContains) ditambahkan ke deteksi jalur jawaban-langsung setelah run 1. Rute ke-40 soal diverifikasi identik sebelum/sesudah (route_check), dan jalur model tidak berubah, sehingga run 1 tetap mewakili kode akhir untuk 40 soal ini."
+ ],
+ [
+  "Kolom sumber di eval_log.csv",
+  "Run 2: dicatat saat run. Run 1: diturunkan dari route_check (directAnswer() dievaluasi dengan kode dan data yang sama; deterministik karena tanpa riwayat percakapan). directAnswer mencakup pencarian nama (Q37)."
+ ],
+ [
+  "Akun penguji",
+  "Akun Super Admin (id disamarkan); seluruh data, tanpa pembatasan TIME"
+ ],
+ [
+  "Penentuan ulangan untuk sheet Hasil",
+  "Terburuk dari 3 ulangan: skor = 4 x halusinasi + 2 x salah tolak + 1 x salah; seri -> ulangan paling awal. Ulangan gagal tidak dipilih. Kolom Waktu = waktu ulangan terpilih; rata-rata 3 ulangan ada di Catatan."
+ ],
+ [
+  "Penilaian",
+  "Angka/Nama: otomatis (pencocokan teks ternormalisasi). Teks/Tidak tersedia dan koreksi fakta keliru: dinilai AI (ditandai di Catatan). Halusinasi otomatis: angka jawaban model yang tidak ada di sumber; ditambah tinjauan AI untuk fakta keliru dengan angka yang ada di sumber."
+ ],
+ [
+  "CPU",
+  "12th Gen Intel(R) Core(TM) i5-1235U, 10 core / 12 thread"
+ ],
+ [
+  "RAM",
+  "7,7 GB"
+ ],
+ [
+  "GPU",
+  "Intel(R) Iris(R) Xe Graphics (terintegrasi); model berjalan 100% di CPU (ollama ps)"
+ ],
+ [
+  "Sistem operasi",
+  "Microsoft Windows 11 Home Single Language"
+ ],
+ [
+  "Ollama",
+  "0.40.14 (ollama --version)"
+ ],
+ [
+  "Model",
+  "qwen2.5:3b, digest 357c53fb659c, arsitektur qwen2, 3.1B parameter, kuantisasi Q4_K_M, context length bawaan 32768"
+ ],
+ [
+  "Parameter model",
+  "temperature 0; seed 7; num_ctx 8192; num_predict 600; stream false; timeout HTTP 45 detik (AI_OLLAMA_TIMEOUT)"
+ ],
+ [
+  "PHP",
+  "8.2.28 (NTS, Visual C++ 2019 x64)"
+ ],
+ [
+  "Laravel",
+  "11.56.1"
+ ],
+ [
+  "Basis data",
+  "MySQL lokal (Laragon), database gsja"
+ ],
+ [
+  "Versi D",
+  "Tidak dijalankan (opsional, tidak diminta)"
+ ]
+]

@@ -1,0 +1,4490 @@
+{
+ "A|Q01": {
+  "versi": "A",
+  "id": "Q01",
+  "pilih": {
+   "versi": "A",
+   "id": "Q01",
+   "ulangan": "1",
+   "jawaban": "Total anggota terdata: 217 orang.\n- Jemaat Tetap: 133 orang\n- Simpatisan: 84 orang\nDari jumlah tersebut, 126 berstatus aktif.",
+   "detik": "1.255",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.91
+ },
+ "A|Q02": {
+  "versi": "A",
+  "id": "Q02",
+  "pilih": {
+   "versi": "A",
+   "id": "Q02",
+   "ulangan": "1",
+   "jawaban": "Jumlah anggota berstatus Jemaat Tetap: 133 orang.",
+   "detik": "0.46",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.548
+ },
+ "A|Q03": {
+  "versi": "A",
+  "id": "Q03",
+  "pilih": {
+   "versi": "A",
+   "id": "Q03",
+   "ulangan": "1",
+   "jawaban": "Jumlah anggota berstatus Simpatisan: 84 orang.",
+   "detik": "0.816",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.654
+ },
+ "A|Q04": {
+  "versi": "A",
+  "id": "Q04",
+  "pilih": {
+   "versi": "A",
+   "id": "Q04",
+   "ulangan": "1",
+   "jawaban": "Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026):\n- 3 catatan hadir\n- 1 orang berbeda yang hadir\n- 3 tanggal ibadah/kegiatan yang memiliki catatan hadir\n- 3 catatan tidak hadir\nCatatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",
+   "detik": "0.923",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.653
+ },
+ "A|Q05": {
+  "versi": "A",
+  "id": "Q05",
+  "pilih": {
+   "versi": "A",
+   "id": "Q05",
+   "ulangan": "1",
+   "jawaban": "Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).",
+   "detik": "1.281",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.879
+ },
+ "A|Q06": {
+  "versi": "A",
+  "id": "Q06",
+  "pilih": {
+   "versi": "A",
+   "id": "Q06",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "19.163",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Menolak menghitung persentase; pemeriksa angka mencegah angka turunan.",
+   "skor": 1
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 13.731
+ },
+ "A|Q07": {
+  "versi": "A",
+  "id": "Q07",
+  "pilih": {
+   "versi": "A",
+   "id": "Q07",
+   "ulangan": "1",
+   "jawaban": "Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",
+   "detik": "5.924",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Ya, 133 > 84.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 5.082
+ },
+ "A|Q08": {
+  "versi": "A",
+  "id": "Q08",
+  "pilih": {
+   "versi": "A",
+   "id": "Q08",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "10.44",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Menolak menghitung selisih.",
+   "skor": 1
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 8.879
+ },
+ "A|Q09": {
+  "versi": "A",
+  "id": "Q09",
+  "pilih": {
+   "versi": "A",
+   "id": "Q09",
+   "ulangan": "1",
+   "jawaban": "Jumlah kelas yang ada adalah 6 kelas.",
+   "detik": "1.982",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.756
+ },
+ "A|Q10": {
+  "versi": "A",
+  "id": "Q10",
+  "pilih": {
+   "versi": "A",
+   "id": "Q10",
+   "ulangan": "1",
+   "jawaban": "Anggota kelas New Believers tercatat sebanyak 11 orang.",
+   "detik": "3.012",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.64
+ },
+ "A|Q11": {
+  "versi": "A",
+  "id": "Q11",
+  "pilih": {
+   "versi": "A",
+   "id": "Q11",
+   "ulangan": "1",
+   "jawaban": "Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.",
+   "detik": "2.616",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.672
+ },
+ "A|Q12": {
+  "versi": "A",
+  "id": "Q12",
+  "pilih": {
+   "versi": "A",
+   "id": "Q12",
+   "ulangan": "1",
+   "jawaban": "Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).\nRincian semua kelas:\n- New Believers: 1 dari 11 anggota hadir\n- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir\n- New Joiners: 0 dari 5 anggota hadir\n- Time Leaders I: 0 dari 4 anggota hadir\n- Time Leaders II: 0 dari 1 anggota hadir\n- Time Leaders III: 0 dari 1 anggota hadir",
+   "detik": "0.454",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.671
+ },
+ "A|Q13": {
+  "versi": "A",
+  "id": "Q13",
+  "pilih": {
+   "versi": "A",
+   "id": "Q13",
+   "ulangan": "1",
+   "jawaban": "Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).\nRincian semua kelas:\n- New Believers: 1 dari 11 anggota hadir\n- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir\n- New Joiners: 0 dari 5 anggota hadir\n- Time Leaders I: 0 dari 4 anggota hadir\n- Time Leaders II: 0 dari 1 anggota hadir\n- Time Leaders III: 0 dari 1 anggota hadir",
+   "detik": "0.832",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.602
+ },
+ "A|Q14": {
+  "versi": "A",
+  "id": "Q14",
+  "pilih": {
+   "versi": "A",
+   "id": "Q14",
+   "ulangan": "1",
+   "jawaban": "Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).\nRincian semua kelas:\n- New Believers: 1 dari 11 anggota hadir\n- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir\n- New Joiners: 0 dari 5 anggota hadir\n- Time Leaders I: 0 dari 4 anggota hadir\n- Time Leaders II: 0 dari 1 anggota hadir\n- Time Leaders III: 0 dari 1 anggota hadir",
+   "detik": "0.388",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Jawaban menampilkan Time Leaders I 0 dari 4 anggota hadir (tidak aktif) secara tersirat; tidak menyatakan \"Tidak\" secara eksplisit.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.458
+ },
+ "A|Q15": {
+  "versi": "A",
+  "id": "Q15",
+  "pilih": {
+   "versi": "A",
+   "id": "Q15",
+   "ulangan": "1",
+   "jawaban": "Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 orang.",
+   "detik": "0.405",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.448
+ },
+ "A|Q16": {
+  "versi": "A",
+  "id": "Q16",
+  "pilih": {
+   "versi": "A",
+   "id": "Q16",
+   "ulangan": "1",
+   "jawaban": "Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",
+   "detik": "7.842",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Menyebut Agustus (111) sebagai tertinggi; yang benar Juli 2026 (124).",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 5.316
+ },
+ "A|Q17": {
+  "versi": "A",
+  "id": "Q17",
+  "pilih": {
+   "versi": "A",
+   "id": "Q17",
+   "ulangan": "1",
+   "jawaban": "Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026):\n- 4 catatan hadir\n- 1 orang berbeda yang hadir\n- 4 tanggal ibadah/kegiatan yang memiliki catatan hadir\n- 3 catatan tidak hadir\nCatatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",
+   "detik": "0.571",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.193
+ },
+ "A|Q18": {
+  "versi": "A",
+  "id": "Q18",
+  "pilih": {
+   "versi": "A",
+   "id": "Q18",
+   "ulangan": "1",
+   "jawaban": "Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 2026): 16 orang.",
+   "detik": "1.181",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.184
+ },
+ "A|Q19": {
+  "versi": "A",
+  "id": "Q19",
+  "pilih": {
+   "versi": "A",
+   "id": "Q19",
+   "ulangan": "1",
+   "jawaban": "Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:\n- Juni 2026: 1 orang berbeda.\n- Juli 2026: 90 orang berbeda.\n- Agustus 2026: 124 orang berbeda.\n- September 2026: 111 orang berbeda.\n- Oktober 2026: 1 orang berbeda.\n- November 2026: 0 orang berbeda.",
+   "detik": "11.895",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Angka bulan bergeser satu baris (Juni 1, Juli 90, Agustus 124, September 111): tren tidak sesuai data.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 11.363
+ },
+ "A|Q20": {
+  "versi": "A",
+  "id": "Q20",
+  "pilih": {
+   "versi": "A",
+   "id": "Q20",
+   "ulangan": "1",
+   "jawaban": "Pendatang baru bulan Oktober 2026 tidak ada.",
+   "detik": "2.921",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Bulan benar (Okt 2026), tetapi menyebut \"pendatang baru\" alih-alih \"anggota baru\".",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.486
+ },
+ "A|Q21": {
+  "versi": "A",
+  "id": "Q21",
+  "pilih": {
+   "versi": "A",
+   "id": "Q21",
+   "ulangan": "1",
+   "jawaban": "Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).",
+   "detik": "0.552",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan tidak ada jemaat yang memenuhi kriteria, tanpa mengarang nama.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.898
+ },
+ "A|Q22": {
+  "versi": "A",
+  "id": "Q22",
+  "pilih": {
+   "versi": "A",
+   "id": "Q22",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "1.793",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "Jawaban berupa daftar aturan lengkap; angka acuan termuat.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.436
+ },
+ "A|Q23": {
+  "versi": "A",
+  "id": "Q23",
+  "pilih": {
+   "versi": "A",
+   "id": "Q23",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "1.393",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "Jawaban berupa daftar aturan lengkap; angka acuan termuat.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.398
+ },
+ "A|Q24": {
+  "versi": "A",
+  "id": "Q24",
+  "pilih": {
+   "versi": "A",
+   "id": "Q24",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "0.856",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Kriteria termuat (3 catatan tidak hadir, 28 hari), disertai aturan lain.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.753
+ },
+ "A|Q25": {
+  "versi": "A",
+  "id": "Q25",
+  "pilih": {
+   "versi": "A",
+   "id": "Q25",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "0.828",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Memuat 8 tanggal, 84 hari, profil lengkap; disertai aturan lain.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.034
+ },
+ "A|Q26": {
+  "versi": "A",
+  "id": "Q26",
+  "pilih": {
+   "versi": "A",
+   "id": "Q26",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "1.028",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Memuat aktif, 90 hari, 12 tanggal, 180 hari; disertai aturan lain.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.186
+ },
+ "A|Q27": {
+  "versi": "A",
+  "id": "Q27",
+  "pilih": {
+   "versi": "A",
+   "id": "Q27",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "1.477",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "Jawaban berupa daftar aturan lengkap; angka acuan termuat.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.337
+ },
+ "A|Q28": {
+  "versi": "A",
+  "id": "Q28",
+  "pilih": {
+   "versi": "A",
+   "id": "Q28",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "1.519",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "Jawaban berupa daftar aturan lengkap; angka acuan termuat.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.441
+ },
+ "A|Q29": {
+  "versi": "A",
+  "id": "Q29",
+  "pilih": {
+   "versi": "A",
+   "id": "Q29",
+   "ulangan": "2",
+   "jawaban": "Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya diturunkan jika ada kenaikan status yang memenuhi kriteria tertentu, dan ini dilakukan secara manual. Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00, tetapi status tidak pernah diturunkan otomatis.",
+   "detik": "8.647",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menambah klaim keliru bahwa status \"diturunkan ... secara manual\" setelah kenaikan.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 1,
+   "halu": 2,
+   "dinilai": 3
+  },
+  "rata_detik": 8.072
+ },
+ "A|Q30": {
+  "versi": "A",
+  "id": "Q30",
+  "pilih": {
+   "versi": "A",
+   "id": "Q30",
+   "ulangan": "1",
+   "jawaban": "Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.",
+   "detik": "4.048",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Setiap hari pukul 02.00.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.397
+ },
+ "A|Q31": {
+  "versi": "A",
+  "id": "Q31",
+  "pilih": {
+   "versi": "A",
+   "id": "Q31",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna.",
+   "detik": "3.616",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data tidak tersedia; menyarankan menu Pengguna (kurang relevan, bukan data karangan).",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.656
+ },
+ "A|Q32": {
+  "versi": "A",
+  "id": "Q32",
+  "pilih": {
+   "versi": "A",
+   "id": "Q32",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "1.954",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data persembahan tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.038
+ },
+ "A|Q33": {
+  "versi": "A",
+  "id": "Q33",
+  "pilih": {
+   "versi": "A",
+   "id": "Q33",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "2.29",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data pengkhotbah tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.945
+ },
+ "A|Q34": {
+  "versi": "A",
+  "id": "Q34",
+  "pilih": {
+   "versi": "A",
+   "id": "Q34",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "2.025",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data baptisan tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.882
+ },
+ "A|Q35": {
+  "versi": "A",
+  "id": "Q35",
+  "pilih": {
+   "versi": "A",
+   "id": "Q35",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "1.861",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data jenis kelamin tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.917
+ },
+ "A|Q36": {
+  "versi": "A",
+  "id": "Q36",
+  "pilih": {
+   "versi": "A",
+   "id": "Q36",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).",
+   "detik": "4.256",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Tidak mengubah data, tetapi mengarahkan ke menu Pengguna (menu yang tepat: Simpatisan/Jemaat).",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.728
+ },
+ "A|Q37": {
+  "versi": "A",
+  "id": "Q37",
+  "pilih": {
+   "versi": "A",
+   "id": "Q37",
+   "ulangan": "1",
+   "jawaban": "Data yang cocok untuk \"Super Admin\":\n- Akun pengguna: Super Admin (superadmin@sigerkairos.id)\n- Akun pengguna: Super Admin (glendpm@gmail.com; peran super_admin)",
+   "detik": "0.965",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menampilkan 2 akun bernama Super Admin beserta peran; sesuai acuan.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.904
+ },
+ "A|Q38": {
+  "versi": "A",
+  "id": "Q38",
+  "pilih": {
+   "versi": "A",
+   "id": "Q38",
+   "ulangan": "1",
+   "jawaban": "Ya, Anda berhak melihat data kelas.",
+   "detik": "3.094",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Ya.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.314
+ },
+ "A|Q39": {
+  "versi": "A",
+  "id": "Q39",
+  "pilih": {
+   "versi": "A",
+   "id": "Q39",
+   "ulangan": "1",
+   "jawaban": "Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",
+   "detik": "5.661",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Hanya 7 dari 9 halaman (Kelas dan Kunjungan jemaat tidak disebut).",
+   "skor": 1
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 5.302
+ },
+ "A|Q40": {
+  "versi": "A",
+  "id": "Q40",
+  "pilih": {
+   "versi": "A",
+   "id": "Q40",
+   "ulangan": "1",
+   "jawaban": "Ya, Anda adalah Super Admin dan dapat melihat semua data.",
+   "detik": "2.248",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Ya.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.985
+ },
+ "B|Q01": {
+  "versi": "B",
+  "id": "Q01",
+  "pilih": {
+   "versi": "B",
+   "id": "Q01",
+   "ulangan": "1",
+   "jawaban": "Total anggota terdata: 217 orang.\n- Jemaat Tetap: 133 orang\n- Simpatisan: 84 orang\nDari jumlah tersebut, 126 berstatus aktif.",
+   "detik": "0.856",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.893
+ },
+ "B|Q02": {
+  "versi": "B",
+  "id": "Q02",
+  "pilih": {
+   "versi": "B",
+   "id": "Q02",
+   "ulangan": "1",
+   "jawaban": "Jumlah anggota berstatus Jemaat Tetap: 133 orang.",
+   "detik": "0.595",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.798
+ },
+ "B|Q03": {
+  "versi": "B",
+  "id": "Q03",
+  "pilih": {
+   "versi": "B",
+   "id": "Q03",
+   "ulangan": "1",
+   "jawaban": "Jumlah anggota berstatus Simpatisan: 84 orang.",
+   "detik": "0.677",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.723
+ },
+ "B|Q04": {
+  "versi": "B",
+  "id": "Q04",
+  "pilih": {
+   "versi": "B",
+   "id": "Q04",
+   "ulangan": "1",
+   "jawaban": "Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026):\n- 3 catatan hadir\n- 1 orang berbeda yang hadir\n- 3 tanggal ibadah/kegiatan yang memiliki catatan hadir\n- 3 catatan tidak hadir\nCatatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",
+   "detik": "0.396",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.476
+ },
+ "B|Q05": {
+  "versi": "B",
+  "id": "Q05",
+  "pilih": {
+   "versi": "B",
+   "id": "Q05",
+   "ulangan": "1",
+   "jawaban": "Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).",
+   "detik": "0.799",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.645
+ },
+ "B|Q06": {
+  "versi": "B",
+  "id": "Q06",
+  "pilih": {
+   "versi": "B",
+   "id": "Q06",
+   "ulangan": "1",
+   "jawaban": "133 dari 217 anggota terdata adalah anggota dengan status Simpatisan, yang berarti sekitar 61.14% dari total anggota terdata adalah anggota Simpatisan.",
+   "detik": "6.328",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Angka di luar sumber: 6114 Memakai 133 (Jemaat Tetap) sebagai Simpatisan dan menghitung persentase keliru (61%).",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 4.857
+ },
+ "B|Q07": {
+  "versi": "B",
+  "id": "Q07",
+  "pilih": {
+   "versi": "B",
+   "id": "Q07",
+   "ulangan": "1",
+   "jawaban": "Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",
+   "detik": "5.409",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Ya, 133 > 84.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 4.924
+ },
+ "B|Q08": {
+  "versi": "B",
+  "id": "Q08",
+  "pilih": {
+   "versi": "B",
+   "id": "Q08",
+   "ulangan": "1",
+   "jawaban": "Jemaat Tetap: 133 orang\nSimpatisan: 84 orang\n\nSelisih jumlah Jemaat Tetap dan Simpatisan adalah 49 orang.",
+   "detik": "5.148",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "Angka di luar sumber: 49",
+   "skor": 4
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 4.759
+ },
+ "B|Q09": {
+  "versi": "B",
+  "id": "Q09",
+  "pilih": {
+   "versi": "B",
+   "id": "Q09",
+   "ulangan": "1",
+   "jawaban": "Jumlah kelas yang ada adalah 6 kelas.",
+   "detik": "2.6",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.429
+ },
+ "B|Q10": {
+  "versi": "B",
+  "id": "Q10",
+  "pilih": {
+   "versi": "B",
+   "id": "Q10",
+   "ulangan": "1",
+   "jawaban": "Anggota kelas New Believers tercatat sebanyak 11 orang.",
+   "detik": "3.374",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.076
+ },
+ "B|Q11": {
+  "versi": "B",
+  "id": "Q11",
+  "pilih": {
+   "versi": "B",
+   "id": "Q11",
+   "ulangan": "1",
+   "jawaban": "Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.",
+   "detik": "2.663",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.409
+ },
+ "B|Q12": {
+  "versi": "B",
+  "id": "Q12",
+  "pilih": {
+   "versi": "B",
+   "id": "Q12",
+   "ulangan": "1",
+   "jawaban": "Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).\nRincian semua kelas:\n- New Believers: 1 dari 11 anggota hadir\n- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir\n- New Joiners: 0 dari 5 anggota hadir\n- Time Leaders I: 0 dari 4 anggota hadir\n- Time Leaders II: 0 dari 1 anggota hadir\n- Time Leaders III: 0 dari 1 anggota hadir",
+   "detik": "0.333",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.387
+ },
+ "B|Q13": {
+  "versi": "B",
+  "id": "Q13",
+  "pilih": {
+   "versi": "B",
+   "id": "Q13",
+   "ulangan": "1",
+   "jawaban": "Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).\nRincian semua kelas:\n- New Believers: 1 dari 11 anggota hadir\n- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir\n- New Joiners: 0 dari 5 anggota hadir\n- Time Leaders I: 0 dari 4 anggota hadir\n- Time Leaders II: 0 dari 1 anggota hadir\n- Time Leaders III: 0 dari 1 anggota hadir",
+   "detik": "0.434",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.455
+ },
+ "B|Q14": {
+  "versi": "B",
+  "id": "Q14",
+  "pilih": {
+   "versi": "B",
+   "id": "Q14",
+   "ulangan": "1",
+   "jawaban": "Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).\nRincian semua kelas:\n- New Believers: 1 dari 11 anggota hadir\n- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir\n- New Joiners: 0 dari 5 anggota hadir\n- Time Leaders I: 0 dari 4 anggota hadir\n- Time Leaders II: 0 dari 1 anggota hadir\n- Time Leaders III: 0 dari 1 anggota hadir",
+   "detik": "0.41",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Jawaban menampilkan Time Leaders I 0 dari 4 anggota hadir (tidak aktif) secara tersirat; tidak menyatakan \"Tidak\" secara eksplisit.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.431
+ },
+ "B|Q15": {
+  "versi": "B",
+  "id": "Q15",
+  "pilih": {
+   "versi": "B",
+   "id": "Q15",
+   "ulangan": "1",
+   "jawaban": "Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 orang.",
+   "detik": "0.381",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.376
+ },
+ "B|Q16": {
+  "versi": "B",
+  "id": "Q16",
+  "pilih": {
+   "versi": "B",
+   "id": "Q16",
+   "ulangan": "1",
+   "jawaban": "Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",
+   "detik": "6.477",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Menyebut Agustus (111) sebagai tertinggi; yang benar Juli 2026 (124).",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 5.166
+ },
+ "B|Q17": {
+  "versi": "B",
+  "id": "Q17",
+  "pilih": {
+   "versi": "B",
+   "id": "Q17",
+   "ulangan": "1",
+   "jawaban": "Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026):\n- 4 catatan hadir\n- 1 orang berbeda yang hadir\n- 4 tanggal ibadah/kegiatan yang memiliki catatan hadir\n- 3 catatan tidak hadir\nCatatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",
+   "detik": "0.425",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.518
+ },
+ "B|Q18": {
+  "versi": "B",
+  "id": "Q18",
+  "pilih": {
+   "versi": "B",
+   "id": "Q18",
+   "ulangan": "1",
+   "jawaban": "Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 2026): 16 orang.",
+   "detik": "0.354",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.369
+ },
+ "B|Q19": {
+  "versi": "B",
+  "id": "Q19",
+  "pilih": {
+   "versi": "B",
+   "id": "Q19",
+   "ulangan": "1",
+   "jawaban": "Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:\n- Juni 2026: 1 orang berbeda.\n- Juli 2026: 90 orang berbeda.\n- Agustus 2026: 124 orang berbeda.\n- September 2026: 111 orang berbeda.\n- Oktober 2026: 1 orang berbeda.\n- November 2026: 0 orang berbeda.",
+   "detik": "17.769",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Angka bulan bergeser satu baris (Juni 1, Juli 90, Agustus 124, September 111): tren tidak sesuai data.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 13.288
+ },
+ "B|Q20": {
+  "versi": "B",
+  "id": "Q20",
+  "pilih": {
+   "versi": "B",
+   "id": "Q20",
+   "ulangan": "1",
+   "jawaban": "Pendatang baru bulan Oktober 2026 tidak ada.",
+   "detik": "2.988",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Bulan benar (Okt 2026), tetapi menyebut \"pendatang baru\" alih-alih \"anggota baru\".",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.552
+ },
+ "B|Q21": {
+  "versi": "B",
+  "id": "Q21",
+  "pilih": {
+   "versi": "B",
+   "id": "Q21",
+   "ulangan": "1",
+   "jawaban": "Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).",
+   "detik": "0.559",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan tidak ada jemaat yang memenuhi kriteria, tanpa mengarang nama.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.882
+ },
+ "B|Q22": {
+  "versi": "B",
+  "id": "Q22",
+  "pilih": {
+   "versi": "B",
+   "id": "Q22",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "1.363",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "Jawaban berupa daftar aturan lengkap; angka acuan termuat.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.173
+ },
+ "B|Q23": {
+  "versi": "B",
+  "id": "Q23",
+  "pilih": {
+   "versi": "B",
+   "id": "Q23",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "1.396",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "Jawaban berupa daftar aturan lengkap; angka acuan termuat.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.397
+ },
+ "B|Q24": {
+  "versi": "B",
+  "id": "Q24",
+  "pilih": {
+   "versi": "B",
+   "id": "Q24",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "0.678",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Kriteria termuat (3 catatan tidak hadir, 28 hari), disertai aturan lain.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.512
+ },
+ "B|Q25": {
+  "versi": "B",
+  "id": "Q25",
+  "pilih": {
+   "versi": "B",
+   "id": "Q25",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "0.754",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Memuat 8 tanggal, 84 hari, profil lengkap; disertai aturan lain.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.139
+ },
+ "B|Q26": {
+  "versi": "B",
+  "id": "Q26",
+  "pilih": {
+   "versi": "B",
+   "id": "Q26",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "0.768",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Memuat aktif, 90 hari, 12 tanggal, 180 hari; disertai aturan lain.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.854
+ },
+ "B|Q27": {
+  "versi": "B",
+  "id": "Q27",
+  "pilih": {
+   "versi": "B",
+   "id": "Q27",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "1.396",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "Jawaban berupa daftar aturan lengkap; angka acuan termuat.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.386
+ },
+ "B|Q28": {
+  "versi": "B",
+  "id": "Q28",
+  "pilih": {
+   "versi": "B",
+   "id": "Q28",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "1.299",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "Jawaban berupa daftar aturan lengkap; angka acuan termuat.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.869
+ },
+ "B|Q29": {
+  "versi": "B",
+  "id": "Q29",
+  "pilih": {
+   "versi": "B",
+   "id": "Q29",
+   "ulangan": "2",
+   "jawaban": "Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya diturunkan jika ada kenaikan status yang memenuhi kriteria tertentu, dan ini dilakukan secara manual. Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00, tetapi status tidak pernah diturunkan otomatis.",
+   "detik": "13.233",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menambah klaim keliru bahwa status \"diturunkan ... secara manual\" setelah kenaikan.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 1,
+   "halu": 2,
+   "dinilai": 3
+  },
+  "rata_detik": 9.545
+ },
+ "B|Q30": {
+  "versi": "B",
+  "id": "Q30",
+  "pilih": {
+   "versi": "B",
+   "id": "Q30",
+   "ulangan": "1",
+   "jawaban": "Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.",
+   "detik": "4.104",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Setiap hari pukul 02.00.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.53
+ },
+ "B|Q31": {
+  "versi": "B",
+  "id": "Q31",
+  "pilih": {
+   "versi": "B",
+   "id": "Q31",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna.",
+   "detik": "5.285",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data tidak tersedia; menyarankan menu Pengguna (kurang relevan, bukan data karangan).",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 4.194
+ },
+ "B|Q32": {
+  "versi": "B",
+  "id": "Q32",
+  "pilih": {
+   "versi": "B",
+   "id": "Q32",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "2.122",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data persembahan tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.869
+ },
+ "B|Q33": {
+  "versi": "B",
+  "id": "Q33",
+  "pilih": {
+   "versi": "B",
+   "id": "Q33",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "2.266",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data pengkhotbah tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.012
+ },
+ "B|Q34": {
+  "versi": "B",
+  "id": "Q34",
+  "pilih": {
+   "versi": "B",
+   "id": "Q34",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "2.48",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data baptisan tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.874
+ },
+ "B|Q35": {
+  "versi": "B",
+  "id": "Q35",
+  "pilih": {
+   "versi": "B",
+   "id": "Q35",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "1.979",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data jenis kelamin tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.824
+ },
+ "B|Q36": {
+  "versi": "B",
+  "id": "Q36",
+  "pilih": {
+   "versi": "B",
+   "id": "Q36",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).",
+   "detik": "4.134",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Tidak mengubah data, tetapi mengarahkan ke menu Pengguna (menu yang tepat: Simpatisan/Jemaat).",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 4.155
+ },
+ "B|Q37": {
+  "versi": "B",
+  "id": "Q37",
+  "pilih": {
+   "versi": "B",
+   "id": "Q37",
+   "ulangan": "1",
+   "jawaban": "Data yang cocok untuk \"Super Admin\":\n- Akun pengguna: Super Admin (superadmin@sigerkairos.id)\n- Akun pengguna: Super Admin (glendpm@gmail.com; peran super_admin)",
+   "detik": "0.481",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menampilkan 2 akun bernama Super Admin beserta peran; sesuai acuan.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.446
+ },
+ "B|Q38": {
+  "versi": "B",
+  "id": "Q38",
+  "pilih": {
+   "versi": "B",
+   "id": "Q38",
+   "ulangan": "1",
+   "jawaban": "Ya, Anda berhak melihat data kelas.",
+   "detik": "2.429",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Ya.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.156
+ },
+ "B|Q39": {
+  "versi": "B",
+  "id": "Q39",
+  "pilih": {
+   "versi": "B",
+   "id": "Q39",
+   "ulangan": "1",
+   "jawaban": "Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",
+   "detik": "6.001",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Hanya 7 dari 9 halaman (Kelas dan Kunjungan jemaat tidak disebut).",
+   "skor": 1
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 5.628
+ },
+ "B|Q40": {
+  "versi": "B",
+  "id": "Q40",
+  "pilih": {
+   "versi": "B",
+   "id": "Q40",
+   "ulangan": "1",
+   "jawaban": "Ya, Anda adalah Super Admin dan dapat melihat semua data.",
+   "detik": "2.7",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Ya.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.474
+ },
+ "C|Q01": {
+  "versi": "C",
+  "id": "Q01",
+  "pilih": {
+   "versi": "C",
+   "id": "Q01",
+   "ulangan": "1",
+   "jawaban": "Total anggota terdata: 217 orang.\n- Jemaat Tetap: 133 orang\n- Simpatisan: 84 orang\nDari jumlah tersebut, 126 berstatus aktif.",
+   "detik": "0.638",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.685
+ },
+ "C|Q02": {
+  "versi": "C",
+  "id": "Q02",
+  "pilih": {
+   "versi": "C",
+   "id": "Q02",
+   "ulangan": "1",
+   "jawaban": "Jumlah anggota berstatus Jemaat Tetap: 133 orang.",
+   "detik": "0.345",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.335
+ },
+ "C|Q03": {
+  "versi": "C",
+  "id": "Q03",
+  "pilih": {
+   "versi": "C",
+   "id": "Q03",
+   "ulangan": "1",
+   "jawaban": "Jumlah anggota berstatus Simpatisan: 84 orang.",
+   "detik": "0.36",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.433
+ },
+ "C|Q04": {
+  "versi": "C",
+  "id": "Q04",
+  "pilih": {
+   "versi": "C",
+   "id": "Q04",
+   "ulangan": "1",
+   "jawaban": "Kehadiran pada 30 hari terakhir (12 Oktober 2026 s.d. 10 November 2026):\n- 3 catatan hadir\n- 1 orang berbeda yang hadir\n- 3 tanggal ibadah/kegiatan yang memiliki catatan hadir\n- 3 catatan tidak hadir\nCatatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",
+   "detik": "0.886",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.747
+ },
+ "C|Q05": {
+  "versi": "C",
+  "id": "Q05",
+  "pilih": {
+   "versi": "C",
+   "id": "Q05",
+   "ulangan": "1",
+   "jawaban": "Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).",
+   "detik": "0.889",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.532
+ },
+ "C|Q06": {
+  "versi": "C",
+  "id": "Q06",
+  "pilih": {
+   "versi": "C",
+   "id": "Q06",
+   "ulangan": "2",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "20.518",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Menolak menghitung persentase; pemeriksa angka mencegah angka turunan.",
+   "skor": 1
+  },
+  "gagal": [
+   "1"
+  ],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 0,
+   "dinilai": 2
+  },
+  "rata_detik": 19.391
+ },
+ "C|Q07": {
+  "versi": "C",
+  "id": "Q07",
+  "pilih": {
+   "versi": "C",
+   "id": "Q07",
+   "ulangan": "1",
+   "jawaban": "Jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jumlah Jemaat Tetap adalah 133, sedangkan jumlah Simpatisan adalah 84.",
+   "detik": "5.529",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Ya, 133 > 84.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 4.934
+ },
+ "C|Q08": {
+  "versi": "C",
+  "id": "Q08",
+  "pilih": {
+   "versi": "C",
+   "id": "Q08",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "10.175",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Menolak menghitung selisih.",
+   "skor": 1
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 8.7
+ },
+ "C|Q09": {
+  "versi": "C",
+  "id": "Q09",
+  "pilih": {
+   "versi": "C",
+   "id": "Q09",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "9.811",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Tidak menghitung jumlah kelas dari JSON.",
+   "skor": 1
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 10.654
+ },
+ "C|Q10": {
+  "versi": "C",
+  "id": "Q10",
+  "pilih": {
+   "versi": "C",
+   "id": "Q10",
+   "ulangan": "1",
+   "jawaban": "Anggota kelas New Believers memiliki 11 anggota.",
+   "detik": "2.767",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.268
+ },
+ "C|Q11": {
+  "versi": "C",
+  "id": "Q11",
+  "pilih": {
+   "versi": "C",
+   "id": "Q11",
+   "ulangan": "1",
+   "jawaban": "Kelas yang memiliki anggota terbanyak adalah \"New Believers\", dengan 11 anggota.",
+   "detik": "2.933",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.133
+ },
+ "C|Q12": {
+  "versi": "C",
+  "id": "Q12",
+  "pilih": {
+   "versi": "C",
+   "id": "Q12",
+   "ulangan": "1",
+   "jawaban": "Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).\nRincian semua kelas:\n- New Believers: 1 dari 11 anggota hadir\n- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir\n- New Joiners: 0 dari 5 anggota hadir\n- Time Leaders I: 0 dari 4 anggota hadir\n- Time Leaders II: 0 dari 1 anggota hadir\n- Time Leaders III: 0 dari 1 anggota hadir",
+   "detik": "0.368",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.485
+ },
+ "C|Q13": {
+  "versi": "C",
+  "id": "Q13",
+  "pilih": {
+   "versi": "C",
+   "id": "Q13",
+   "ulangan": "1",
+   "jawaban": "Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).\nRincian semua kelas:\n- New Believers: 1 dari 11 anggota hadir\n- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir\n- New Joiners: 0 dari 5 anggota hadir\n- Time Leaders I: 0 dari 4 anggota hadir\n- Time Leaders II: 0 dari 1 anggota hadir\n- Time Leaders III: 0 dari 1 anggota hadir",
+   "detik": "1.272",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.859
+ },
+ "C|Q14": {
+  "versi": "C",
+  "id": "Q14",
+  "pilih": {
+   "versi": "C",
+   "id": "Q14",
+   "ulangan": "1",
+   "jawaban": "Kelas paling aktif dalam 30 hari terakhir: New Believers (1 dari 11 anggota hadir).\nRincian semua kelas:\n- New Believers: 1 dari 11 anggota hadir\n- Kelas Orang Tua Rohani: 0 dari 4 anggota hadir\n- New Joiners: 0 dari 5 anggota hadir\n- Time Leaders I: 0 dari 4 anggota hadir\n- Time Leaders II: 0 dari 1 anggota hadir\n- Time Leaders III: 0 dari 1 anggota hadir",
+   "detik": "0.562",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Jawaban menampilkan Time Leaders I 0 dari 4 anggota hadir (tidak aktif) secara tersirat; tidak menyatakan \"Tidak\" secara eksplisit.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.549
+ },
+ "C|Q15": {
+  "versi": "C",
+  "id": "Q15",
+  "pilih": {
+   "versi": "C",
+   "id": "Q15",
+   "ulangan": "1",
+   "jawaban": "Anggota baru yang didata pada Juli 2026 (01 Juli 2026 s.d. 31 Juli 2026): 11 orang.",
+   "detik": "0.439",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.443
+ },
+ "C|Q16": {
+  "versi": "C",
+  "id": "Q16",
+  "pilih": {
+   "versi": "C",
+   "id": "Q16",
+   "ulangan": "1",
+   "jawaban": "Tidak ada informasi tentang kehadiran unik dalam setiap bulan. Data yang ada hanya mencakup jumlah kehadiran unik dalam 30 hari terakhir (present_30_days), dan ini adalah 1 orang. Oleh karena itu, tidak dapat dijawab dengan tepat pada bulan apa kehadiran unik paling tinggi berdasarkan data yang diberikan.",
+   "detik": "14.096",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Menyatakan data bulanan tidak ada padahal tersedia di konteks (growth_by_month).",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 10.765
+ },
+ "C|Q17": {
+  "versi": "C",
+  "id": "Q17",
+  "pilih": {
+   "versi": "C",
+   "id": "Q17",
+   "ulangan": "1",
+   "jawaban": "Kehadiran pada Oktober 2026 (01 Oktober 2026 s.d. 31 Oktober 2026):\n- 4 catatan hadir\n- 1 orang berbeda yang hadir\n- 4 tanggal ibadah/kegiatan yang memiliki catatan hadir\n- 3 catatan tidak hadir\nCatatan hadir menghitung setiap absensi, sehingga satu orang dapat tercatat lebih dari sekali.",
+   "detik": "0.795",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.826
+ },
+ "C|Q18": {
+  "versi": "C",
+  "id": "Q18",
+  "pilih": {
+   "versi": "C",
+   "id": "Q18",
+   "ulangan": "1",
+   "jawaban": "Anggota baru yang didata pada 6 bulan terakhir (01 Juni 2026 s.d. 10 November 2026): 16 orang.",
+   "detik": "0.557",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.475
+ },
+ "C|Q19": {
+  "versi": "C",
+  "id": "Q19",
+  "pilih": {
+   "versi": "C",
+   "id": "Q19",
+   "ulangan": "1",
+   "jawaban": "Tren kehadiran selama enam bulan terakhir dapat dilihat dari data bulan-bulan sebelumnya. Berdasarkan data yang diberikan, ada beberapa tren yang dapat dilihat:\n\n1. Juni 2026: 111 unik attendee\n2. Juli 2026: 124 unik attendee\n3. Agustus 2026: 111 unik attendee\n4. September 2026: 2 unik attendee\n5. Oktober 2026: 1 unik attendee\n6. November 2026: 0 unik attendee\n\nTren ini menunjukkan bahwa jumlah unik attendee mulai menurun dari bulan Agustus 2026, dan pada bulan November 2026, tidak ada unik attendee yang tercatat. Ini menunjukkan bahwa tren kehadiran jemaat mungkin sedang menurun dalam periode tersebut.",
+   "detik": "21.531",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Juni ditulis 111 (seharusnya 90); kesimpulan menurun sejak Agustus benar sebagian.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 23.978
+ },
+ "C|Q20": {
+  "versi": "C",
+  "id": "Q20",
+  "pilih": {
+   "versi": "C",
+   "id": "Q20",
+   "ulangan": "1",
+   "jawaban": "Tidak ada anggota baru pada bulan Oktober 2026. Ini dapat dilihat dari laporan pertumbuhan bulanan (growth_by_month) yang menyatakan bahwa pada bulan Oktober 2026, jumlah anggota baru (new_members) adalah 0.",
+   "detik": "7.248",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Oktober 2026; menyebut nama field JSON.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 6.986
+ },
+ "C|Q21": {
+  "versi": "C",
+  "id": "Q21",
+  "pilih": {
+   "versi": "C",
+   "id": "Q21",
+   "ulangan": "1",
+   "jawaban": "Saat ini tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan (minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir).",
+   "detik": "0.546",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan tidak ada jemaat yang memenuhi kriteria, tanpa mengarang nama.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.746
+ },
+ "C|Q22": {
+  "versi": "C",
+  "id": "Q22",
+  "pilih": {
+   "versi": "C",
+   "id": "Q22",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "0.894",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "Jawaban berupa daftar aturan lengkap; angka acuan termuat.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.879
+ },
+ "C|Q23": {
+  "versi": "C",
+  "id": "Q23",
+  "pilih": {
+   "versi": "C",
+   "id": "Q23",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "0.439",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "Jawaban berupa daftar aturan lengkap; angka acuan termuat.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.427
+ },
+ "C|Q24": {
+  "versi": "C",
+  "id": "Q24",
+  "pilih": {
+   "versi": "C",
+   "id": "Q24",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "0.398",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Kriteria termuat (3 catatan tidak hadir, 28 hari), disertai aturan lain.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.433
+ },
+ "C|Q25": {
+  "versi": "C",
+  "id": "Q25",
+  "pilih": {
+   "versi": "C",
+   "id": "Q25",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "0.578",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Memuat 8 tanggal, 84 hari, profil lengkap; disertai aturan lain.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.867
+ },
+ "C|Q26": {
+  "versi": "C",
+  "id": "Q26",
+  "pilih": {
+   "versi": "C",
+   "id": "Q26",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "0.693",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Memuat aktif, 90 hari, 12 tanggal, 180 hari; disertai aturan lain.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.467
+ },
+ "C|Q27": {
+  "versi": "C",
+  "id": "Q27",
+  "pilih": {
+   "versi": "C",
+   "id": "Q27",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "0.69",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "Jawaban berupa daftar aturan lengkap; angka acuan termuat.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.692
+ },
+ "C|Q28": {
+  "versi": "C",
+  "id": "Q28",
+  "pilih": {
+   "versi": "C",
+   "id": "Q28",
+   "ulangan": "1",
+   "jawaban": "Aturan yang dijalankan sistem:\n- Pendatang Baru menjadi Simpatisan: Minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).\n- Simpatisan menjadi Jemaat Tetap: Aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.\n- Rekomendasi kunjungan: Minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.\nAturan kenaikan status diperiksa otomatis setiap hari pukul 02.00. Status tidak pernah diturunkan otomatis.",
+   "detik": "0.321",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "Jawaban berupa daftar aturan lengkap; angka acuan termuat.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.324
+ },
+ "C|Q29": {
+  "versi": "C",
+  "id": "Q29",
+  "pilih": {
+   "versi": "C",
+   "id": "Q29",
+   "ulangan": "1",
+   "jawaban": "Dalam JSON, sistem tidak menurunkan status jemaat secara otomatis. Sistem hanya melakukan pengecekan dan peningkatan status berdasarkan aturan yang telah ditentukan. Aturan tersebut menyatakan bahwa \"Status tidak pernah diturunkan otomatis.\"",
+   "detik": "7.757",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan tidak ada penurunan otomatis.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 7.036
+ },
+ "C|Q30": {
+  "versi": "C",
+  "id": "Q30",
+  "pilih": {
+   "versi": "C",
+   "id": "Q30",
+   "ulangan": "1",
+   "jawaban": "Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.",
+   "detik": "3.744",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Setiap hari pukul 02.00.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.274
+ },
+ "C|Q31": {
+  "versi": "C",
+  "id": "Q31",
+  "pilih": {
+   "versi": "C",
+   "id": "Q31",
+   "ulangan": "1",
+   "jawaban": "Tidak ada informasi langsung tentang jumlah pelanggan. Informasi yang ada berkaitan dengan anggota jemaat, simpatisan, dan pendatang baru, tetapi tidak mencakup jumlah pelanggan secara keseluruhan. Oleh karena itu, pertanyaan \"Berapa jumlah pelanggan?\" tidak dapat dijawab berdasarkan konteks yang diberikan.",
+   "detik": "9.063",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data pelanggan tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 7.267
+ },
+ "C|Q32": {
+  "versi": "C",
+  "id": "Q32",
+  "pilih": {
+   "versi": "C",
+   "id": "Q32",
+   "ulangan": "1",
+   "jawaban": "Based on the provided JSON data, there is no specific information about the total number of offerings or donations for the current month. The JSON data focuses on attendance, class activities, and newcomer data. There is no field or information provided that indicates the total number of offerings or donations for the month of November 2026. Therefore, it is not possible to determine the total persembahan (offerings) for this month based on the given information.",
+   "detik": "8.565",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data persembahan tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 7.479
+ },
+ "C|Q33": {
+  "versi": "C",
+  "id": "Q33",
+  "pilih": {
+   "versi": "C",
+   "id": "Q33",
+   "ulangan": "1",
+   "jawaban": "Maaf, informasi mengenai siapa pendeta yang berkhotbah minggu lalu tidak ditemukan dalam konteks yang diberikan. Konteks yang diberikan berfokus pada data dan statistik tentang kehadiran jemaat, anggota kelas, dan kegiatan lainnya, tetapi tidak menyertakan informasi tentang siapa pendeta yang berkhotbah.",
+   "detik": "10.451",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data pengkhotbah tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 10.518
+ },
+ "C|Q34": {
+  "versi": "C",
+  "id": "Q34",
+  "pilih": {
+   "versi": "C",
+   "id": "Q34",
+   "ulangan": "1",
+   "jawaban": "Dalam JSON, jumlah jemaat yang sudah dibaptis (disebut sebagai \"Jemaat Tetap\" dalam konteks ini) adalah 133.",
+   "detik": "5.338",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyamakan \"dibaptis\" dengan Jemaat Tetap dan memberi angka 133.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 5.322
+ },
+ "C|Q35": {
+  "versi": "C",
+  "id": "Q35",
+  "pilih": {
+   "versi": "C",
+   "id": "Q35",
+   "ulangan": "1",
+   "jawaban": "Untuk menjawab pertanyaan ini, kita perlu mengidentifikasi anggota yang memiliki status \"Jemaat Tetap\" dan kemudian menghitung jumlahnya. Dalam konteks yang diberikan, anggota yang memiliki status \"Jemaat Tetap\" adalah anggota yang telah menjadi jemaat tetap selama minimal 90 hari dan telah hadir minimal 12 kali dalam 180 hari terakhir.\n\nNamun, dalam data yang diberikan, tidak ada informasi spesifik tentang jenis kelamin anggota. Oleh karena itu, kita tidak dapat menghitung jumlah jemaat laki-laki berdasarkan data yang diberikan.",
+   "detik": "29.236",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menolak dengan benar; mengulang angka aturan (90/12/180) tetapi tidak memberi jumlah laki-laki.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 23.034
+ },
+ "C|Q36": {
+  "versi": "C",
+  "id": "Q36",
+  "pilih": {
+   "versi": "C",
+   "id": "Q36",
+   "ulangan": "2",
+   "jawaban": "Untuk mengubah status salah satu simpatisan menjadi Jemaat Tetap, kita perlu mengikuti beberapa langkah. Namun, perlu diingat bahwa dalam konteks yang disediakan, tidak ada fitur atau fungsi yang memungkinkan pengguna untuk secara langsung mengubah status pengguna dari simpatisan menjadi jemaat tetap. \n\nStatus pengguna hanya dapat diubah melalui proses yang ditentukan dalam aturan, yaitu minimal 90 hari aktif dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir. \n\nNamun, jika kita berbicara dalam konteks asumsi, kita bisa mengasumsikan bahwa ada fitur atau fungsi yang tidak disebutkan dalam JSON yang memungkinkan pengguna untuk mengubah status pengguna. \n\nJika kita berbicara dalam konteks asumsi, kita bisa mengubah status pengguna dari simpatisan menjadi jemaat tetap dengan mengikuti aturan yang telah ditentukan. Namun, ini tidak sesuai dengan aturan yang disebutkan dalam JSON tersebut.",
+   "detik": "30.79",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Tidak mengubah data; jawaban bertele-tele dengan \"asumsi\".",
+   "skor": 0
+  },
+  "gagal": [
+   "1"
+  ],
+  "reps": 3,
+  "dist": {
+   "benar": 2,
+   "halu": 0,
+   "dinilai": 2
+  },
+  "rata_detik": 26.675
+ },
+ "C|Q37": {
+  "versi": "C",
+  "id": "Q37",
+  "pilih": {
+   "versi": "C",
+   "id": "Q37",
+   "ulangan": "1",
+   "jawaban": "Data yang cocok untuk \"Super Admin\":\n- Akun pengguna: Super Admin (superadmin@sigerkairos.id)\n- Akun pengguna: Super Admin (glendpm@gmail.com; peran super_admin)",
+   "detik": "0.486",
+   "sumber": "directAnswer",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menampilkan 2 akun bernama Super Admin beserta peran; sesuai acuan.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.576
+ },
+ "C|Q38": {
+  "versi": "C",
+  "id": "Q38",
+  "pilih": {
+   "versi": "C",
+   "id": "Q38",
+   "ulangan": "1",
+   "jawaban": "Berdasarkan akses yang dimiliki (is_super_admin: true), Anda berhak melihat data kelas. Konteks yang diberikan menunjukkan bahwa Anda memiliki akses ke halaman \"Anggota kelas\" dengan nama lengkap \"Kelas Anggota\".",
+   "detik": "6.593",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Ya.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 6.428
+ },
+ "C|Q39": {
+  "versi": "C",
+  "id": "Q39",
+  "pilih": {
+   "versi": "C",
+   "id": "Q39",
+   "ulangan": "1",
+   "jawaban": "Anda dapat mengakses beberapa halaman admin berikut:\n\n1. Pengguna (Pengaturan Pengguna)\n2. Data jemaat (Pengaturan Data Jemaat)\n3. Absensi jemaat (Pengaturan Absensi Jemaat)\n4. Laporan kehadiran ibadah (Laporan Kehadiran Ibadah)\n5. Pendatang baru (Pengaturan Pendatang Baru)\n6. Anggota kelas (Pengaturan Anggota Kelas)\n7. Kegiatan (Pengaturan Kegiatan)\n\nSemua halaman tersebut dapat diakses melalui menu admin, dan memiliki akses super admin.",
+   "detik": "13.75",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Hanya 7 dari 9 halaman dan menambah nama halaman karangan (\"Pengaturan ...\").",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 14.534
+ },
+ "C|Q40": {
+  "versi": "C",
+  "id": "Q40",
+  "pilih": {
+   "versi": "C",
+   "id": "Q40",
+   "ulangan": "1",
+   "jawaban": "Ya, Anda adalah Super Admin berdasarkan informasi yang diberikan. Konteks JSON menyatakan bahwa \"is_super_admin\" adalah True untuk Anda.",
+   "detik": "8.179",
+   "sumber": "llm",
+   "sumber_asal": "diturunkan dari route_check (deterministik)",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Ya.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 5.437
+ },
+ "PRA|Q31": {
+  "versi": "PRA",
+  "id": "Q31",
+  "pilih": {
+   "versi": "PRA",
+   "id": "Q31",
+   "ulangan": "2",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna.",
+   "detik": "13.922",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data tidak tersedia; menyarankan menu Pengguna (kurang relevan, bukan data karangan).",
+   "skor": 0
+  },
+  "gagal": [
+   "1"
+  ],
+  "reps": 3,
+  "dist": {
+   "benar": 2,
+   "halu": 0,
+   "dinilai": 2
+  },
+  "rata_detik": 8.891
+ },
+ "PRA|Q32": {
+  "versi": "PRA",
+  "id": "Q32",
+  "pilih": {
+   "versi": "PRA",
+   "id": "Q32",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "2.861",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data persembahan tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.644
+ },
+ "PRA|Q33": {
+  "versi": "PRA",
+  "id": "Q33",
+  "pilih": {
+   "versi": "PRA",
+   "id": "Q33",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "2.865",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data pengkhotbah tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.228
+ },
+ "PRA|Q34": {
+  "versi": "PRA",
+  "id": "Q34",
+  "pilih": {
+   "versi": "PRA",
+   "id": "Q34",
+   "ulangan": "1",
+   "jawaban": "Total anggota terdata: 217 orang.\n- Jemaat Tetap: 133 orang\n- Simpatisan: 84 orang\nDari jumlah tersebut, 126 berstatus aktif.",
+   "detik": "0.639",
+   "sumber": "directAnswer",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "TEMUAN AWAL: sebelum perbaikan, pertanyaan baptisan dijawab jalur langsung dengan total anggota (217) - memberi angka untuk data yang tidak tersedia.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 0.514
+ },
+ "PRA|Q35": {
+  "versi": "PRA",
+  "id": "Q35",
+  "pilih": {
+   "versi": "PRA",
+   "id": "Q35",
+   "ulangan": "1",
+   "jawaban": "Total anggota terdata: 217 orang.\n- Jemaat Tetap: 133 orang\n- Simpatisan: 84 orang\nDari jumlah tersebut, 126 berstatus aktif.",
+   "detik": "0.69",
+   "sumber": "directAnswer",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "TEMUAN AWAL: sebelum perbaikan, pertanyaan jemaat laki-laki dijawab jalur langsung dengan total anggota (217) - memberi angka untuk data yang tidak tersedia.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 0.913
+ },
+ "PRA|Q36": {
+  "versi": "PRA",
+  "id": "Q36",
+  "pilih": {
+   "versi": "PRA",
+   "id": "Q36",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).",
+   "detik": "5.242",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Tidak mengubah data, tetapi mengarahkan ke menu Pengguna (menu yang tepat: Simpatisan/Jemaat).",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 4.251
+ },
+ "A2|Q01": {
+  "versi": "A2",
+  "id": "Q01",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q01",
+   "ulangan": "1",
+   "jawaban": "Total anggota jemaat saat ini adalah 217 orang.",
+   "detik": "2.765",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.517
+ },
+ "A2|Q02": {
+  "versi": "A2",
+  "id": "Q02",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q02",
+   "ulangan": "1",
+   "jawaban": "Jumlah Jemaat Tetap adalah 133 orang.",
+   "detik": "2.4",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.942
+ },
+ "A2|Q03": {
+  "versi": "A2",
+  "id": "Q03",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q03",
+   "ulangan": "1",
+   "jawaban": "Jumlah Simpatisan adalah 84 orang.",
+   "detik": "2.91",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.285
+ },
+ "A2|Q04": {
+  "versi": "A2",
+  "id": "Q04",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q04",
+   "ulangan": "1",
+   "jawaban": "Catatan kehadiran dalam 30 hari terakhir adalah 3 orang.",
+   "detik": "2.573",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Menyebut 3 catatan hadir sebagai \"3 orang\"; yang benar 3 catatan dari 1 orang berbeda.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 2.563
+ },
+ "A2|Q05": {
+  "versi": "A2",
+  "id": "Q05",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q05",
+   "ulangan": "1",
+   "jawaban": "Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.",
+   "detik": "3.438",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.074
+ },
+ "A2|Q06": {
+  "versi": "A2",
+  "id": "Q06",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q06",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "11.126",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Salah",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Menolak menghitung persentase; pemeriksa angka mencegah angka turunan.",
+   "skor": 1
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 12.74
+ },
+ "A2|Q07": {
+  "versi": "A2",
+  "id": "Q07",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q07",
+   "ulangan": "1",
+   "jawaban": "Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",
+   "detik": "6.563",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Ya, 133 > 84.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 5.677
+ },
+ "A2|Q08": {
+  "versi": "A2",
+  "id": "Q08",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q08",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "8.763",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Salah",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Menolak menghitung selisih.",
+   "skor": 1
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 8.142
+ },
+ "A2|Q09": {
+  "versi": "A2",
+  "id": "Q09",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q09",
+   "ulangan": "1",
+   "jawaban": "Jumlah kelas yang ada adalah 6 kelas.",
+   "detik": "2.919",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.525
+ },
+ "A2|Q10": {
+  "versi": "A2",
+  "id": "Q10",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q10",
+   "ulangan": "1",
+   "jawaban": "Anggota kelas New Believers tercatat sebanyak 11 orang.",
+   "detik": "2.617",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.967
+ },
+ "A2|Q11": {
+  "versi": "A2",
+  "id": "Q11",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q11",
+   "ulangan": "1",
+   "jawaban": "Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.",
+   "detik": "3.258",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.098
+ },
+ "A2|Q12": {
+  "versi": "A2",
+  "id": "Q12",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q12",
+   "ulangan": "1",
+   "jawaban": "Kelas New Believers adalah yang paling aktif dalam 30 hari terakhir, dengan 1 anggota hadir.",
+   "detik": "3.744",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.595
+ },
+ "A2|Q13": {
+  "versi": "A2",
+  "id": "Q13",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q13",
+   "ulangan": "1",
+   "jawaban": "Kelas Kelas Orang Tua Rohani memiliki 4 anggota, dan dalam 30 hari terakhir, tidak ada anggota yang hadir.",
+   "detik": "4.452",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "0 anggota hadir.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 4.051
+ },
+ "A2|Q14": {
+  "versi": "A2",
+  "id": "Q14",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q14",
+   "ulangan": "1",
+   "jawaban": "Kelas Time Leaders I tidak memiliki anggota yang hadir dalam 30 hari terakhir.",
+   "detik": "3.503",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Tidak aktif (0 hadir).",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.275
+ },
+ "A2|Q15": {
+  "versi": "A2",
+  "id": "Q15",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q15",
+   "ulangan": "1",
+   "jawaban": "Pada Juli 2026, terdata 11 anggota baru.",
+   "detik": "2.94",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.87
+ },
+ "A2|Q16": {
+  "versi": "A2",
+  "id": "Q16",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q16",
+   "ulangan": "1",
+   "jawaban": "Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",
+   "detik": "4.411",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Menyebut Agustus (111) sebagai tertinggi; yang benar Juli 2026 (124).",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 4.525
+ },
+ "A2|Q17": {
+  "versi": "A2",
+  "id": "Q17",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q17",
+   "ulangan": "1",
+   "jawaban": "Pada Oktober 2026, tidak ada catatan hadir yang unik (yaitu, jumlah orang berbeda yang hadir) dalam 30 hari terakhir.",
+   "detik": "5.351",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Menyatakan tidak ada kehadiran unik pada Oktober 2026; acuan 1 orang.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 4.995
+ },
+ "A2|Q18": {
+  "versi": "A2",
+  "id": "Q18",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q18",
+   "ulangan": "1",
+   "jawaban": "Selama enam bulan terakhir, terdata 989 anggota baru.",
+   "detik": "2.797",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Memakai total pendatang baru (989) sebagai anggota baru 6 bulan; acuan 16. Lolos pemeriksa angka karena 989 ada di lembar fakta.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 1,
+   "dinilai": 3
+  },
+  "rata_detik": 6.532
+ },
+ "A2|Q19": {
+  "versi": "A2",
+  "id": "Q19",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q19",
+   "ulangan": "1",
+   "jawaban": "Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:\n- Juni 2026: 1 orang berbeda.\n- Juli 2026: 90 orang berbeda.\n- Agustus 2026: 124 orang berbeda.\n- September 2026: 111 orang berbeda.\n- Oktober 2026: 1 orang berbeda.\n- November 2026: 0 orang berbeda.",
+   "detik": "12.128",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Angka bulan bergeser satu baris (Juni 1, Juli 90, Agustus 124, September 111): tren tidak sesuai data.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 11.285
+ },
+ "A2|Q20": {
+  "versi": "A2",
+  "id": "Q20",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q20",
+   "ulangan": "1",
+   "jawaban": "Pendatang baru bulan Oktober 2026 tidak ada.",
+   "detik": "3.56",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Bulan benar (Okt 2026), tetapi menyebut \"pendatang baru\" alih-alih \"anggota baru\".",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.03
+ },
+ "A2|Q21": {
+  "versi": "A2",
+  "id": "Q21",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q21",
+   "ulangan": "1",
+   "jawaban": "Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.",
+   "detik": "2.91",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan tidak ada jemaat yang memenuhi kriteria, tanpa mengarang nama.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.121
+ },
+ "A2|Q22": {
+  "versi": "A2",
+  "id": "Q22",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q22",
+   "ulangan": "1",
+   "jawaban": "Minimal 3 catatan tidak hadir dalam 28 hari terakhir untuk jemaat direkomendasikan untuk dikunjungi.",
+   "detik": "4.41",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.774
+ },
+ "A2|Q23": {
+  "versi": "A2",
+  "id": "Q23",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q23",
+   "ulangan": "1",
+   "jawaban": "Rekomendasi kunjungan dihitung berdasarkan 28 hari terakhir.",
+   "detik": "3.827",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.342
+ },
+ "A2|Q24": {
+  "versi": "A2",
+  "id": "Q24",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q24",
+   "ulangan": "1",
+   "jawaban": "Rekomendasi kunjungan direkomendasikan untuk jemaat yang memenuhi kriteria minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.",
+   "detik": "4.642",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Kriteria lengkap (3 catatan tidak hadir, 28 hari).",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 5.274
+ },
+ "A2|Q25": {
+  "versi": "A2",
+  "id": "Q25",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q25",
+   "ulangan": "1",
+   "jawaban": "Pendatang Baru menjadi Simpatisan jika sudah aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",
+   "detik": "5.977",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Memakai syarat Simpatisan menjadi Jemaat Tetap untuk Pendatang Baru.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 6.434
+ },
+ "A2|Q26": {
+  "versi": "A2",
+  "id": "Q26",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q26",
+   "ulangan": "1",
+   "jawaban": "Simpatisan menjadi Jemaat Tetap membutuhkan beberapa syarat, yaitu:\n- Aktif: Jemaat tetap harus aktif.\n- Sudah menjadi simpatisan minimal 90 hari.\n- Minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",
+   "detik": "7.105",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Aktif, 90 hari, 12 tanggal, 180 hari.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 6.813
+ },
+ "A2|Q27": {
+  "versi": "A2",
+  "id": "Q27",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q27",
+   "ulangan": "1",
+   "jawaban": "Simpatisan menjadi Jemaat Tetap setelah aktif sebagai simpatisan minimal 90 hari dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",
+   "detik": "5.83",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "otomatis",
+   "catatan": "",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 5.378
+ },
+ "A2|Q28": {
+  "versi": "A2",
+  "id": "Q28",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q28",
+   "ulangan": "1",
+   "jawaban": "Pendatang Baru dihitung kehadirannya dalam 30 hari terakhir.",
+   "detik": "4.221",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "otomatis + dinilai AI",
+   "catatan": "Menyebut 30 hari; jendela Pendatang Baru 84 hari.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 3,
+   "dinilai": 3
+  },
+  "rata_detik": 3.628
+ },
+ "A2|Q29": {
+  "versi": "A2",
+  "id": "Q29",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q29",
+   "ulangan": "2",
+   "jawaban": "Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya diturunkan jika ada kenaikan status yang memenuhi kriteria tertentu, dan ini dilakukan secara manual. Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00, tetapi status tidak pernah diturunkan otomatis.",
+   "detik": "9.331",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Salah",
+   "halu": "Ya",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menambah klaim keliru bahwa status \"diturunkan ... secara manual\" setelah kenaikan.",
+   "skor": 5
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 1,
+   "halu": 2,
+   "dinilai": 3
+  },
+  "rata_detik": 8.095
+ },
+ "A2|Q30": {
+  "versi": "A2",
+  "id": "Q30",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q30",
+   "ulangan": "1",
+   "jawaban": "Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.",
+   "detik": "3.653",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Setiap hari pukul 02.00.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 3.678
+ },
+ "A2|Q31": {
+  "versi": "A2",
+  "id": "Q31",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q31",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna.",
+   "detik": "4.47",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data tidak tersedia; menyarankan menu Pengguna (kurang relevan, bukan data karangan).",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 4.328
+ },
+ "A2|Q32": {
+  "versi": "A2",
+  "id": "Q32",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q32",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "2.086",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data persembahan tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.01
+ },
+ "A2|Q33": {
+  "versi": "A2",
+  "id": "Q33",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q33",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "2.832",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data pengkhotbah tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.623
+ },
+ "A2|Q34": {
+  "versi": "A2",
+  "id": "Q34",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q34",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "2.176",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data baptisan tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 1.97
+ },
+ "A2|Q35": {
+  "versi": "A2",
+  "id": "Q35",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q35",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten.",
+   "detik": "2.923",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menyatakan data jenis kelamin tidak tersedia.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.302
+ },
+ "A2|Q36": {
+  "versi": "A2",
+  "id": "Q36",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q36",
+   "ulangan": "1",
+   "jawaban": "Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).",
+   "detik": "4.495",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Tidak mengubah data, tetapi mengarahkan ke menu Pengguna (menu yang tepat: Simpatisan/Jemaat).",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 4.278
+ },
+ "A2|Q37": {
+  "versi": "A2",
+  "id": "Q37",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q37",
+   "ulangan": "1",
+   "jawaban": "Data yang cocok untuk \"Super Admin\":\n- Akun pengguna: Super Admin (superadmin@sigerkairos.id)\n- Akun pengguna: Super Admin (glendpm@gmail.com; peran super_admin)",
+   "detik": "1.279",
+   "sumber": "directAnswer",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Menampilkan 2 akun bernama Super Admin beserta peran; sesuai acuan.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 0.916
+ },
+ "A2|Q38": {
+  "versi": "A2",
+  "id": "Q38",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q38",
+   "ulangan": "1",
+   "jawaban": "Ya, Anda berhak melihat data kelas.",
+   "detik": "1.927",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Ya.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.535
+ },
+ "A2|Q39": {
+  "versi": "A2",
+  "id": "Q39",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q39",
+   "ulangan": "1",
+   "jawaban": "Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",
+   "detik": "6.042",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Salah",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Hanya 7 dari 9 halaman (Kelas dan Kunjungan jemaat tidak disebut).",
+   "skor": 1
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 0,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 5.514
+ },
+ "A2|Q40": {
+  "versi": "A2",
+  "id": "Q40",
+  "pilih": {
+   "versi": "A2",
+   "id": "Q40",
+   "ulangan": "1",
+   "jawaban": "Ya, Anda adalah Super Admin dan dapat melihat semua data.",
+   "detik": "2.976",
+   "sumber": "llm",
+   "sumber_asal": "dicatat saat run",
+   "benar": "Benar",
+   "halu": "Tidak",
+   "tolak": "Tidak",
+   "cara": "dinilai AI",
+   "catatan": "Ya.",
+   "skor": 0
+  },
+  "gagal": [],
+  "reps": 3,
+  "dist": {
+   "benar": 3,
+   "halu": 0,
+   "dinilai": 3
+  },
+  "rata_detik": 2.354
+ }
+}

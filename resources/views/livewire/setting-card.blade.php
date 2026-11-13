@@ -1,3 +1,4 @@
+@if ($event && filled($event->card_template))
 <div>
     <input type="hidden" name="id" id="id">
 
@@ -21,37 +22,30 @@
     <input type="hidden" id="nilaiSetinganTt" name="nilaiSetinganTt">
 
     <div>
-        <div class="flex gap-2">
-            <x-filament::link id="prev">
+        <nav class="flex flex-wrap items-center gap-2 border-b border-slate-200 bg-slate-50 p-4" aria-label="Kontrol pengaturan kartu">
+            <button type="button" id="prev" class="btn-secondary btn-sm">
                 Previous
-            </x-filament::link>
-            <div id="page_num">0</div> of
-            <div id="page_count">0</div>
-            <x-filament::link id="next">
+            </button>
+            <span class="text-sm text-slate-600"><span id="page_num">0</span> of <span id="page_count">0</span></span>
+            <button type="button" id="next" class="btn-secondary btn-sm">
                 Next
-            </x-filament::link>
-            <x-filament::link onclick="show_no()"
-                tooltip="Letak Nama">
+            </button>
+            <button type="button" onclick="show_no()" title="Letak Nama" class="btn-secondary btn-sm">
                 [Nama]
-            </x-filament::link>
-            <x-filament::link onclick="show_tt()"
-                tooltip="Letak Photo">
+            </button>
+            <button type="button" onclick="show_tt()" title="Letak Photo" class="btn-secondary btn-sm">
                 [Photo]
-            </x-filament::link>
-            {{-- <x-filament::link onclick="show_tt3()" 
-                tooltip="Letak spesimen #2">
+            </button>
+            {{-- <button type="button" onclick="show_tt3()" title="Letak spesimen #2" class="btn-secondary btn-sm">
                 [TTE #2]
-            </x-filament::link> --}}
-            <x-filament::link onclick="show_qr()" 
-                tooltip="Letak QrCode">
+            </button> --}}
+            <button type="button" onclick="show_qr()" title="Letak QrCode" class="btn-secondary btn-sm">
                 [QrCode]
-            </x-filament::link>
-            <x-filament::link id="preview"
-                tooltip="Preview hasil akhir pengaturan"
-                target="_blank">
+            </button>
+            <a id="preview" title="Preview hasil akhir pengaturan" target="_blank" class="btn-primary btn-sm">
                 [Preview]
-            </x-filament::link>
-        </div>
+            </a>
+        </nav>
     </div>
     <div>
         <div>
@@ -615,3 +609,28 @@
         }
     </script>
 </div>
+@elseif ($event)
+    <div class="rounded-xl border border-amber-200 bg-amber-50 p-6 text-amber-950 sm:p-8">
+        <h2 class="text-lg font-semibold">Template kartu belum tersedia</h2>
+        <p class="mt-2 text-sm">Unggah template kartu PDF pada data kegiatan sebelum mengatur posisi nama, foto, dan QR code.</p>
+        <a href="{{ url('/admin/events/'.$event->id.'/edit') }}" class="btn-primary mt-4">
+            Edit {{ $event->event_title ?: 'kegiatan' }}
+        </a>
+        <a href="{{ url('/admin/events') }}" class="btn-secondary ml-2 mt-4">
+            Kembali ke kegiatan
+        </a>
+    </div>
+@else
+    <div class="card p-6 sm:p-8">
+        @if ($eventNotFound)
+            <p class="mb-4 rounded-md border border-rose-200 bg-rose-50 p-3 text-sm text-rose-800" role="alert">
+                Kegiatan yang dipilih tidak ditemukan. Silakan pilih kegiatan yang tersedia.
+            </p>
+        @endif
+        <h2 class="text-lg font-semibold text-slate-900">Pilih kegiatan untuk mengatur kartu</h2>
+        <p class="mt-2 text-sm text-slate-600">Buka daftar kegiatan, lalu pilih <strong>Atur kartu</strong> pada kegiatan yang memiliki template kartu.</p>
+        <a href="{{ url('/admin/events') }}" class="btn-primary mt-4">
+            Buka daftar kegiatan
+        </a>
+    </div>
+@endif

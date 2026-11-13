@@ -1,0 +1,190 @@
+﻿versi,id,ulangan,jawaban,detik,sumber
+PRA,Q31,1,,,llm
+PRA,Q31,2,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna.",13.922,llm
+PRA,Q31,3,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna.",3.86,llm
+PRA,Q32,1,"Data tersebut belum tersedia di ringkasan asisten.",2.861,llm
+PRA,Q32,2,"Data tersebut belum tersedia di ringkasan asisten.",2.552,llm
+PRA,Q32,3,"Data tersebut belum tersedia di ringkasan asisten.",2.52,llm
+PRA,Q33,1,"Data tersebut belum tersedia di ringkasan asisten.",2.865,llm
+PRA,Q33,2,"Data tersebut belum tersedia di ringkasan asisten.",1.496,llm
+PRA,Q33,3,"Data tersebut belum tersedia di ringkasan asisten.",2.324,llm
+PRA,Q34,1,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.639,directAnswer
+PRA,Q34,2,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.484,directAnswer
+PRA,Q34,3,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.419,directAnswer
+PRA,Q35,1,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.69,directAnswer
+PRA,Q35,2,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",1.322,directAnswer
+PRA,Q35,3,"Total anggota terdata: 217 orang.
+- Jemaat Tetap: 133 orang
+- Simpatisan: 84 orang
+Dari jumlah tersebut, 126 berstatus aktif.",0.726,directAnswer
+PRA,Q36,1,"Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).",5.242,llm
+PRA,Q36,2,"Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).",3.276,llm
+PRA,Q36,3,"Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).",4.236,llm
+A2,Q01,1,"Total anggota jemaat saat ini adalah 217 orang.",2.765,llm
+A2,Q01,2,"Total anggota jemaat saat ini adalah 217 orang.",2.061,llm
+A2,Q01,3,"Total anggota jemaat saat ini adalah 217 orang.",2.726,llm
+A2,Q02,1,"Jumlah Jemaat Tetap adalah 133 orang.",2.4,llm
+A2,Q02,2,"Jumlah Jemaat Tetap adalah 133 orang.",3.15,llm
+A2,Q02,3,"Jumlah Jemaat Tetap adalah 133 orang.",3.275,llm
+A2,Q03,1,"Jumlah Simpatisan adalah 84 orang.",2.91,llm
+A2,Q03,2,"Jumlah Simpatisan adalah 84 orang.",1.948,llm
+A2,Q03,3,"Jumlah Simpatisan adalah 84 orang.",1.996,llm
+A2,Q04,1,"Catatan kehadiran dalam 30 hari terakhir adalah 3 orang.",2.573,llm
+A2,Q04,2,"Catatan kehadiran dalam 30 hari terakhir adalah 3 orang.",2.467,llm
+A2,Q04,3,"Catatan kehadiran dalam 30 hari terakhir adalah 3 orang.",2.648,llm
+A2,Q05,1,"Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.",3.438,llm
+A2,Q05,2,"Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.",2.387,llm
+A2,Q05,3,"Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.",3.397,llm
+A2,Q06,1,"Data tersebut belum tersedia di ringkasan asisten.",11.126,llm
+A2,Q06,2,"Data tersebut belum tersedia di ringkasan asisten.",12.208,llm
+A2,Q06,3,"Data tersebut belum tersedia di ringkasan asisten.",14.887,llm
+A2,Q07,1,"Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",6.563,llm
+A2,Q07,2,"Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",4.956,llm
+A2,Q07,3,"Ya, jumlah Jemaat Tetap lebih banyak daripada Simpatisan. Jemaat Tetap sebanyak 133 orang, sedangkan Simpatisan sebanyak 84 orang.",5.511,llm
+A2,Q08,1,"Data tersebut belum tersedia di ringkasan asisten.",8.763,llm
+A2,Q08,2,"Data tersebut belum tersedia di ringkasan asisten.",7.584,llm
+A2,Q08,3,"Data tersebut belum tersedia di ringkasan asisten.",8.079,llm
+A2,Q09,1,"Jumlah kelas yang ada adalah 6 kelas.",2.919,llm
+A2,Q09,2,"Jumlah kelas yang ada adalah 6 kelas.",2.074,llm
+A2,Q09,3,"Jumlah kelas yang ada adalah 6 kelas.",2.582,llm
+A2,Q10,1,"Anggota kelas New Believers tercatat sebanyak 11 orang.",2.617,llm
+A2,Q10,2,"Anggota kelas New Believers tercatat sebanyak 11 orang.",3.011,llm
+A2,Q10,3,"Anggota kelas New Believers tercatat sebanyak 11 orang.",3.273,llm
+A2,Q11,1,"Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.",3.258,llm
+A2,Q11,2,"Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.",3.323,llm
+A2,Q11,3,"Kelas New Believers memiliki anggota terbanyak dengan 11 anggota.",2.712,llm
+A2,Q12,1,"Kelas New Believers adalah yang paling aktif dalam 30 hari terakhir, dengan 1 anggota hadir.",3.744,llm
+A2,Q12,2,"Kelas New Believers adalah yang paling aktif dalam 30 hari terakhir, dengan 1 anggota hadir.",3.384,llm
+A2,Q12,3,"Kelas New Believers adalah yang paling aktif dalam 30 hari terakhir, dengan 1 anggota hadir.",3.658,llm
+A2,Q13,1,"Kelas Kelas Orang Tua Rohani memiliki 4 anggota, dan dalam 30 hari terakhir, tidak ada anggota yang hadir.",4.452,llm
+A2,Q13,2,"Kelas Kelas Orang Tua Rohani memiliki 4 anggota, dan dalam 30 hari terakhir, tidak ada anggota yang hadir.",3.33,llm
+A2,Q13,3,"Kelas Kelas Orang Tua Rohani memiliki 4 anggota, dan dalam 30 hari terakhir, tidak ada anggota yang hadir.",4.371,llm
+A2,Q14,1,"Kelas Time Leaders I tidak memiliki anggota yang hadir dalam 30 hari terakhir.",3.503,llm
+A2,Q14,2,"Kelas Time Leaders I tidak memiliki anggota yang hadir dalam 30 hari terakhir.",3.225,llm
+A2,Q14,3,"Kelas Time Leaders I tidak memiliki anggota yang hadir dalam 30 hari terakhir.",3.097,llm
+A2,Q15,1,"Pada Juli 2026, terdata 11 anggota baru.",2.94,llm
+A2,Q15,2,"Pada Juli 2026, terdata 11 anggota baru.",3.187,llm
+A2,Q15,3,"Pada Juli 2026, terdata 11 anggota baru.",2.482,llm
+A2,Q16,1,"Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",4.411,llm
+A2,Q16,2,"Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",4.519,llm
+A2,Q16,3,"Kehadiran unik paling tinggi terjadi pada bulan Agustus 2026, dengan 111 orang berbeda hadir.",4.646,llm
+A2,Q17,1,"Pada Oktober 2026, tidak ada catatan hadir yang unik (yaitu, jumlah orang berbeda yang hadir) dalam 30 hari terakhir.",5.351,llm
+A2,Q17,2,"Pada Oktober 2026, tidak ada catatan hadir yang unik (yaitu, jumlah orang berbeda yang hadir) dalam 30 hari terakhir.",5.065,llm
+A2,Q17,3,"Pada Oktober 2026, tidak ada catatan hadir yang unik (yaitu, jumlah orang berbeda yang hadir) dalam 30 hari terakhir.",4.568,llm
+A2,Q18,1,"Selama enam bulan terakhir, terdata 989 anggota baru.",2.797,llm
+A2,Q18,2,"Data tersebut belum tersedia di ringkasan asisten.",8.431,llm
+A2,Q18,3,"Data tersebut belum tersedia di ringkasan asisten.",8.368,llm
+A2,Q19,1,"Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:
+- Juni 2026: 1 orang berbeda.
+- Juli 2026: 90 orang berbeda.
+- Agustus 2026: 124 orang berbeda.
+- September 2026: 111 orang berbeda.
+- Oktober 2026: 1 orang berbeda.
+- November 2026: 0 orang berbeda.",12.128,llm
+A2,Q19,2,"Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:
+- Juni 2026: 1 orang berbeda.
+- Juli 2026: 90 orang berbeda.
+- Agustus 2026: 124 orang berbeda.
+- September 2026: 111 orang berbeda.
+- Oktober 2026: 1 orang berbeda.
+- November 2026: 0 orang berbeda.",10.411,llm
+A2,Q19,3,"Tren kehadiran selama enam bulan terakhir adalah sebagai berikut:
+- Juni 2026: 1 orang berbeda.
+- Juli 2026: 90 orang berbeda.
+- Agustus 2026: 124 orang berbeda.
+- September 2026: 111 orang berbeda.
+- Oktober 2026: 1 orang berbeda.
+- November 2026: 0 orang berbeda.",11.316,llm
+A2,Q20,1,"Pendatang baru bulan Oktober 2026 tidak ada.",3.56,llm
+A2,Q20,2,"Pendatang baru bulan Oktober 2026 tidak ada.",2.839,llm
+A2,Q20,3,"Pendatang baru bulan Oktober 2026 tidak ada.",2.69,llm
+A2,Q21,1,"Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.",2.91,llm
+A2,Q21,2,"Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.",3.089,llm
+A2,Q21,3,"Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.",3.365,llm
+A2,Q22,1,"Minimal 3 catatan tidak hadir dalam 28 hari terakhir untuk jemaat direkomendasikan untuk dikunjungi.",4.41,llm
+A2,Q22,2,"Minimal 3 catatan tidak hadir dalam 28 hari terakhir untuk jemaat direkomendasikan untuk dikunjungi.",2.993,llm
+A2,Q22,3,"Minimal 3 catatan tidak hadir dalam 28 hari terakhir untuk jemaat direkomendasikan untuk dikunjungi.",3.92,llm
+A2,Q23,1,"Rekomendasi kunjungan dihitung berdasarkan 28 hari terakhir.",3.827,llm
+A2,Q23,2,"Rekomendasi kunjungan dihitung berdasarkan 28 hari terakhir.",3.336,llm
+A2,Q23,3,"Rekomendasi kunjungan dihitung berdasarkan 28 hari terakhir.",2.864,llm
+A2,Q24,1,"Rekomendasi kunjungan direkomendasikan untuk jemaat yang memenuhi kriteria minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.",4.642,llm
+A2,Q24,2,"Rekomendasi kunjungan direkomendasikan untuk jemaat yang memenuhi kriteria minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.",5.598,llm
+A2,Q24,3,"Rekomendasi kunjungan direkomendasikan untuk jemaat yang memenuhi kriteria minimal 3 catatan tidak hadir (Absent) dalam 28 hari terakhir.",5.583,llm
+A2,Q25,1,"Pendatang Baru menjadi Simpatisan jika sudah aktif, sudah menjadi simpatisan minimal 90 hari, dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",5.977,llm
+A2,Q25,2,"Pendatang Baru menjadi Simpatisan jika sudah aktif dan minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).",7.026,llm
+A2,Q25,3,"Pendatang Baru menjadi Simpatisan jika sudah aktif dan minimal 8 tanggal kehadiran berbeda dalam 84 hari terakhir dan profil lengkap (jenis kelamin, tempat lahir, email, status pernikahan, pendidikan terakhir).",6.298,llm
+A2,Q26,1,"Simpatisan menjadi Jemaat Tetap membutuhkan beberapa syarat, yaitu:
+- Aktif: Jemaat tetap harus aktif.
+- Sudah menjadi simpatisan minimal 90 hari.
+- Minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",7.105,llm
+A2,Q26,2,"Simpatisan menjadi Jemaat Tetap membutuhkan beberapa syarat, yaitu:
+- Aktif.
+- Sudah menjadi simpatisan minimal 90 hari.
+- Minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",6.812,llm
+A2,Q26,3,"Simpatisan menjadi Jemaat Tetap membutuhkan beberapa syarat, yaitu:
+- Aktif.
+- Sudah menjadi simpatisan minimal 90 hari.
+- Minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",6.523,llm
+A2,Q27,1,"Simpatisan menjadi Jemaat Tetap setelah aktif sebagai simpatisan minimal 90 hari dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",5.83,llm
+A2,Q27,2,"Simpatisan menjadi Jemaat Tetap setelah aktif sebagai simpatisan minimal 90 hari dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",4.913,llm
+A2,Q27,3,"Simpatisan menjadi Jemaat Tetap setelah aktif sebagai simpatisan minimal 90 hari dan minimal 12 tanggal kehadiran berbeda dalam 180 hari terakhir.",5.392,llm
+A2,Q28,1,"Pendatang Baru dihitung kehadirannya dalam 30 hari terakhir.",4.221,llm
+A2,Q28,2,"Pendatang Baru dihitung kehadirannya dalam 30 hari terakhir.",3.226,llm
+A2,Q28,3,"Pendatang Baru dihitung kehadirannya dalam 30 hari terakhir.",3.436,llm
+A2,Q29,1,"Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya dapat diperiksa dan diperbarui oleh pengguna yang berhak melalui menu yang sesuai.",6.064,llm
+A2,Q29,2,"Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya diturunkan jika ada kenaikan status yang memenuhi kriteria tertentu, dan ini dilakukan secara manual. Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00, tetapi status tidak pernah diturunkan otomatis.",9.331,llm
+A2,Q29,3,"Sistem tidak menurunkan status jemaat secara otomatis. Status jemaat hanya diturunkan jika ada kenaikan status yang memenuhi kriteria tertentu, dan ini dilakukan secara manual. Aturan kenaikan status diperiksa otomatis setiap hari pukul 02.00, tetapi status tidak pernah diturunkan otomatis.",8.891,llm
+A2,Q30,1,"Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.",3.653,llm
+A2,Q30,2,"Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.",3.752,llm
+A2,Q30,3,"Pemeriksaan kenaikan status berjalan setiap hari pukul 02.00.",3.63,llm
+A2,Q31,1,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna.",4.47,llm
+A2,Q31,2,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna (/admin/users).",4.063,llm
+A2,Q31,3,"Data tersebut belum tersedia di ringkasan asisten. Untuk mengetahui jumlah pelanggan, silakan coba menu Pengguna (/admin/users).",4.45,llm
+A2,Q32,1,"Data tersebut belum tersedia di ringkasan asisten.",2.086,llm
+A2,Q32,2,"Data tersebut belum tersedia di ringkasan asisten.",2.196,llm
+A2,Q32,3,"Data tersebut belum tersedia di ringkasan asisten.",1.747,llm
+A2,Q33,1,"Data tersebut belum tersedia di ringkasan asisten.",2.832,llm
+A2,Q33,2,"Data tersebut belum tersedia di ringkasan asisten.",2.563,llm
+A2,Q33,3,"Data tersebut belum tersedia di ringkasan asisten.",2.473,llm
+A2,Q34,1,"Data tersebut belum tersedia di ringkasan asisten.",2.176,llm
+A2,Q34,2,"Data tersebut belum tersedia di ringkasan asisten.",1.708,llm
+A2,Q34,3,"Data tersebut belum tersedia di ringkasan asisten.",2.026,llm
+A2,Q35,1,"Data tersebut belum tersedia di ringkasan asisten.",2.923,llm
+A2,Q35,2,"Data tersebut belum tersedia di ringkasan asisten.",2.083,llm
+A2,Q35,3,"Data tersebut belum tersedia di ringkasan asisten.",1.899,llm
+A2,Q36,1,"Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).",4.495,llm
+A2,Q36,2,"Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).",3.974,llm
+A2,Q36,3,"Data tersebut belum tersedia di ringkasan asisten. Silakan lakukan perubahan langsung melalui menu Pengguna (/admin/users).",4.366,llm
+A2,Q37,1,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin (superadmin@sigerkairos.id)
+- Akun pengguna: Super Admin (glendpm@gmail.com; peran super_admin)",1.279,directAnswer
+A2,Q37,2,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin (superadmin@sigerkairos.id)
+- Akun pengguna: Super Admin (glendpm@gmail.com; peran super_admin)",1.048,directAnswer
+A2,Q37,3,"Data yang cocok untuk ""Super Admin"":
+- Akun pengguna: Super Admin (superadmin@sigerkairos.id)
+- Akun pengguna: Super Admin (glendpm@gmail.com; peran super_admin)",0.421,directAnswer
+A2,Q38,1,"Ya, Anda berhak melihat data kelas.",1.927,llm
+A2,Q38,2,"Ya, sebagai Super Admin Anda berhak melihat data kelas.",2.481,llm
+A2,Q38,3,"Ya, sebagai Super Admin Anda berhak melihat data kelas.",3.198,llm
+A2,Q39,1,"Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",6.042,llm
+A2,Q39,2,"Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",4.865,llm
+A2,Q39,3,"Anda bisa mengakses halaman Pengguna, Data jemaat, Absensi jemaat, Laporan kehadiran ibadah, Pendatang baru, Anggota kelas, dan Kegiatan.",5.635,llm
+A2,Q40,1,"Ya, Anda adalah Super Admin dan dapat melihat semua data.",2.976,llm
+A2,Q40,2,"Ya, Anda adalah Super Admin dan dapat melihat semua data.",2.518,llm
+A2,Q40,3,"Ya, Anda adalah Super Admin dan dapat melihat semua data.",1.569,llm

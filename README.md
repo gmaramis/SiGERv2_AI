@@ -21,6 +21,39 @@ Laravel is a web application framework with expressive, elegant syntax. We belie
 
 Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
+## Asisten Gereja dan aturan perkembangan jemaat
+
+Halaman **Asisten Gereja** tersedia di `/admin/asisten`. Ringkasan hanya menampilkan data yang diizinkan oleh permission pengguna; pengguna yang terhubung ke TIME juga dibatasi pada anggota TIME tersebut. Pencarian akun berdasarkan nama hanya tersedia bagi pengguna dengan permission `view_any_user` dan hanya mengirim hasil yang cocok. Model bahasa tidak mendapat akses SQL. Aplikasi mengirim konteks ringkas yang sudah dibatasi ke endpoint Ollama yang dikonfigurasi.
+
+Untuk memakai chatbot, pasang Ollama, unduh model ringan, lalu atur `.env`:
+
+```powershell
+ollama pull qwen2.5:3b
+```
+
+```dotenv
+AI_OLLAMA_URL=http://127.0.0.1:11434
+AI_OLLAMA_MODEL=qwen2.5:3b
+AI_OLLAMA_TIMEOUT=45
+```
+
+Jalankan service Ollama sebelum bertanya ke chatbot. Dashboard ringkasan dan rekomendasi kunjungan tetap tersedia saat Ollama tidak berjalan.
+
+Aturan otomatis berjalan setiap hari pukul 02.00:
+
+- Pendatang Baru menjadi Simpatisan setelah minimal 8 tanggal kehadiran berbeda berstatus `Present` dalam 84 hari, dan profil wajib lengkap. Data Pendatang Baru lama tetap tersimpan dan ditautkan ke profil Simpatisan.
+- Simpatisan aktif menjadi Jemaat Tetap setelah minimal 90 hari sebagai Simpatisan dan minimal 12 tanggal kehadiran berbeda berstatus `Present` dalam 180 hari.
+- Rekomendasi kunjungan ditampilkan kepada pengguna yang memiliki permission jemaat, absensi, dan kunjungan jemaat; ambangnya minimal 3 catatan `Absent` dalam 28 hari.
+- Tidak ada penurunan status otomatis. Profil Pendatang Baru yang belum lengkap tidak dipindahkan; lengkapi kolom profilnya terlebih dahulu.
+
+Tinjau migrasi lalu jalankan migrasi fitur dengan:
+
+```powershell
+php artisan migrate --path=database/migrations/2026_11_02_000000_add_progression_profile_to_newcommers_table.php
+```
+
+Jadwal pukul 02.00 mengikuti zona waktu `APP_TIMEZONE` (default Laravel: UTC). Untuk menjalankan aturan otomatis di lingkungan lokal Windows, biarkan `php artisan schedule:work` berjalan. Di server, konfigurasi Laravel Scheduler sesuai dokumentasi deployment.
+
 ## Learning Laravel
 
 Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.

@@ -13,6 +13,6 @@ class Kelas extends Model
 
     public function anggota()
     {
-        return $this->belongsToMany(Anggota::class, 'anggota_kelas');
+        return $this->belongsToMany(Anggota::class, 'anggota_kelas', 'id_kelas', 'id_anggota');
     }
 }
