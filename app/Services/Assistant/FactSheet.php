@@ -41,10 +41,14 @@ class FactSheet
                 'Total anggota terdata: '.self::n($context['members']['total']).' orang.',
             ];
             if (isset($context['members']['active'])) {
-                $lines[] = 'Anggota berstatus aktif: '.self::n($context['members']['active']).' orang.';
+                $lines[] = 'Anggota aktif (semua status digabung): '.self::n($context['members']['active']).' orang.';
             }
+            // Label tegas: jumlah per status mencakup anggota aktif DAN tidak aktif.
             foreach ($context['members']['by_status'] ?? [] as $status => $total) {
-                $lines[] = 'Anggota dengan status '.($status !== '' ? $status : 'tanpa status').': '.self::n($total).' orang.';
+                $lines[] = 'Anggota dengan status '.($status !== '' ? $status : 'tanpa status').' (aktif dan tidak aktif): '.self::n($total).' orang.';
+            }
+            foreach ($context['members']['active_by_status'] ?? [] as $status => $total) {
+                $lines[] = ($status !== '' ? $status : 'Tanpa status').' yang aktif: '.self::n($total).' orang.';
             }
             $sections['DATA JEMAAT'] = $lines;
         } elseif (array_key_exists('member_data', $access)) {

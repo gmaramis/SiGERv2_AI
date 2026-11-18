@@ -1,0 +1,46 @@
+{
+    "dibuat": "2026-11-18 19:58:31",
+    "hasil_sql": {
+        "D01": {
+            "acuan": "60.0"
+        },
+        "D02": {
+            "acuan": "60.0"
+        },
+        "D03": {
+            "acuan": "85.5"
+        },
+        "D04": {
+            "acuan": "0.6"
+        },
+        "D05": {
+            "acuan": "46.2"
+        },
+        "D06": {
+            "acuan": 6
+        },
+        "D07": {
+            "acuan": 12
+        },
+        "D08": {
+            "acuan": 11
+        },
+        "D09": {
+            "acuan": "1.5"
+        },
+        "D10": {
+            "acuan": "25.6"
+        },
+        "D11": {
+            "acuan": 6
+        },
+        "D12": {
+            "acuan": "138"
+        },
+        "Z01": {
+            "acuan": "pembagi 0 (tidak dapat dihitung)",
+            "bulan_lalu": 0,
+            "bulan_ini": 0
+        }
+    }
+}

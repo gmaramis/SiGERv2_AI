@@ -157,6 +157,116 @@ class LlmAssistantServiceTest extends TestCase
         Http::assertNothingSent();
     }
 
+    public function test_derived_percentage_q06_is_computed_by_code_without_calling_the_cloud(): void
+    {
+        Http::fake();
+        $insights = $this->insights(['access' => ['member_data' => true], 'members' => self::MEMBERS]);
+
+        $answer = (new LlmAssistantService($insights))->answer(Mockery::mock(User::class), 'Berapa persen anggota yang berstatus Simpatisan?');
+
+        $this->assertStringContainsString('40,0%', $answer);
+        $this->assertStringContainsString('92 dari 230 anggota = 40,0%', $answer);
+        Http::assertNothingSent();
+    }
+
+    public function test_derived_difference_q08_is_computed_by_code_without_calling_the_cloud(): void
+    {
+        Http::fake();
+        $insights = $this->insights(['access' => ['member_data' => true], 'members' => self::MEMBERS]);
+
+        $answer = (new LlmAssistantService($insights))->answer(Mockery::mock(User::class), 'Berapa selisih jumlah Jemaat Tetap dan Simpatisan?');
+
+        $this->assertStringContainsString(': 46 anggota.', $answer);
+        $this->assertStringContainsString('Jemaat Tetap lebih banyak', $answer);
+        $this->assertStringContainsString('138 − 92 = 46', $answer);
+        Http::assertNothingSent();
+    }
+
+    public function test_derived_calculation_is_not_available_without_member_permission(): void
+    {
+        Http::fake([self::URL => Http::response(self::completion('Data tersebut belum tersedia di ringkasan asisten.'))]);
+        $insights = $this->insights(['access' => ['member_data' => false]]);
+
+        $answer = (new LlmAssistantService($insights))->answer(Mockery::mock(User::class), 'Berapa persen anggota yang berstatus Simpatisan?');
+
+        $this->assertStringNotContainsString('%', $answer);
+        Http::assertSent(fn (Request $request): bool => ! str_contains($request['messages'][1]['content'], 'Total anggota terdata'));
+    }
+
+    public function test_derived_calculation_is_logged_with_operation_operands_and_result(): void
+    {
+        config(['llm.log_channel' => 'assistant']);
+        $logged = [];
+        Log::shouldReceive('channel')->with('assistant')->andReturnSelf();
+        Log::shouldReceive('info')->andReturnUsing(function (string $message, array $context) use (&$logged): void {
+            $logged[] = $context;
+        });
+        Http::fake();
+        $insights = $this->insights(['access' => ['member_data' => true], 'members' => self::MEMBERS]);
+
+        (new LlmAssistantService($insights))->answer(Mockery::mock(User::class), 'Berapa persen anggota yang berstatus Simpatisan?');
+
+        $this->assertSame('computed', $logged[0]['path']);
+        $this->assertTrue($logged[0]['computed']);
+        $this->assertSame('percent', $logged[0]['operation']);
+        $this->assertSame([['label' => 'anggota berstatus Simpatisan', 'value' => 92], ['label' => 'anggota terdata', 'value' => 230]], $logged[0]['operands']);
+        $this->assertSame(40.0, $logged[0]['result']);
+        $this->assertSame(0, $logged[0]['model_calls']);
+    }
+
+    public function test_member_total_answer_labels_active_counts_per_status(): void
+    {
+        Http::fake();
+        $insights = $this->insights(['access' => ['member_data' => true], 'members' => self::MEMBERS]);
+
+        $answer = (new LlmAssistantService($insights))->answer(Mockery::mock(User::class), 'Berapa total anggota jemaat saat ini?');
+
+        $this->assertStringContainsString('Total aktif semua status: 138; Jemaat Tetap aktif: 118; Simpatisan aktif: 20.', $answer);
+        $this->assertStringNotContainsString('Dari jumlah tersebut', $answer);
+    }
+
+    public function test_fact_sheet_and_prompt_separate_active_from_membership_status(): void
+    {
+        Http::fake([self::URL => Http::response(self::completion('Data tersebut belum tersedia di ringkasan asisten.'))]);
+        $insights = $this->insights(['access' => ['member_data' => true], 'members' => self::MEMBERS]);
+
+        (new LlmAssistantService($insights))->answer(Mockery::mock(User::class), 'Bagaimana kondisi jemaat secara umum?');
+
+        Http::assertSent(function (Request $request): bool {
+            $system = $request['messages'][0]['content'];
+            $facts = $request['messages'][1]['content'];
+
+            return str_contains($system, '"Aktif" dan "Jemaat Tetap" bukan sinonim')
+                && str_contains($facts, 'Anggota aktif (semua status digabung): 138 orang.')
+                && str_contains($facts, 'Anggota dengan status Jemaat Tetap (aktif dan tidak aktif): 138 orang.')
+                && str_contains($facts, 'Jemaat Tetap yang aktif: 118 orang.')
+                && str_contains($facts, 'Simpatisan yang aktif: 20 orang.');
+        });
+    }
+
+    public function test_derived_calculation_runs_before_other_direct_answers(): void
+    {
+        Http::fake();
+        $insights = $this->insights([
+            'access' => ['member_data' => true, 'newcomer_data' => true],
+            'members' => self::MEMBERS,
+            'newcomers' => ['this_month' => 0, 'last_month' => 0, 'total' => 998, 'converted_to_simpatisan' => 6],
+        ]);
+
+        // Tanpa urutan ini, cabang pendatang baru menjawab "6 dari 998" tanpa persentase.
+        $answer = (new LlmAssistantService($insights))->answer(Mockery::mock(User::class), 'Berapa persen pendatang baru yang sudah naik menjadi simpatisan?');
+
+        $this->assertStringContainsString('6 dari 998 orang = 0,6%', $answer);
+        Http::assertNothingSent();
+    }
+
+    private const MEMBERS = [
+        'total' => 230,
+        'active' => 138,
+        'by_status' => ['Jemaat Tetap' => 138, 'Simpatisan' => 92],
+        'active_by_status' => ['Jemaat Tetap' => 118, 'Simpatisan' => 20],
+    ];
+
     public function test_it_answers_member_counts_by_status_directly(): void
     {
         Http::fake();
@@ -195,8 +305,10 @@ class LlmAssistantServiceTest extends TestCase
         return [
             ['Berapa jumlah jemaat yang sudah dibaptis?'],
             ['Berapa jumlah jemaat laki-laki?'],
-            ['Berapa persen anggota yang berstatus Simpatisan?'],
-            ['Berapa selisih jumlah Jemaat Tetap dan Simpatisan?'],
+            // Persen dan selisih kini dihitung kode (lihat test_derived_*); pertanyaan hitung yang
+            // operandnya tidak tersedia tetap ke model:
+            ['Berapa persen jemaat laki-laki?'],
+            ['Berapa selisih kehadiran ibadah pemuda dan ibadah umum?'],
             ['Berapa anggota kelas New Believers?'],
             ['Kelas mana yang memiliki anggota terbanyak?'],
             ['Bagaimana tren kehadiran selama enam bulan terakhir?'],

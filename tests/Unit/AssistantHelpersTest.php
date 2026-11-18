@@ -51,6 +51,19 @@ class AssistantHelpersTest extends TestCase
         $this->assertSame(['25'], AnswerGuard::ungroundedNumbers('Kehadiran naik 25% dari 217 anggota.', $facts));
     }
 
+    public function test_computed_numbers_are_allowed_but_invented_numbers_are_still_blocked(): void
+    {
+        $facts = "- Total anggota terdata: 230 orang.\n- Anggota dengan status Simpatisan (aktif dan tidak aktif): 92 orang.";
+        $answer = 'Persentase Simpatisan: 40,0%. Perhitungan: 92 dari 230 anggota = 40,0%.';
+
+        // Tanpa daftar angka terhitung (perilaku jalur model): 40,0 diblokir.
+        $this->assertSame(['400'], AnswerGuard::ungroundedNumbers($answer, $facts));
+        // Dengan angka terhitung dari DerivedCalculator: lolos.
+        $this->assertSame([], AnswerGuard::ungroundedNumbers($answer, $facts, ['40,0%', '92', '230']));
+        // Angka karangan tetap diblokir walau ada angka terhitung.
+        $this->assertSame(['41'], AnswerGuard::ungroundedNumbers($answer.' Naik menjadi 41%.', $facts, ['40,0%', '92', '230']));
+    }
+
     public function test_it_tidies_technical_openers(): void
     {
         $this->assertSame('Ada 3 kelas.', AnswerGuard::tidy('Berdasarkan fakta yang diberikan, ada 3 kelas.'));

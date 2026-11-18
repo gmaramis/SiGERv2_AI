@@ -11,11 +11,16 @@ namespace App\Services\Assistant;
 class AnswerGuard
 {
     /**
+     * @param  list<string>  $computed  angka hasil DerivedCalculator dan operandnya (persis seperti ditampilkan).
+     *                                  Hanya diisi untuk jawaban jalur hitung; jalur model memakai bawaan [].
      * @return list<string> angka di jawaban yang tidak ditemukan pada sumber
      */
-    public static function ungroundedNumbers(string $answer, string $source): array
+    public static function ungroundedNumbers(string $answer, string $source, array $computed = []): array
     {
         $allowed = array_flip(self::numbers($source));
+        foreach (self::numbers(implode(' ', $computed)) as $number) {
+            $allowed[$number] = true;
+        }
         $allowed['0'] = true;
 
         $answer = preg_replace('/^\s*(?:\d{1,2}[.)]|[-*•])\s+/mu', '', $answer) ?? $answer;

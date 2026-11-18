@@ -4,6 +4,7 @@ namespace App\Services;
 
 use App\Models\User;
 use App\Services\Assistant\AnswerGuard;
+use App\Services\Assistant\DerivedCalculator;
 use App\Services\Assistant\FactSheet;
 use App\Services\Assistant\LlmException;
 use App\Services\Assistant\PeriodParser;
@@ -43,6 +44,7 @@ ATURAN WAJIB:
 7. Untuk pertanyaan di luar data dan administrasi gereja (pengetahuan umum, ayat Alkitab, berita, dan sebagainya), jelaskan singkat bahwa asisten ini khusus membantu data dan administrasi SIGER KAIROS.
 8. Anda tidak dapat mengubah data dan tidak boleh menjanjikan tindakan apa pun.
 9. Jawab dalam bahasa Indonesia yang sopan dan ringkas (maksimal 6 kalimat atau daftar poin singkat). Jangan menyebut kata "FAKTA", "konteks", "JSON", atau istilah teknis.
+10. "Aktif" dan "Jemaat Tetap" bukan sinonim. Jumlah anggota aktif mencakup semua status, dan jumlah per status mencakup anggota aktif maupun tidak aktif. Pakai hanya angka yang labelnya persis sesuai (misalnya "Jemaat Tetap yang aktif").
 PROMPT;
 
     private const SAFE_FALLBACK = 'Maaf, saya belum dapat menjawab pertanyaan itu secara akurat dari data yang tersedia. '
@@ -66,6 +68,7 @@ PROMPT;
     public function __construct(
         private readonly ChurchInsightsService $insights,
         private readonly PeriodParser $periods = new PeriodParser,
+        private readonly DerivedCalculator $calculator = new DerivedCalculator,
     ) {}
 
     /**
@@ -82,6 +85,21 @@ PROMPT;
             $this->logMetrics('person_lookup', 'ok', $started);
 
             return $this->answerPersonLookup($context['person_lookup']);
+        }
+
+        // Perhitungan turunan (persen, selisih, rasio, jumlah) dikerjakan kode, bukan model: 0 panggilan cloud.
+        // Dijalankan sebelum jawaban langsung lain, karena cabang lain (mis. pendatang baru, jumlah jemaat)
+        // akan menjawab pertanyaan hitung dengan angka mentah. Kalkulator hanya aktif bila operasi dan
+        // seluruh operandnya dikenali dengan tegas; selain itu alur di bawah berjalan seperti sebelumnya.
+        if (($computed = $this->computedAnswer($question, $context)) !== null) {
+            $this->logMetrics('computed', 'ok', $started, null, [
+                'computed' => true,
+                'operation' => $computed['operation'],
+                'operands' => $computed['operands'],
+                'result' => $computed['result'],
+            ]);
+
+            return $computed['answer'];
         }
 
         $direct = $this->directAnswer($user, $question, $question, $context);
@@ -362,7 +380,12 @@ PROMPT;
             $lines[] = '- '.($status !== '' ? $status : 'Tanpa status').': '.FactSheet::n($total).' orang';
         }
         if (isset($members['active'])) {
-            $lines[] = 'Dari jumlah tersebut, '.FactSheet::n($members['active']).' berstatus aktif.';
+            // "Aktif" bukan status: tampilkan total aktif dan rinciannya per status agar tidak tertukar.
+            $activeParts = ['Total aktif semua status: '.FactSheet::n($members['active'])];
+            foreach ($members['active_by_status'] ?? [] as $status => $total) {
+                $activeParts[] = ($status !== '' ? $status : 'Tanpa status').' aktif: '.FactSheet::n($total);
+            }
+            $lines[] = implode('; ', $activeParts).'.';
         }
 
         return implode("\n", $lines);
@@ -533,6 +556,29 @@ PROMPT;
         }
 
         return null;
+    }
+
+    /**
+     * Jawaban hitungan dari DerivedCalculator, diperiksa ulang oleh AnswerGuard: hanya angka di lembar
+     * fakta, pertanyaan, serta hasil hitung dan operandnya yang boleh muncul. Bila pemeriksaan gagal
+     * (seharusnya tidak terjadi), hasil hitung dibuang dan pertanyaan kembali ke alur model.
+     *
+     * @param  array<string, mixed>  $context
+     * @return array{answer: string, operation: string, operands: list<array{label: string, value: int}>, result: float|int|null, numbers: list<string>}|null
+     */
+    private function computedAnswer(string $question, array $context): ?array
+    {
+        $computed = $this->calculator->calculate($question, $context);
+        if ($computed === null) {
+            return null;
+        }
+
+        $source = FactSheet::build($context)."\n".$question;
+        if (AnswerGuard::ungroundedNumbers($computed['answer'], $source, $computed['numbers']) !== []) {
+            return null;
+        }
+
+        return $computed;
     }
 
     private function looksLikeFollowUp(string $question): bool
@@ -774,7 +820,10 @@ PROMPT;
         return in_array($error->reason, ['timeout', 'connection_failed', 'rate_limited', 'server_error'], true);
     }
 
-    private function logMetrics(string $path, string $status, float $started, ?int $httpStatus = null): void
+    /**
+     * @param  array<string, mixed>  $extra  data tambahan tanpa isi pertanyaan/data pribadi (mis. operasi hitung dan operandnya)
+     */
+    private function logMetrics(string $path, string $status, float $started, ?int $httpStatus = null, array $extra = []): void
     {
         try {
             Log::channel((string) config('llm.log_channel', 'assistant'))->info('assistant.answer', [
@@ -786,6 +835,7 @@ PROMPT;
                 'model_calls' => $this->metrics['calls'],
                 'prompt_tokens' => $this->metrics['prompt_tokens'],
                 'completion_tokens' => $this->metrics['completion_tokens'],
+                ...$extra,
             ]);
         } catch (Throwable) {
             // Kegagalan menulis log tidak boleh menggagalkan jawaban.

@@ -70,6 +70,14 @@ class ChurchInsightsService
                     ->pluck('total', 'stat_anggota')
                     ->map(fn ($total) => (int) $total)
                     ->all(),
+                // Jumlah aktif per status, dari query yang sama (aktif dan status bukan sinonim).
+                'active_by_status' => $this->memberQuery($assignedTimeIds)
+                    ->where('st_aktif', true)
+                    ->selectRaw('stat_anggota, COUNT(*) AS total')
+                    ->groupBy('stat_anggota')
+                    ->pluck('total', 'stat_anggota')
+                    ->map(fn ($total) => (int) $total)
+                    ->all(),
             ];
             $context['birthdays_next_7_days'] = $this->birthdaysBetween($user, $today, $today->copy()->addDays(6), 10);
         }

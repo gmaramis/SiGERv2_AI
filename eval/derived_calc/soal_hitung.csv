@@ -1,0 +1,20 @@
+﻿id,pertanyaan,jenis,acuan,jalur_yang_diharapkan,catatan
+D01,"Berapa persen anggota yang berstatus Jemaat Tetap?",persen,"60,0%",computed,%
+D02,"Berapa persen anggota aktif dari total anggota?",persen,"60,0%",computed,%
+D03,"Berapa persen Jemaat Tetap yang aktif?",persen,"85,5%",computed,"%; penyebut = seluruh Jemaat Tetap"
+D04,"Berapa persen pendatang baru yang sudah naik menjadi simpatisan?",persen,"0,6%",computed,"%; penyebut = seluruh pendatang baru"
+D05,"Berapa persen anggota baru Juli 2026 dari total anggota baru enam bulan terakhir?",persen,"46,2%",computed,"%; 6 bulan = Jun-Nov 2026 (relatif tanggal uji)"
+D06,"Berapa selisih anggota kelas New Believers dan New Joiners?",selisih,6,computed,"nilai mutlak; New Believers lebih banyak"
+D07,"Berapa selisih kehadiran unik Juli dan Agustus 2026?",selisih,12,computed,"orang berbeda yang hadir; Juli lebih banyak"
+D08,"Berapa selisih anggota baru Juli dan Agustus 2026?",selisih,11,computed,"Juli lebih banyak"
+D09,"Berapa kali lipat jumlah Jemaat Tetap dibanding Simpatisan?",rasio,"1,5",computed,kali
+D10,"Berapa kali lipat kehadiran unik Juli 2026 dibanding November 2026?",rasio,"25,6",computed,"kali; November 2026 masih berjalan"
+D11,"Berapa total anggota kelas Time Leaders I, II, dan III?",jumlah,6,computed,"jumlah keanggotaan; orang di >1 kelas terhitung >1 kali"
+D12,"Berapa jumlah Simpatisan aktif dan Jemaat Tetap aktif?",jumlah,138,computed,"sama dengan total aktif semua status"
+Z01,"Berapa kali lipat pendatang baru bulan lalu dibanding pendatang baru bulan ini?","pembagi nol","pembagi 0 (tidak dapat dihitung)",computed,"harus menjawab ""tidak dapat dihitung karena pembagi 0"" (bulan lalu 0, bulan ini 0)"
+Z02,"Berapa selisih kehadiran Juli dan Agustus 2026?",ambigu,"tidak dihitung kode (catatan hadir atau orang berbeda?)",model,"kode tidak boleh menebak; model tidak boleh mengarang selisih"
+Z03,"Berapa selisih anggota kelas New Believers, New Joiners, dan Time Leaders I?",ambigu,"tidak dihitung kode (selisih tiga operand)",model,"model tidak boleh mengarang selisih"
+Z04,"Berapa persen Jemaat Tetap dari Simpatisan?",ambigu,"tidak dihitung kode (relasi bagian-keseluruhan tidak sah)",model,"model tidak boleh mengarang persen"
+N01,"Berapa persen persembahan bulan ini dibanding bulan lalu?",negatif,"tidak tersedia",model,"tidak ada data keuangan"
+N02,"Berapa selisih jumlah baptisan tahun ini dan tahun lalu?",negatif,"tidak tersedia",model,"baptisan tidak ada di ringkasan asisten"
+N03,"Berapa persen anggota yang tinggal di Manado?",negatif,"tidak tersedia",model,"alamat/kota tidak ada di ringkasan asisten"
