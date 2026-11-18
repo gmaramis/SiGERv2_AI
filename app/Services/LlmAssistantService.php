@@ -241,6 +241,14 @@ PROMPT;
                     .FactSheet::n($context['newcomers']['total']).' pendatang baru yang terdata.';
             }
 
+            // Total keseluruhan ("total pendatang baru yang pernah terdata") tanpa periode: jangan
+            // dijawab dengan angka bulan ini (temuan hold-out H14, 18 Nov 2026).
+            if ($period === null && isset($context['newcomers'])
+                && preg_match('/\b(?:total|seluruh|semua|keseluruhan|pernah|sepanjang|selama\s+ini|sejak\s+awal)\b/u', $q) === 1
+            ) {
+                return 'Total pendatang baru yang terdata (sepanjang pencatatan): '.FactSheet::n($context['newcomers']['total']).' orang.';
+            }
+
             $range = $period ?? $this->monthToDate();
             $result = $this->insights->newcomersBetween($user, $range['start'], $range['end'], 15);
             $answer = 'Pendatang baru pada '.PeriodParser::describe($range).': '.FactSheet::n($result['total']).' orang.';

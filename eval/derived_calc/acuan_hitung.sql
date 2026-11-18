@@ -9,8 +9,9 @@
 -- @D01 persen anggota berstatus Jemaat Tetap dari seluruh anggota
 SELECT ROUND(100 * SUM(stat_anggota = 'Jemaat Tetap') / COUNT(*), 1) AS acuan FROM anggota;
 
--- @D02 persen anggota aktif (semua status) dari seluruh anggota
-SELECT ROUND(100 * SUM(st_aktif = 1) / COUNT(*), 1) AS acuan FROM anggota;
+-- @D02 persen Simpatisan yang aktif, dari seluruh Simpatisan
+-- (sebelum 19 Nov 2026: persen anggota aktif dari seluruh anggota = 60,0%, sama dengan D01; diganti agar soal membedakan)
+SELECT ROUND(100 * SUM(st_aktif = 1) / COUNT(*), 1) AS acuan FROM anggota WHERE stat_anggota = 'Simpatisan';
 
 -- @D03 persen Jemaat Tetap yang aktif, dari seluruh Jemaat Tetap
 SELECT ROUND(100 * SUM(st_aktif = 1) / COUNT(*), 1) AS acuan FROM anggota WHERE stat_anggota = 'Jemaat Tetap';

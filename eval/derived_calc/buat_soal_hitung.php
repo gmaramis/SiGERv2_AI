@@ -29,7 +29,7 @@ foreach ($blocks as [, $id, $query]) {
 // [id, pertanyaan, jenis, acuan (diisi dari SQL bila null), jalur yang diharapkan, catatan]
 $questions = [
     ['D01', 'Berapa persen anggota yang berstatus Jemaat Tetap?', 'persen', null, 'computed', '%'],
-    ['D02', 'Berapa persen anggota aktif dari total anggota?', 'persen', null, 'computed', '%'],
+    ['D02', 'Berapa persen Simpatisan yang aktif?', 'persen', null, 'computed', '%; penyebut = seluruh Simpatisan'],
     ['D03', 'Berapa persen Jemaat Tetap yang aktif?', 'persen', null, 'computed', '%; penyebut = seluruh Jemaat Tetap'],
     ['D04', 'Berapa persen pendatang baru yang sudah naik menjadi simpatisan?', 'persen', null, 'computed', '%; penyebut = seluruh pendatang baru'],
     ['D05', 'Berapa persen anggota baru Juli 2026 dari total anggota baru enam bulan terakhir?', 'persen', null, 'computed', '%; 6 bulan = Jun-Nov 2026 (relatif tanggal uji)'],

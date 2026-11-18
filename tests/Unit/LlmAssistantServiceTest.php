@@ -260,6 +260,47 @@ class LlmAssistantServiceTest extends TestCase
         Http::assertNothingSent();
     }
 
+    #[\PHPUnit\Framework\Attributes\DataProvider('allTimeNewcomerQuestions')]
+    public function test_all_time_newcomer_total_is_not_answered_with_this_month_h14(string $question): void
+    {
+        Http::fake();
+        $insights = $this->insights([
+            'access' => ['newcomer_data' => true],
+            'newcomers' => ['this_month' => 0, 'last_month' => 0, 'total' => 998, 'converted_to_simpatisan' => 6],
+        ]);
+        $insights->shouldNotReceive('newcomersBetween');
+
+        $answer = (new LlmAssistantService($insights))->answer(Mockery::mock(User::class), $question);
+
+        $this->assertSame('Total pendatang baru yang terdata (sepanjang pencatatan): 998 orang.', $answer);
+        Http::assertNothingSent();
+    }
+
+    public static function allTimeNewcomerQuestions(): array
+    {
+        return [
+            ['Berapa total pendatang baru yang pernah terdata?'], // H14
+            ['Ada berapa seluruh pendatang baru?'],
+            ['Berapa jumlah pendatang baru sepanjang pencatatan?'],
+        ];
+    }
+
+    public function test_newcomer_question_with_a_period_still_uses_that_period(): void
+    {
+        Http::fake();
+        $insights = $this->insights([
+            'access' => ['newcomer_data' => true],
+            'newcomers' => ['this_month' => 0, 'last_month' => 0, 'total' => 998, 'converted_to_simpatisan' => 6],
+        ]);
+        $insights->shouldReceive('newcomersBetween')->once()
+            ->withArgs(fn ($u, Carbon $start, Carbon $end): bool => $start->toDateString() === '2026-11-01' && $end->toDateString() === '2026-11-10')
+            ->andReturn(['total' => 0, 'names' => []]);
+
+        $answer = (new LlmAssistantService($insights))->answer(Mockery::mock(User::class), 'Berapa total pendatang baru bulan ini?');
+
+        $this->assertSame('Pendatang baru pada bulan ini (01 November 2026 s.d. 10 November 2026): 0 orang.', $answer);
+    }
+
     private const MEMBERS = [
         'total' => 230,
         'active' => 138,
