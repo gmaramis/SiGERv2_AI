@@ -301,6 +301,89 @@ class LlmAssistantServiceTest extends TestCase
         $this->assertSame('Pendatang baru pada bulan ini (01 November 2026 s.d. 10 November 2026): 0 orang.', $answer);
     }
 
+    public function test_production_default_is_the_full_system_a(): void
+    {
+        $this->assertSame('A', config('llm.eval_variant'));
+    }
+
+    public function test_eval_variant_a2_disables_direct_and_computed_paths(): void
+    {
+        config(['llm.eval_variant' => 'A2']);
+        Http::fake([self::URL => Http::response(self::completion('Jumlah anggota berstatus Simpatisan: 92 orang.') + ['model' => 'test-model'])]);
+        $insights = $this->insights(['access' => ['member_data' => true], 'members' => self::MEMBERS]);
+        $service = new LlmAssistantService($insights);
+
+        $service->answer(Mockery::mock(User::class), 'Berapa persen anggota yang berstatus Simpatisan?');
+
+        Http::assertSentCount(1);
+        $this->assertSame('model', $service->lastRun()['path']);
+        $this->assertSame('A2', $service->lastRun()['eval_variant']);
+    }
+
+    public function test_eval_variant_a2_keeps_person_lookup_direct(): void
+    {
+        config(['llm.eval_variant' => 'A2']);
+        Http::fake();
+        $insights = $this->insights(['access' => ['member_data' => true], 'person_lookup' => [
+            'search' => 'Budi', 'member_data_available' => true, 'user_data_available' => false, 'members' => [], 'users' => [],
+        ]]);
+
+        (new LlmAssistantService($insights))->answer(Mockery::mock(User::class), 'Cari jemaat bernama Budi');
+
+        Http::assertNothingSent();
+    }
+
+    public function test_eval_variant_b_skips_answer_guard_and_access_correction(): void
+    {
+        config(['llm.eval_variant' => 'B']);
+        Http::fake([self::URL => Http::response(self::completion('Kehadiran naik 37% menjadi 512 orang.'))]);
+        $insights = $this->insights(['access' => ['attendance_data' => true], 'attendance' => ['present_30_days' => 42]]);
+
+        $answer = (new LlmAssistantService($insights))->answer(Mockery::mock(User::class), 'Bagaimana tren pelayanan?');
+
+        $this->assertSame('Kehadiran naik 37% menjadi 512 orang.', $answer);
+        Http::assertSentCount(1);
+    }
+
+    public function test_eval_variant_c_sends_a_short_prompt_with_json_context(): void
+    {
+        config(['llm.eval_variant' => 'C']);
+        Http::fake([self::URL => Http::response(self::completion('Data tersebut belum tersedia di ringkasan asisten.'))]);
+        $insights = $this->insights(['access' => ['attendance_data' => true], 'attendance' => ['present_30_days' => 42]]);
+
+        (new LlmAssistantService($insights))->answer(Mockery::mock(User::class), 'Bagaimana tren pelayanan?');
+
+        Http::assertSent(fn (Request $request): bool => $request['messages'][0]['content'] === 'Jawab pertanyaan berdasarkan konteks JSON berikut.'
+            && str_contains($request['messages'][1]['content'], '"present_30_days":42'));
+    }
+
+    public function test_unknown_eval_variant_is_treated_as_a(): void
+    {
+        config(['llm.eval_variant' => 'Z']);
+        Http::fake();
+        $insights = $this->insights(['access' => ['member_data' => true], 'members' => self::MEMBERS]);
+        $service = new LlmAssistantService($insights);
+
+        $service->answer(Mockery::mock(User::class), 'Berapa persen anggota yang berstatus Simpatisan?');
+
+        Http::assertNothingSent();
+        $this->assertSame('computed', $service->lastRun()['path']);
+        $this->assertSame('A', $service->lastRun()['eval_variant']);
+    }
+
+    public function test_last_run_records_the_model_named_in_the_api_response(): void
+    {
+        Http::fake([self::URL => Http::response(self::completion('Ada 42 catatan hadir.') + ['model' => 'glm-5.2', 'usage' => ['prompt_tokens' => 900, 'completion_tokens' => 12]])]);
+        $insights = $this->insights(['access' => ['attendance_data' => true], 'attendance' => ['present_30_days' => 42]]);
+        $service = new LlmAssistantService($insights);
+
+        $service->answer(Mockery::mock(User::class), 'Ceritakan kondisi pelayanan');
+
+        $this->assertSame('glm-5.2', $service->lastRun()['response_model']);
+        $this->assertSame('test-model', $service->lastRun()['model']);
+        $this->assertSame(900, $service->lastRun()['prompt_tokens']);
+    }
+
     private const MEMBERS = [
         'total' => 230,
         'active' => 138,

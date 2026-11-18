@@ -1,0 +1,9 @@
+{
+ "file": "holdout_questions.json",
+ "sha256": "b5a60a923f42e5cdfe8c6a9480a17471f0e4c9cde9e03e12212aa06acbcca01f",
+ "dibekukan": "2026-11-18 17:51:06 (jam lokal)",
+ "jumlah": 25,
+ "duplikat_dengan_40_soal_atau_parafrase": [],
+ "aturan": "Ditulis sebelum run varian/hold-out apa pun. Kode asisten tidak diubah berdasarkan hasil hold-out. Acuan dihitung dari basis data setelah pembekuan, tanpa memakai jawaban asisten.",
+ "catatan": "Soal ditulis oleh Claude Code yang sudah melihat kode; independensi terbatas. Untuk independensi penuh, soal sebaiknya ditulis pihak lain."
+}

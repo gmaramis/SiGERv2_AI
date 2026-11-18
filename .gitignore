@@ -26,3 +26,7 @@ yarn-error.log
 /public/surat_baptisan/
 /public/surat_penyerahan_anak/
 /public/pp/
+
+# Hasil evaluasi Asisten Gereja yang memuat nama/data jemaat asli (jangan di-commit)
+/eval/cloud_glm52/
+/eval/run_*/

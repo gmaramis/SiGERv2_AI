@@ -29,4 +29,8 @@ return [
 
     // Kanal log metrik (tanpa isi pertanyaan atau data jemaat).
     'log_channel' => env('LLM_LOG_CHANNEL', 'assistant'),
+
+    // KHUSUS EVALUASI. Produksi selalu "A" (sistem lengkap). Diubah hanya oleh `php artisan eval:assistant`
+    // saat runtime: A2 = tanpa jalur langsung, B = tanpa validator/AnswerGuard, C = prompt singkat + JSON.
+    'eval_variant' => 'A',
 ];

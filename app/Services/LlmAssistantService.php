@@ -56,14 +56,21 @@ PROMPT;
         'prompt_tokens' => null,
         'completion_tokens' => null,
         'outcome' => 'ok',
+        'response_models' => [],
     ];
+
+    /** Konfigurasi evaluasi yang dikenali (lihat evalVariant()). */
+    private const EVAL_VARIANTS = ['A', 'A2', 'B', 'C'];
 
     /**
      * Metrik satu jawaban untuk log analisis (tanpa isi pertanyaan atau data jemaat).
      *
-     * @var array{calls: int, prompt_tokens: ?int, completion_tokens: ?int, outcome: string}
+     * @var array{calls: int, prompt_tokens: ?int, completion_tokens: ?int, outcome: string, response_models: list<string>}
      */
     private array $metrics = self::EMPTY_METRICS;
+
+    /** @var array<string, mixed> metrik jawaban terakhir (dibaca harness evaluasi) */
+    private array $lastRun = [];
 
     public function __construct(
         private readonly ChurchInsightsService $insights,
@@ -91,7 +98,10 @@ PROMPT;
         // Dijalankan sebelum jawaban langsung lain, karena cabang lain (mis. pendatang baru, jumlah jemaat)
         // akan menjawab pertanyaan hitung dengan angka mentah. Kalkulator hanya aktif bila operasi dan
         // seluruh operandnya dikenali dengan tegas; selain itu alur di bawah berjalan seperti sebelumnya.
-        if (($computed = $this->computedAnswer($question, $context)) !== null) {
+        // Konfigurasi evaluasi A2: jalur langsung (kalkulator dan directAnswer) dimatikan; pencarian nama tetap.
+        $deterministicPaths = $this->evalVariant() !== 'A2';
+
+        if ($deterministicPaths && ($computed = $this->computedAnswer($question, $context)) !== null) {
             $this->logMetrics('computed', 'ok', $started, null, [
                 'computed' => true,
                 'operation' => $computed['operation'],
@@ -102,10 +112,10 @@ PROMPT;
             return $computed['answer'];
         }
 
-        $direct = $this->directAnswer($user, $question, $question, $context);
+        $direct = $deterministicPaths ? $this->directAnswer($user, $question, $question, $context) : null;
 
         // Pertanyaan lanjutan pendek, misalnya "kalau bulan lalu?", memakai topik pertanyaan sebelumnya.
-        if ($direct === null && ($previous = $this->previousUserQuestion($history)) !== null && $this->looksLikeFollowUp($question)) {
+        if ($direct === null && $deterministicPaths && ($previous = $this->previousUserQuestion($history)) !== null && $this->looksLikeFollowUp($question)) {
             $direct = $this->directAnswer($user, $previous.' '.$question, $question, $context);
         }
 
@@ -641,7 +651,23 @@ PROMPT;
             ['role' => 'user', 'content' => "FAKTA:\n".$facts."\n\nPERTANYAAN:\n".$question],
         ];
 
+        // Konfigurasi evaluasi C: prompt singkat + konteks JSON (tetap hasil minimisasi data); validator tetap aktif.
+        $variant = $this->evalVariant();
+        if ($variant === 'C') {
+            $facts = (string) json_encode($this->minimizeContext($context, $question), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+            $messages = [
+                ['role' => 'system', 'content' => 'Jawab pertanyaan berdasarkan konteks JSON berikut.'],
+                ...$recentHistory,
+                ['role' => 'user', 'content' => "KONTEKS JSON:\n".$facts."\n\nPERTANYAAN:\n".$question],
+            ];
+        }
+
         $answer = $this->chat($baseUrl, $apiKey, $model, $messages);
+
+        // Konfigurasi evaluasi B: jawaban model dikembalikan tanpa validator akses dan tanpa AnswerGuard.
+        if ($variant === 'B') {
+            return $answer;
+        }
 
         if ($this->deniesAvailableAccess($answer, $context['access'] ?? [])) {
             $this->metrics['outcome'] = 'access_corrected';
@@ -759,6 +785,12 @@ PROMPT;
     {
         $json = $response->json();
 
+        // Nama model menurut respons API (bukan menurut konfigurasi), untuk memastikan model tidak diganti penyedia.
+        $responseModel = data_get($json, 'model');
+        if (is_string($responseModel) && $responseModel !== '') {
+            $this->metrics['response_models'][] = mb_substr($responseModel, 0, 100);
+        }
+
         $promptTokens = data_get($json, 'usage.prompt_tokens');
         $completionTokens = data_get($json, 'usage.completion_tokens');
         if (is_numeric($promptTokens)) {
@@ -823,6 +855,28 @@ PROMPT;
         );
     }
 
+    /**
+     * Metrik jawaban terakhir (jalur, model dari respons API, status, durasi, token). Dipakai harness evaluasi.
+     *
+     * @return array<string, mixed>
+     */
+    public function lastRun(): array
+    {
+        return $this->lastRun;
+    }
+
+    /**
+     * Konfigurasi evaluasi (KHUSUS EVALUASI, bawaan "A" = sistem lengkap):
+     * A2 = jalur langsung (kalkulator + directAnswer) dimatikan; B = tanpa validator akses dan AnswerGuard;
+     * C = prompt singkat + konteks JSON. Nilai tidak dikenal diperlakukan sebagai A.
+     */
+    private function evalVariant(): string
+    {
+        $variant = strtoupper((string) config('llm.eval_variant', 'A'));
+
+        return in_array($variant, self::EVAL_VARIANTS, true) ? $variant : 'A';
+    }
+
     private function isTransient(LlmException $error): bool
     {
         return in_array($error->reason, ['timeout', 'connection_failed', 'rate_limited', 'server_error'], true);
@@ -833,18 +887,24 @@ PROMPT;
      */
     private function logMetrics(string $path, string $status, float $started, ?int $httpStatus = null, array $extra = []): void
     {
+        $responseModels = array_values(array_unique($this->metrics['response_models']));
+        $this->lastRun = [
+            'path' => $path,
+            'model' => $path === 'model' ? (string) config('llm.model') : null,
+            // Model menurut respons API; lebih dari satu nilai dipisah koma (seharusnya tidak terjadi).
+            'response_model' => $responseModels === [] ? null : implode(',', $responseModels),
+            'eval_variant' => $this->evalVariant(),
+            'status' => $status,
+            'http_status' => $httpStatus,
+            'duration_ms' => (int) round((microtime(true) - $started) * 1000),
+            'model_calls' => $this->metrics['calls'],
+            'prompt_tokens' => $this->metrics['prompt_tokens'],
+            'completion_tokens' => $this->metrics['completion_tokens'],
+            ...$extra,
+        ];
+
         try {
-            Log::channel((string) config('llm.log_channel', 'assistant'))->info('assistant.answer', [
-                'path' => $path,
-                'model' => $path === 'model' ? (string) config('llm.model') : null,
-                'status' => $status,
-                'http_status' => $httpStatus,
-                'duration_ms' => (int) round((microtime(true) - $started) * 1000),
-                'model_calls' => $this->metrics['calls'],
-                'prompt_tokens' => $this->metrics['prompt_tokens'],
-                'completion_tokens' => $this->metrics['completion_tokens'],
-                ...$extra,
-            ]);
+            Log::channel((string) config('llm.log_channel', 'assistant'))->info('assistant.answer', $this->lastRun);
         } catch (Throwable) {
             // Kegagalan menulis log tidak boleh menggagalkan jawaban.
         }
