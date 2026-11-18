@@ -8,7 +8,7 @@ $app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
 
 $questions = json_decode(file_get_contents($argv[1]), true);
 $user = App\Models\User::find(2);
-$service = app(App\Services\OllamaAssistantService::class);
+$service = app(App\Services\LlmAssistantService::class);
 $insights = app(App\Services\ChurchInsightsService::class);
 $direct = new ReflectionMethod($service, 'directAnswer');
 

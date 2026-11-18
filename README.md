@@ -23,21 +23,22 @@ Laravel is accessible, powerful, and provides tools required for large, robust a
 
 ## Asisten Gereja dan aturan perkembangan jemaat
 
-Halaman **Asisten Gereja** tersedia di `/admin/asisten`. Ringkasan hanya menampilkan data yang diizinkan oleh permission pengguna; pengguna yang terhubung ke TIME juga dibatasi pada anggota TIME tersebut. Pencarian akun berdasarkan nama hanya tersedia bagi pengguna dengan permission `view_any_user` dan hanya mengirim hasil yang cocok. Model bahasa tidak mendapat akses SQL. Aplikasi mengirim konteks ringkas yang sudah dibatasi ke endpoint Ollama yang dikonfigurasi.
+Halaman **Asisten Gereja** tersedia di `/admin/asisten`. Ringkasan hanya menampilkan data yang diizinkan oleh permission pengguna; pengguna yang terhubung ke TIME juga dibatasi pada anggota TIME tersebut. Pencarian akun berdasarkan nama hanya tersedia bagi pengguna dengan permission `view_any_user` dan hanya mengirim hasil yang cocok. Model bahasa tidak mendapat akses SQL.
 
-Untuk memakai chatbot, pasang Ollama, unduh model ringan, lalu atur `.env`:
+Pertanyaan umum (jumlah jemaat, kehadiran per periode, pendatang baru, kegiatan, ulang tahun, kelas, rekomendasi kunjungan, aturan status, pencarian nama) dijawab langsung dari database tanpa memanggil layanan AI. Pertanyaan lain dikirim ke model bahasa cloud berformat OpenAI chat completions bersama lembar fakta yang sudah difilter hak akses. Data yang dikirim diminimalkan: tidak ada nomor telepon, alamat, atau email, dan nama jemaat hanya disertakan bila pertanyaan memang meminta nama. Setiap angka di jawaban model diperiksa terhadap lembar fakta.
 
-```powershell
-ollama pull qwen2.5:3b
-```
+Atur layanan AI di `.env` (API key hanya disimpan di `.env`, jangan di-commit):
 
 ```dotenv
-AI_OLLAMA_URL=http://127.0.0.1:11434
-AI_OLLAMA_MODEL=qwen2.5:3b
-AI_OLLAMA_TIMEOUT=45
+LLM_BASE_URL=https://bankai.web.id/api/chat/completions
+LLM_API_KEY=
+LLM_MODEL=glm-5.2
+LLM_TIMEOUT=45
+LLM_MAX_TOKENS=600
+# Opsional: LLM_SEED=7 (kosongkan bila penyedia menolak), LLM_LOG_CHANNEL=assistant
 ```
 
-Jalankan service Ollama sebelum bertanya ke chatbot. Dashboard ringkasan dan rekomendasi kunjungan tetap tersedia saat Ollama tidak berjalan.
+Gunakan nama model tetap (bukan `auto`) agar hasil pengujian dapat diulang. Setelah mengubah `.env`, jalankan `php artisan config:clear`. Metrik setiap jawaban (jalur langsung/model, nama model, durasi, jumlah token, status) dicatat tanpa isi pertanyaan di `storage/logs/assistant-YYYY-MM-DD.log`. Dashboard ringkasan dan jawaban langsung tetap tersedia saat layanan AI tidak dapat dihubungi.
 
 Aturan otomatis berjalan setiap hari pukul 02.00:
 

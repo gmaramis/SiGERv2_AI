@@ -5,10 +5,14 @@ namespace App\Services;
 use App\Models\User;
 use App\Services\Assistant\AnswerGuard;
 use App\Services\Assistant\FactSheet;
+use App\Services\Assistant\LlmException;
 use App\Services\Assistant\PeriodParser;
+use Illuminate\Http\Client\ConnectionException;
+use Illuminate\Http\Client\Response;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\Http;
-use RuntimeException;
+use Illuminate\Support\Facades\Log;
+use Throwable;
 
 /**
  * Asisten Gereja.
@@ -17,12 +21,14 @@ use RuntimeException;
  * 1. Pertanyaan yang umum (jumlah jemaat, kehadiran per periode, pendatang
  *    baru, kegiatan, ulang tahun, rekomendasi kunjungan, aturan status, kelas,
  *    pencarian nama) dijawab LANGSUNG dari database tanpa model bahasa.
- * 2. Pertanyaan lain dikirim ke model bersama lembar fakta berbahasa
- *    Indonesia, suhu 0, dan aturan ketat.
+ *    Jalur ini tidak pernah mengirim data ke layanan cloud.
+ * 2. Pertanyaan lain dikirim ke model bahasa cloud (format OpenAI chat
+ *    completions) bersama lembar fakta berbahasa Indonesia, suhu 0, dan
+ *    aturan ketat.
  * 3. Setiap angka di jawaban model diperiksa terhadap fakta. Jika ada angka
  *    karangan, model diminta memperbaiki; bila tetap salah, jawaban ditolak.
  */
-class OllamaAssistantService
+class LlmAssistantService
 {
     public const SYSTEM_PROMPT = <<<'PROMPT'
 Anda adalah Asisten Gereja pada aplikasi SIGER KAIROS milik GSJA Kairos Manado. Anda membantu pengurus gereja memahami data administrasi dan pelayanan.
@@ -43,6 +49,20 @@ PROMPT;
         .'Coba tanyakan dengan lebih spesifik, misalnya "berapa kehadiran minggu ini?", "berapa jumlah simpatisan?", '
         .'"siapa jemaat yang perlu dikunjungi?", atau "kegiatan apa saja bulan ini?".';
 
+    private const EMPTY_METRICS = [
+        'calls' => 0,
+        'prompt_tokens' => null,
+        'completion_tokens' => null,
+        'outcome' => 'ok',
+    ];
+
+    /**
+     * Metrik satu jawaban untuk log analisis (tanpa isi pertanyaan atau data jemaat).
+     *
+     * @var array{calls: int, prompt_tokens: ?int, completion_tokens: ?int, outcome: string}
+     */
+    private array $metrics = self::EMPTY_METRICS;
+
     public function __construct(
         private readonly ChurchInsightsService $insights,
         private readonly PeriodParser $periods = new PeriodParser,
@@ -53,10 +73,14 @@ PROMPT;
      */
     public function answer(User $user, string $question, array $history = []): string
     {
+        $started = microtime(true);
+        $this->metrics = self::EMPTY_METRICS;
         $question = trim($question);
         $context = $this->insights->forUser($user, $question);
 
         if (isset($context['person_lookup'])) {
+            $this->logMetrics('person_lookup', 'ok', $started);
+
             return $this->answerPersonLookup($context['person_lookup']);
         }
 
@@ -68,10 +92,22 @@ PROMPT;
         }
 
         if ($direct !== null) {
+            $this->logMetrics('direct', 'ok', $started);
+
             return $direct;
         }
 
-        return $this->askModel($question, $context, $history);
+        try {
+            $answer = $this->askModel($question, $context, $history);
+        } catch (LlmException $exception) {
+            $this->logMetrics('model', 'error:'.$exception->reason, $started, $exception->httpStatus);
+
+            throw $exception;
+        }
+
+        $this->logMetrics('model', $this->metrics['outcome'], $started);
+
+        return $answer;
     }
 
     // ---------------------------------------------------------------------
@@ -508,7 +544,7 @@ PROMPT;
     }
 
     // ---------------------------------------------------------------------
-    // Model bahasa (Ollama)
+    // Model bahasa cloud
     // ---------------------------------------------------------------------
 
     /**
@@ -517,18 +553,31 @@ PROMPT;
      */
     private function askModel(string $question, array $context, array $history): string
     {
-        $baseUrl = rtrim((string) config('assistant.ollama_url'), '/');
-        $model = (string) config('assistant.ollama_model');
+        $baseUrl = trim((string) config('llm.base_url'));
+        $model = trim((string) config('llm.model'));
+        $apiKey = trim((string) config('llm.api_key'));
 
-        if ($baseUrl === '' || $model === '') {
-            throw new RuntimeException('Konfigurasi Ollama belum lengkap. Atur AI_OLLAMA_URL dan AI_OLLAMA_MODEL.');
+        if ($baseUrl === '' || $model === '' || $apiKey === '') {
+            throw new LlmException(
+                'Layanan AI belum dikonfigurasi. Hubungi administrator untuk mengatur LLM_BASE_URL, LLM_MODEL, dan LLM_API_KEY.',
+                'not_configured',
+            );
         }
 
-        $facts = FactSheet::build($context);
+        // PRINSIP MINIMISASI DATA: sejak memakai model cloud, isi prompt keluar dari server gereja.
+        // 1. $context sudah difilter hak akses oleh ChurchInsightsService::forUser() SEBELUM sampai di
+        //    sini (cakupan izin dan TIME pengguna); bagian itu sengaja tidak diubah.
+        // 2. Lembar fakta hanya memuat angka ringkasan, judul kegiatan, dan aturan. Nomor telepon,
+        //    alamat, email, dan data pribadi lain tidak pernah dimasukkan.
+        // 3. Nama jemaat (ulang tahun, rekomendasi kunjungan) hanya dikirim bila pertanyaan memang
+        //    meminta nama; selain itu diganti jumlahnya saja (lihat minimizeContext()).
+        // 4. Riwayat percakapan dibersihkan dari email dan nomor telepon sebelum dikirim.
+        // 5. Pencarian nama (person_lookup) dan jalur jawaban langsung tidak pernah memanggil cloud.
+        $facts = FactSheet::build($this->minimizeContext($context, $question));
         $recentHistory = collect($history)
             ->filter(fn ($message): bool => in_array($message['role'] ?? null, ['user', 'assistant'], true) && filled($message['content'] ?? null))
             ->take(-4)
-            ->map(fn (array $message): array => ['role' => $message['role'], 'content' => mb_substr((string) $message['content'], 0, 800)])
+            ->map(fn (array $message): array => ['role' => $message['role'], 'content' => self::redactContactDetails(mb_substr((string) $message['content'], 0, 800))])
             ->values()
             ->all();
 
@@ -538,9 +587,11 @@ PROMPT;
             ['role' => 'user', 'content' => "FAKTA:\n".$facts."\n\nPERTANYAAN:\n".$question],
         ];
 
-        $answer = $this->chat($baseUrl, $model, $messages);
+        $answer = $this->chat($baseUrl, $apiKey, $model, $messages);
 
         if ($this->deniesAvailableAccess($answer, $context['access'] ?? [])) {
+            $this->metrics['outcome'] = 'access_corrected';
+
             return $this->correctAccessDenial($context['access'] ?? []);
         }
 
@@ -555,55 +606,190 @@ PROMPT;
                     .'Tulis ulang jawaban hanya dengan angka yang tertulis persis di FAKTA. '
                     .'Jika angka yang ditanyakan tidak ada, katakan bahwa data tersebut belum tersedia di ringkasan asisten.',
             ];
-            $answer = $this->chat($baseUrl, $model, $messages);
+            $answer = $this->chat($baseUrl, $apiKey, $model, $messages);
 
             if (AnswerGuard::ungroundedNumbers($answer, $groundingSource) !== []) {
+                $this->metrics['outcome'] = 'safe_fallback';
+
                 return self::SAFE_FALLBACK;
             }
+
+            $this->metrics['outcome'] = 'rewritten';
         }
 
         return $answer;
     }
 
     /**
+     * Membuang data pribadi yang tidak diperlukan sebelum konteks dikirim ke cloud.
+     *
+     * @param  array<string, mixed>  $context
+     * @return array<string, mixed>
+     */
+    private function minimizeContext(array $context, string $question): array
+    {
+        // Konteks internal yang tidak dipakai lembar fakta tidak perlu ikut dikirim.
+        unset($context['person_lookup'], $context['definitions']);
+
+        if (preg_match('/\b(?:siapa|nama|daftar|list|sebutkan|tampilkan|apa\s+saja|mana\s+saja)\b/iu', $question) === 1) {
+            return $context;
+        }
+
+        foreach (['birthdays_next_7_days', 'visit_recommendations'] as $key) {
+            if (is_array($context[$key] ?? null)) {
+                $context[$key.'_count'] = count($context[$key]);
+                unset($context[$key]);
+            }
+        }
+
+        return $context;
+    }
+
+    /**
+     * Mengganti alamat email dan nomor telepon dengan penanda.
+     */
+    private static function redactContactDetails(string $text): string
+    {
+        $text = preg_replace('/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/u', '[email disembunyikan]', $text) ?? $text;
+
+        return preg_replace('/(?<!\d)(?:\+62|62|0)8\d{1,3}[\s.-]?\d{3,4}[\s.-]?\d{3,5}(?!\d)/u', '[telepon disembunyikan]', $text) ?? $text;
+    }
+
+    /**
      * @param  list<array{role: string, content: string}>  $messages
      */
-    private function chat(string $baseUrl, string $model, array $messages): string
+    private function chat(string $baseUrl, string $apiKey, string $model, array $messages): string
     {
-        $response = Http::timeout((int) config('assistant.timeout', 45))
-            ->acceptJson()
-            ->post($baseUrl.'/api/chat', [
-                'model' => $model,
-                'stream' => false,
-                'options' => [
-                    'temperature' => 0,
-                    'seed' => 7,
-                    'num_ctx' => (int) config('assistant.context_window', 8192),
-                    'num_predict' => (int) config('assistant.max_tokens', 600),
-                ],
-                'messages' => $messages,
-            ]);
+        $payload = [
+            'model' => $model,
+            'messages' => $messages,
+            'temperature' => 0,
+            'max_tokens' => (int) config('llm.max_tokens', 600),
+            'stream' => false,
+        ];
+        if (config('llm.seed') !== null) {
+            $payload['seed'] = (int) config('llm.seed');
+        }
 
-        if (! $response->successful()) {
-            if ($response->status() === 404) {
-                throw new RuntimeException(
-                    'Model Ollama "'.$model.'" belum tersedia. Jalankan "ollama pull '.$model.'" lalu coba lagi.',
-                );
+        // Maksimal satu kali percobaan ulang, hanya untuk galat sementara.
+        for ($attempt = 1; ; $attempt++) {
+            $this->metrics['calls']++;
+
+            try {
+                $response = Http::withToken($apiKey)
+                    ->acceptJson()
+                    ->asJson()
+                    ->timeout((int) config('llm.timeout', 45))
+                    ->post($baseUrl, $payload);
+            } catch (ConnectionException $exception) {
+                $error = $this->connectionError($exception);
             }
 
-            throw new RuntimeException('Ollama mengembalikan HTTP '.$response->status().'. Pastikan layanan dan model berjalan.');
+            if (isset($response)) {
+                if ($response->successful()) {
+                    return $this->parseAnswer($response);
+                }
+                $error = $this->httpError($response);
+            }
+
+            if ($attempt >= 2 || ! $this->isTransient($error)) {
+                throw $error;
+            }
+
+            unset($response);
+            usleep(max(0, (int) config('llm.retry_delay_ms', 1000)) * 1000);
+        }
+    }
+
+    private function parseAnswer(Response $response): string
+    {
+        $json = $response->json();
+
+        $promptTokens = data_get($json, 'usage.prompt_tokens');
+        $completionTokens = data_get($json, 'usage.completion_tokens');
+        if (is_numeric($promptTokens)) {
+            $this->metrics['prompt_tokens'] = ($this->metrics['prompt_tokens'] ?? 0) + (int) $promptTokens;
+        }
+        if (is_numeric($completionTokens)) {
+            $this->metrics['completion_tokens'] = ($this->metrics['completion_tokens'] ?? 0) + (int) $completionTokens;
         }
 
-        $answer = data_get($response->json(), 'message.content');
+        $answer = is_array($json) ? data_get($json, 'choices.0.message.content') : null;
 
-        if (! is_string($answer) || trim($answer) === '') {
-            throw new RuntimeException('Ollama tidak mengembalikan jawaban. Coba lagi atau periksa model yang dipilih.');
+        if (! is_string($answer)) {
+            throw new LlmException('Layanan AI mengirim jawaban dengan format yang tidak dikenali. Coba lagi beberapa saat lagi.', 'invalid_format', $response->status());
         }
 
-        // Beberapa model (mis. qwen3, deepseek-r1) menyertakan proses berpikir.
+        // Beberapa model menyertakan proses berpikir di dalam jawaban.
         $answer = preg_replace('/<think>.*?<\/think>/su', '', $answer) ?? $answer;
 
+        if (trim($answer) === '') {
+            throw new LlmException('Layanan AI tidak mengembalikan jawaban. Coba lagi beberapa saat lagi.', 'empty_answer', $response->status());
+        }
+
         return AnswerGuard::tidy($answer);
+    }
+
+    /**
+     * Mengubah respons gagal menjadi pesan aman. Isi respons mentah hanya dibaca
+     * untuk membedakan kuota habis dan rate limit, tidak pernah ditampilkan atau dicatat.
+     */
+    private function httpError(Response $response): LlmException
+    {
+        $status = $response->status();
+        $body = mb_strtolower(mb_substr($response->body(), 0, 2000));
+        $quotaExhausted = $status === 402
+            || preg_match('/quota|kuota|insufficient|balance|saldo|credit|billing/u', $body) === 1;
+
+        return match (true) {
+            $status === 401 => new LlmException('Layanan AI menolak kredensial (API key tidak valid). Hubungi administrator untuk memeriksa LLM_API_KEY.', 'unauthorized', $status),
+            $quotaExhausted && in_array($status, [402, 403, 429], true) => new LlmException('Kuota layanan AI sudah habis. Hubungi administrator untuk menambah kuota. Pertanyaan umum (jumlah jemaat, kehadiran, kegiatan) tetap dapat dijawab.', 'quota_exhausted', $status),
+            $status === 403 => new LlmException('Layanan AI menolak permintaan (akses ditolak). Hubungi administrator.', 'forbidden', $status),
+            $status === 429 => new LlmException('Layanan AI sedang menerima terlalu banyak permintaan. Tunggu sebentar lalu coba lagi.', 'rate_limited', $status),
+            $status === 404 || $status === 400 || $status === 422 => new LlmException('Permintaan ke layanan AI tidak diterima (periksa nama model LLM_MODEL). Hubungi administrator.', 'bad_request', $status),
+            $status >= 500 => new LlmException('Layanan AI sedang mengalami gangguan. Coba lagi beberapa saat lagi.', 'server_error', $status),
+            default => new LlmException('Layanan AI mengembalikan galat yang tidak terduga. Coba lagi beberapa saat lagi.', 'http_error', $status),
+        };
+    }
+
+    private function connectionError(ConnectionException $exception): LlmException
+    {
+        $message = mb_strtolower($exception->getMessage());
+
+        if (str_contains($message, 'curl error 28') || str_contains($message, 'timed out') || str_contains($message, 'timeout')) {
+            return new LlmException(
+                'Layanan AI terlalu lama menjawab (lebih dari '.(int) config('llm.timeout', 45).' detik). Coba lagi sebentar lagi.',
+                'timeout',
+            );
+        }
+
+        return new LlmException(
+            'Tidak dapat tersambung ke layanan AI. Periksa koneksi internet server. Pertanyaan umum tentang jumlah jemaat, kehadiran, pendatang baru, kegiatan, dan ulang tahun tetap dapat dijawab.',
+            'connection_failed',
+        );
+    }
+
+    private function isTransient(LlmException $error): bool
+    {
+        return in_array($error->reason, ['timeout', 'connection_failed', 'rate_limited', 'server_error'], true);
+    }
+
+    private function logMetrics(string $path, string $status, float $started, ?int $httpStatus = null): void
+    {
+        try {
+            Log::channel((string) config('llm.log_channel', 'assistant'))->info('assistant.answer', [
+                'path' => $path,
+                'model' => $path === 'model' ? (string) config('llm.model') : null,
+                'status' => $status,
+                'http_status' => $httpStatus,
+                'duration_ms' => (int) round((microtime(true) - $started) * 1000),
+                'model_calls' => $this->metrics['calls'],
+                'prompt_tokens' => $this->metrics['prompt_tokens'],
+                'completion_tokens' => $this->metrics['completion_tokens'],
+            ]);
+        } catch (Throwable) {
+            // Kegagalan menulis log tidak boleh menggagalkan jawaban.
+        }
     }
 
     /**

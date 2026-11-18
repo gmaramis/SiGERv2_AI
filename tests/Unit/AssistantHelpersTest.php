@@ -55,4 +55,12 @@ class AssistantHelpersTest extends TestCase
     {
         $this->assertSame('Ada 3 kelas.', AnswerGuard::tidy('Berdasarkan fakta yang diberikan, ada 3 kelas.'));
     }
+
+    public function test_it_strips_markdown_emphasis_for_the_plain_text_chat(): void
+    {
+        $this->assertSame(
+            "Ringkasan\n- Jun 2026: 92 orang dari 230 anggota.",
+            AnswerGuard::tidy("## Ringkasan\n- **Jun 2026**: 92 orang dari __230__ anggota."),
+        );
+    }
 }

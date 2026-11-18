@@ -4,7 +4,7 @@ namespace App\Console\Commands;
 
 use App\Models\User;
 use App\Services\ChurchInsightsService;
-use App\Services\OllamaAssistantService;
+use App\Services\LlmAssistantService;
 use ReflectionMethod;
 use Illuminate\Console\Command;
 use Throwable;
@@ -18,7 +18,7 @@ use Throwable;
 class EvalAssistant extends Command
 {
     protected $signature = 'eval:assistant
-        {--variants=A : Daftar versi. Selain A, versi A2/B/C/PRA butuh flag sementara assistant.eval_variant di OllamaAssistantService (sudah dihapus setelah pengujian 10 Nov 2026)}
+        {--variants=A : Daftar versi. Selain A, versi A2/B/C/PRA butuh flag sementara llm.eval_variant (EVAL-VARIANT) di LlmAssistantService; flag sudah dihapus setelah pengujian 18 Nov 2026}
         {--reps=3 : Jumlah ulangan per pertanyaan}
         {--questions=eval/questions.json : Berkas JSON {ID: pertanyaan}}
         {--only= : Batasi ke ID tertentu, dipisah koma}
@@ -52,16 +52,16 @@ class EvalAssistant extends Command
             fputcsv($errors, ['versi', 'id', 'ulangan', 'galat', 'detik']);
         }
 
-        $this->info('Pengguna: #'.$user->id.' '.$user->name.' | model: '.config('assistant.ollama_model').' | ulangan: '.$reps);
+        $this->info('Pengguna: #'.$user->id.' '.$user->name.' | model: '.config('llm.model').' | ulangan: '.$reps);
 
         foreach ($variants as $variant) {
-            config(['assistant.eval_variant' => $variant]);
+            config(['llm.eval_variant' => $variant]);
             $this->line("== Versi {$variant}");
 
             foreach ($questions as $id => $question) {
                 for ($rep = 1; $rep <= $reps; $rep++) {
                     // Layanan dibuat ulang agar tidak ada keadaan yang terbawa antarulangan.
-                    $service = app()->make(OllamaAssistantService::class);
+                    $service = app()->make(LlmAssistantService::class);
                     $started = microtime(true);
 
                     try {
@@ -84,7 +84,7 @@ class EvalAssistant extends Command
 
         fclose($log);
         fclose($errors);
-        config(['assistant.eval_variant' => 'A']);
+        config(['llm.eval_variant' => 'A']);
 
         return self::SUCCESS;
     }
@@ -103,7 +103,7 @@ class EvalAssistant extends Command
             return 'llm';
         }
 
-        $service = app()->make(OllamaAssistantService::class);
+        $service = app()->make(LlmAssistantService::class);
         $direct = (new ReflectionMethod($service, 'directAnswer'))->invoke($service, $user, $question, $question, $context);
 
         return $direct === null ? 'llm' : 'directAnswer';

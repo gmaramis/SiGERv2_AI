@@ -225,7 +225,7 @@
                 </summary>
                 <div class="space-y-3 border-t border-slate-100 px-5 py-5 text-sm leading-6 text-slate-600 sm:px-6">
                     <p><strong class="text-slate-800">Dihitung langsung dari data:</strong> jumlah jemaat, kehadiran per periode (hari ini, minggu ini, bulan lalu, 30 hari terakhir, nama bulan), pendatang baru, kegiatan, ulang tahun, kelas paling aktif, rekomendasi kunjungan, aturan status, dan pencarian nama (contoh: "cari jemaat bernama Budi").</p>
-                    <p><strong class="text-slate-800">Pertanyaan lain</strong> dijawab model AI lokal hanya dari ringkasan data. Setiap angka diperiksa ulang; jika tidak sesuai data, jawaban ditolak.</p>
+                    <p><strong class="text-slate-800">Pertanyaan lain</strong> dijawab layanan AI cloud hanya dari ringkasan data yang sudah dibatasi (tanpa kontak atau data pribadi). Setiap angka diperiksa ulang; jika tidak sesuai data, jawaban ditolak.</p>
                     <p class="rounded-lg bg-slate-50 px-3 py-2 text-xs text-slate-500">Data dibatasi sesuai hak akses{{ ($insights['scope'] ?? '') === 'TIME yang terhubung dengan akun' ? ' dan TIME yang terhubung dengan akun Anda' : '' }}. Asisten tidak dapat mengubah data.</p>
                 </div>
             </details>

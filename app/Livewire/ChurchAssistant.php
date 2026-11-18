@@ -4,9 +4,9 @@ namespace App\Livewire;
 
 use App\Models\User;
 use App\Services\ChurchInsightsService;
-use App\Services\OllamaAssistantService;
+use App\Services\Assistant\LlmException;
+use App\Services\LlmAssistantService;
 use Illuminate\Contracts\View\View;
-use Illuminate\Http\Client\ConnectionException;
 use Illuminate\Support\Facades\Auth;
 use Livewire\Component;
 use Throwable;
@@ -25,7 +25,7 @@ class ChurchAssistant extends Component
     /** @var list<array{role: string, content: string, time: string}> */
     public array $messages = [];
 
-    public function ask(OllamaAssistantService $assistant): void
+    public function ask(LlmAssistantService $assistant): void
     {
         $validated = $this->validate([
             'question' => ['required', 'string', 'max:1000'],
@@ -47,11 +47,12 @@ class ChurchAssistant extends Component
         try {
             $this->answer = $assistant->answer($this->authenticatedUser(), $question, $history);
             $this->pushMessage('assistant', $this->answer);
-        } catch (ConnectionException $exception) {
-            report($exception);
-            $this->assistantError = 'Tidak dapat tersambung ke layanan AI (Ollama) di '.config('assistant.ollama_url').'. Pertanyaan umum tentang jumlah jemaat, kehadiran, pendatang baru, kegiatan, dan ulang tahun tetap dapat dijawab. Untuk pertanyaan lain, pastikan Ollama sedang berjalan.';
-        } catch (\RuntimeException $exception) {
-            report($exception);
+        } catch (LlmException $exception) {
+            // Pesan LlmException sudah aman ditampilkan (tanpa respons mentah atau API key).
+            // Galat kredensial/konfigurasi juga dilaporkan ke log aplikasi untuk administrator.
+            if (in_array($exception->reason, ['unauthorized', 'not_configured', 'bad_request', 'forbidden'], true)) {
+                report($exception);
+            }
             $this->assistantError = $exception->getMessage();
         } catch (Throwable $exception) {
             report($exception);
@@ -59,7 +60,7 @@ class ChurchAssistant extends Component
         }
     }
 
-    public function askSuggestion(string $question, OllamaAssistantService $assistant): void
+    public function askSuggestion(string $question, LlmAssistantService $assistant): void
     {
         $this->question = mb_substr($question, 0, 1000);
         $this->ask($assistant);

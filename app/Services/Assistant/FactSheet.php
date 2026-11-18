@@ -111,6 +111,14 @@ class FactSheet
                 : collect($context['birthdays_next_7_days'])->map(fn (array $row): string => $row['name'].' – '.$row['date'].'.')->all();
         }
 
+        // Versi tanpa nama (minimisasi data untuk model cloud): hanya jumlah.
+        if (isset($context['birthdays_next_7_days_count'])) {
+            $sections['ULANG TAHUN 7 HARI KE DEPAN'] = ['Jumlah jemaat yang berulang tahun dalam 7 hari ke depan: '.self::n($context['birthdays_next_7_days_count']).' orang. Nama tidak disertakan di ringkasan ini; lihat menu Data jemaat.'];
+        }
+        if (isset($context['visit_recommendations_count'])) {
+            $sections['REKOMENDASI KUNJUNGAN'] = ['Jumlah jemaat yang memenuhi kriteria rekomendasi kunjungan: '.self::n($context['visit_recommendations_count']).' orang. Nama tidak disertakan di ringkasan ini; tanyakan "siapa jemaat yang perlu dikunjungi?".'];
+        }
+
         if (array_key_exists('visit_recommendations', $context)) {
             $sections['REKOMENDASI KUNJUNGAN'] = $context['visit_recommendations'] === []
                 ? ['Tidak ada jemaat yang memenuhi kriteria rekomendasi kunjungan saat ini.']

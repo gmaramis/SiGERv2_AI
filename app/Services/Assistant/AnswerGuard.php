@@ -50,6 +50,9 @@ class AnswerGuard
     public static function tidy(string $answer): string
     {
         $answer = trim($answer);
+        // UI menampilkan teks polos: buang penanda tebal dan judul markdown dari model cloud.
+        $answer = preg_replace('/\*\*(.+?)\*\*|__(.+?)__/su', '$1$2', $answer) ?? $answer;
+        $answer = preg_replace('/^#{1,6}\s+/mu', '', $answer) ?? $answer;
         $answer = preg_replace('/^(?:berdasarkan|menurut|dari)\s+(?:fakta|konteks|data|informasi|ringkasan)(?:\s+yang\s+(?:diberikan|tersedia|ada))?\s*,?\s*/iu', '', $answer) ?? $answer;
         $answer = preg_replace('/\b(?:pada|di)\s+bagian\s+fakta\b/iu', 'pada data', $answer) ?? $answer;
 

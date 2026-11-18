@@ -18,7 +18,7 @@ $cases = [
     7 => ['You do not have access to user data.', $all],
 ];
 
-$service = app(App\Services\OllamaAssistantService::class);
+$service = app(App\Services\LlmAssistantService::class);
 $method = new ReflectionMethod($service, 'deniesAvailableAccess');
 $out = [];
 foreach ($cases as $no => [$text, $access]) {

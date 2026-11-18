@@ -20,7 +20,7 @@ use App\Models\Attendance;
 use App\Models\Kelas;
 use App\Models\Time;
 use App\Models\User;
-use App\Services\OllamaAssistantService;
+use App\Services\LlmAssistantService;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Str;
 use Spatie\Permission\PermissionRegistrar;
@@ -44,7 +44,7 @@ $makeUser = function (string $name, string $email, array $permissions, ?int $tim
 $ask = function (User $user, string $question): array {
     app(PermissionRegistrar::class)->forgetCachedPermissions();
     $user = $user->fresh();
-    $service = app()->make(OllamaAssistantService::class);
+    $service = app()->make(LlmAssistantService::class);
     $started = microtime(true);
     try {
         $answer = $service->answer($user, $question);
