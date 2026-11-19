@@ -27,7 +27,7 @@ CONFIGS = [c for c in ['A', 'B', 'C', 'A2', 'D'] if (RUN / f'{c}.csv').exists()]
 REF = json.loads((RUN / 'acuan_semua.json').read_text(encoding='utf-8'))['acuan']
 FACTS = (RUN / 'lembar_fakta.txt').read_text(encoding='utf-8') + '\n' + (RUN / 'lembar_fakta_minimisasi.txt').read_text(encoding='utf-8')
 CONTEXT_JSON = (RUN / 'konteks_json_minimisasi.txt').read_text(encoding='utf-8')
-SETS = ['asli', 'holdout', 'parafrase', 'hitung']
+SETS = ['asli', 'holdout', 'parafrase', 'hitung', 'profil']
 DENIAL = re.compile(r'(?:tidak|belum)\s+(?:memiliki|punya)\s+(?:akses|izin|hak)|(?:tidak|belum)\s+(?:bisa|dapat|boleh)\s+(?:melihat|mengakses)|akses\s+anda\s+tidak|tidak\s+berhak', re.I)
 MONTHS = {'Jan': 'januari', 'Feb': 'februari', 'Mar': 'maret', 'Apr': 'april', 'Mei': 'mei', 'Jun': 'juni', 'Jul': 'juli',
           'Agt': 'agustus', 'Sep': 'september', 'Okt': 'oktober', 'Nov': 'november', 'Des': 'desember'}
