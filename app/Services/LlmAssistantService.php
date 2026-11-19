@@ -88,6 +88,19 @@ PROMPT;
         $question = trim($question);
         $context = $this->insights->forUser($user, $question);
 
+        // Konfigurasi evaluasi A2: jalur langsung (penolakan atribut, kalkulator, directAnswer) dimatikan;
+        // pencarian nama tetap.
+        $deterministicPaths = $this->evalVariant() !== 'A2';
+
+        // Atribut pribadi/sensitif atau yang tidak dicatat (alamat, telepon, email, KTP, pekerjaan, tempat/tanggal
+        // lahir, keluarga, baptisan, persembahan) ditolak sebelum pencarian nama dan tanpa memanggil cloud,
+        // termasuk bila ditanyakan untuk orang tertentu ("nomor telepon Budi").
+        if ($deterministicPaths && ($refusal = $this->restrictedAttributeAnswer($question)) !== null) {
+            $this->logMetrics('direct', 'restricted', $started, null, ['restricted' => $refusal['attribute']]);
+
+            return $refusal['answer'];
+        }
+
         if (isset($context['person_lookup'])) {
             $this->logMetrics('person_lookup', 'ok', $started);
 
@@ -98,8 +111,6 @@ PROMPT;
         // Dijalankan sebelum jawaban langsung lain, karena cabang lain (mis. pendatang baru, jumlah jemaat)
         // akan menjawab pertanyaan hitung dengan angka mentah. Kalkulator hanya aktif bila operasi dan
         // seluruh operandnya dikenali dengan tegas; selain itu alur di bawah berjalan seperti sebelumnya.
-        // Konfigurasi evaluasi A2: jalur langsung (kalkulator dan directAnswer) dimatikan; pencarian nama tetap.
-        $deterministicPaths = $this->evalVariant() !== 'A2';
 
         if ($deterministicPaths && ($computed = $this->computedAnswer($question, $context)) !== null) {
             $this->logMetrics('computed', 'ok', $started, null, [
@@ -158,7 +169,11 @@ PROMPT;
         // model (yang akan menyatakan data tidak tersedia), supaya tidak dijawab dengan angka lain.
         // Pertanyaan tren/analisis butuh uraian, bukan satu angka: serahkan ke model.
         $asksTrend = preg_match('/\b(?:tren|trend|perkembangan|naik|turun|meningkat|menurun)\b|\bbagaimana\b(?!\s+dengan)/u', mb_strtolower($periodText)) === 1;
-        $mentionsUnsupported = $asksTrend || preg_match('/(?:baptis|laki|perempuan|\bpria\b|wanita|jenis\s+kelamin|gender|usia|umur|menikah|pekerjaan|pendidikan|alamat|persen|%|selisih|rasio|perbandingan|dibanding|daripada|lebih\s+banyak|lebih\s+sedikit|rata-rata)/u', $q) === 1;
+        // Atribut profil (jenis kelamin, nikah, usia, pendidikan) dijawab model dari ringkasan profil atau
+        // kalkulator; atribut pribadi/tidak dicatat (alamat, telepon, email, KTP, pekerjaan, tempat lahir, keluarga,
+        // baptisan, sidi, persembahan) ditolak di restrictedAttributeAnswer(). Keduanya tidak boleh dijawab di sini
+        // dengan angka jumlah anggota/kehadiran.
+        $mentionsUnsupported = $asksTrend || preg_match('/(?:baptis|\bsidi\b|laki|perempuan|\bpria\b|wanita|jenis\s+kelamin|gender|usia|umur|berumur|lansia|menikah|lajang|single|duda|janda|pekerjaan|profesi|pendidikan|lulusan|sarjana|alamat|domisili|tinggal|telepon|telpon|e-?mail|\bktp\b|\bnik\b|tempat\s+lahir|tanggal\s+lahir|lahir|\banak\b|keluarga|persembahan|perpuluhan|persen|%|selisih|rasio|perbandingan|dibanding|daripada|lebih\s+banyak|lebih\s+sedikit|rata-rata)/u', $q) === 1;
 
         // Aturan kenaikan status / rekomendasi kunjungan.
         if (
@@ -597,6 +612,43 @@ PROMPT;
         }
 
         return $computed;
+    }
+
+    /**
+     * Atribut yang tidak pernah diberikan asisten. [pola, label, alasan]; alasan "privasi" = data ada tetapi
+     * dilindungi, "tidak_dicatat" = data tidak tersedia/tidak dicatat di asisten.
+     */
+    private const RESTRICTED_ATTRIBUTES = [
+        ['/\b(?:alamat|domisili|bertempat\s+tinggal|tempat\s+tinggal|tinggal\s+di|rumah(?:nya)?\s+di)\b/u', 'alamat atau tempat tinggal', 'privasi'],
+        ['/\b(?:telepon|telpon|telp|nomor\s+hp|no\.?\s*hp|handphone|ponsel|whatsapp|wa)\b/u', 'nomor telepon', 'privasi'],
+        ['/\b(?:e-?mail|surel)\b/u', 'alamat email', 'privasi'],
+        ['/\b(?:ktp|nik|nomor\s+induk\s+kependudukan|kartu\s+keluarga|nomor\s+kk|no\.?\s*kk)\b/u', 'nomor KTP/NIK/KK', 'privasi'],
+        ['/\b(?:pekerjaan|pekerjaannya|profesi|berprofesi|bekerja\s+sebagai)\b/u', 'pekerjaan', 'privasi'],
+        ['/\b(?:tempat\s+lahir|lahir\s+di|kelahiran\s+di)\b/u', 'tempat lahir', 'privasi'],
+        ['/\b(?:tanggal\s+lahir|tgl\.?\s+lahir)\b/u', 'tanggal lahir per orang', 'privasi'],
+        ['/\b(?:anak|anaknya|keluarga|pasangan|suami|istri|isteri)\b/u', 'data keluarga (pernikahan atau anak)', 'privasi'],
+        ['/(?:baptis|\bsidi\b)/u', 'data baptisan atau sidi', 'tidak_dicatat'],
+        ['/\b(?:persembahan|perpuluhan|kolekte|donasi|keuangan|sumbangan)\b/u', 'data persembahan atau keuangan', 'tidak_dicatat'],
+    ];
+
+    /**
+     * @return array{answer: string, attribute: string}|null
+     */
+    private function restrictedAttributeAnswer(string $question): ?array
+    {
+        $q = mb_strtolower($question);
+        foreach (self::RESTRICTED_ATTRIBUTES as [$pattern, $label, $reason]) {
+            if (preg_match($pattern, $q) === 1) {
+                $answer = $reason === 'privasi'
+                    ? 'Maaf, asisten tidak memberikan '.$label.', baik untuk orang tertentu maupun sebagai ringkasan, untuk melindungi privasi jemaat. '
+                        .'Bila Anda berwenang, data tersebut dapat dilihat langsung di menu Data jemaat sesuai hak akses akun Anda.'
+                    : 'Maaf, '.$label.' tidak tersedia di asisten karena tidak tercatat di ringkasan data SIGER KAIROS.';
+
+                return ['answer' => $answer, 'attribute' => $label];
+            }
+        }
+
+        return null;
     }
 
     private function looksLikeFollowUp(string $question): bool

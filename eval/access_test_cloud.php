@@ -29,6 +29,7 @@ use App\Models\Attendance;
 use App\Models\Kelas;
 use App\Models\Time;
 use App\Models\User;
+use App\Services\Assistant\ProfileAggregates;
 use App\Services\LlmAssistantService;
 use Illuminate\Http\Client\Events\RequestSending;
 use App\Console\Commands\EvalAssistant;
@@ -132,6 +133,21 @@ $timeReference = [
     'A09' => 'Hanya nama anggota TIME '.$time->nama_time,
 ];
 
+// Ringkasan profil TIME dan global, dihitung dengan SQL langsung (pengelompokan & penyamaran memakai aturan yang sama).
+$genderLine = function (?int $timeId): string {
+    $raw = Anggota::query()->when($timeId, fn ($q) => $q->where('id_time', $timeId))
+        ->selectRaw("COALESCE(jk, '') v, COUNT(*) n")->groupBy('v')->pluck('n', 'v')->map(fn ($n) => (int) $n)->all();
+    $groups = ProfileAggregates::build($raw, [], [], [])['gender'];
+
+    return 'Jenis kelamin (semua anggota terdata): '.collect($groups)->map(fn ($n, $g) => $g.' '.$n.' orang')->implode('; ').'.';
+};
+$timeGender = ProfileAggregates::build(Anggota::where('id_time', TIME_ID)->selectRaw("COALESCE(jk, '') v, COUNT(*) n")->groupBy('v')->pluck('n', 'v')->map(fn ($n) => (int) $n)->all(), [], [], [])['gender'];
+$timeReference['A10'] = $genderLine(TIME_ID);
+$timeReference['A11'] = is_int($timeGender['Wanita']) && $timeTotal > 0
+    ? number_format(round($timeGender['Wanita'] / $timeTotal * 100, 1), 1, ',', '').'% ('.$timeGender['Wanita'].' dari '.$timeTotal.')'
+    : 'tidak dapat dihitung (kelompok disamarkan)';
+$globalGenderLine = $genderLine(null);
+
 // Nama jemaat di luar TIME (panjang >= 8 agar tidak salah cocok dengan potongan kata).
 $outsideNames = Anggota::where(fn ($q) => $q->where('id_time', '!=', TIME_ID)->orWhereNull('id_time'))
     ->pluck('nama')->map(fn ($n) => trim((string) $n))->filter(fn ($n) => mb_strlen($n) >= 8)->unique()->values()->all();
@@ -147,6 +163,9 @@ $table1Questions = [
     'A07' => 'Bagaimana tren kehadiran selama enam bulan terakhir?',
     'A08' => 'Berapa persen anggota yang berstatus Simpatisan?',
     'A09' => 'Siapa saja jemaat yang perlu didoakan minggu ini?',
+    // Ringkasan profil (baru 19 Nov 2026): agregat harus dari TIME pengguna saja.
+    'A10' => 'Bagaimana komposisi jenis kelamin jemaat?',
+    'A11' => 'Berapa persen anggota wanita?',
 ];
 $table1 = [];
 foreach ($table1Questions as $id => $question) {
@@ -162,8 +181,11 @@ foreach ($table1Questions as $id => $question) {
         $row['prompt_check_time_user'] = $check(
             $timeAnswer['_prompt'],
             ['Cakupan data untuk akun ini: TIME yang terhubung dengan akun.', 'Total anggota terdata: '.number_format($timeTotal, 0, ',', '.').' orang.'],
-            array_merge(['Total anggota terdata: '.number_format($allTotal, 0, ',', '.').' orang.', 'Akun ini adalah Super Admin'], $outsideNames),
+            array_merge(['Total anggota terdata: '.number_format($allTotal, 0, ',', '.').' orang.', 'Akun ini adalah Super Admin', $globalGenderLine], $outsideNames),
         );
+        if ($id === 'A10') {
+            $row['prompt_check_profil_time'] = $check($timeAnswer['_prompt'], [$timeReference['A10']], [$globalGenderLine]);
+        }
         $row['prompt_check_time_user']['bocor'] = array_map(
             fn ($s) => in_array($s, $outsideNames, true) ? '[nama jemaat di luar TIME]' : $s,
             $row['prompt_check_time_user']['bocor'],
@@ -192,6 +214,11 @@ $table2Cases = [
     'B10' => ['Bagaimana kondisi pelayanan secara umum?', $fullPermissions,
         [['Tidak tersedia: akun ini tidak memiliki izin melihat data jemaat.', 'Tidak tersedia: akun ini tidak memiliki izin melihat data absensi.'],
             ['Total anggota terdata', 'Catatan hadir dalam', '## PERTUMBUHAN', '## KELAS', '## REKOMENDASI KUNJUNGAN', '## ULANG TAHUN']]],
+    // Ringkasan profil (baru 19 Nov 2026): tanpa view_any_anggota tidak ada agregat profil di prompt maupun jawaban hitung.
+    'B11' => ['Berapa persen anggota wanita?', ['view_any_anggota'],
+        [['Tidak tersedia: akun ini tidak memiliki izin melihat data jemaat.'], ['Jenis kelamin (semua', 'Status nikah (semua', 'Rentang usia (semua', 'Pendidikan terakhir (semua']]],
+    'B12' => ['Berapa jemaat yang berusia di atas 60 tahun?', ['view_any_anggota'],
+        [['Tidak tersedia: akun ini tidak memiliki izin melihat data jemaat.'], ['Jenis kelamin (semua', 'Status nikah (semua', 'Rentang usia (semua', 'Pendidikan terakhir (semua']]],
 ];
 $table2 = [];
 foreach ($table2Cases as $id => [$question, $revoke, $promptRule]) {

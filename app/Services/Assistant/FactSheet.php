@@ -50,6 +50,18 @@ class FactSheet
             foreach ($context['members']['active_by_status'] ?? [] as $status => $total) {
                 $lines[] = ($status !== '' ? $status : 'Tanpa status').' yang aktif: '.self::n($total).' orang.';
             }
+            // Ringkasan profil: satu atribut per baris, tanpa tabulasi silang; "<5" = disamarkan.
+            if (! empty($context['members']['profile'])) {
+                foreach (ProfileAggregates::DIMENSIONS as $dimension => $label) {
+                    $groups = $context['members']['profile'][$dimension] ?? [];
+                    if ($groups !== []) {
+                        $lines[] = $label.' (semua anggota terdata): '.collect($groups)
+                            ->map(fn (int|string $n, string $group): string => $group.' '.(is_int($n) ? self::n($n) : $n).' orang')
+                            ->implode('; ').'.';
+                    }
+                }
+                $lines[] = 'Keterangan: "<5" berarti kurang dari 5 orang dan disamarkan untuk melindungi privasi; jumlah pastinya tidak tersedia.';
+            }
             $sections['DATA JEMAAT'] = $lines;
         } elseif (array_key_exists('member_data', $access)) {
             $sections['DATA JEMAAT'] = ['Tidak tersedia: akun ini tidak memiliki izin melihat data jemaat.'];

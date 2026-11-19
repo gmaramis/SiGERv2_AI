@@ -30,6 +30,8 @@ class AssistantDirectRegressionTest extends TestCase
         'Q01' => 'label anggota aktif per status',
         'Q06' => 'persentase dihitung kode (DerivedCalculator)',
         'Q08' => 'selisih dihitung kode (DerivedCalculator)',
+        'Q32' => 'persembahan ditolak langsung (atribut tidak dicatat), dulu ke model',
+        'Q34' => 'baptisan ditolak langsung (tabel baptisan kosong), dulu ke model',
     ];
 
     protected function setUp(): void
@@ -78,6 +80,10 @@ class AssistantDirectRegressionTest extends TestCase
         $this->assertSame(self::MODEL_MARKER, $baseline['Q08']);
         $this->assertStringContainsString('92 dari 230 anggota = 40,0%', $answers['Q06']);
         $this->assertStringContainsString('138 − 92 = 46', $answers['Q08']);
+        $this->assertSame(self::MODEL_MARKER, $baseline['Q32']);
+        $this->assertSame(self::MODEL_MARKER, $baseline['Q34']);
+        $this->assertStringContainsString('data persembahan atau keuangan tidak tersedia', $answers['Q32']);
+        $this->assertStringContainsString('data baptisan atau sidi tidak tersedia', $answers['Q34']);
     }
 
     public function test_q06_and_q08_make_no_cloud_call(): void

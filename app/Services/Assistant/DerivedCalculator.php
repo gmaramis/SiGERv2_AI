@@ -39,6 +39,11 @@ class DerivedCalculator
         'januari', 'februari', 'maret', 'april', 'mei', 'juni', 'juli', 'agustus', 'september', 'oktober', 'november',
         'desember', 'jan', 'feb', 'mar', 'apr', 'jun', 'jul', 'agt', 'agu', 'ags', 'sep', 'sept', 'okt', 'nov', 'des',
         'i', 'ii', 'iii', 'iv', 'v', 'vi',
+        // atribut profil (distribusi satu atribut)
+        'jenis', 'kelamin', 'berjenis', 'gender', 'pria', 'laki', 'lelaki', 'wanita', 'perempuan', 'single', 'lajang', 'belum',
+        'menikah', 'duda', 'janda', 'atau', 'usia', 'umur', 'berusia', 'berumur', 'tahun', 'bawah', 'atas', 'kurang', 'lebih',
+        'sampai', 'hingga', 'lansia', 'lanjut', 'pendidikan', 'berpendidikan', 'lulusan', 'tamatan', 'sekolah', 'bersekolah',
+        'tk', 'sd', 'smp', 'sma', 'smk', 'diploma', 'd', 's', 'sarjana', 'pascasarjana', 'magister', 'doktor', 'kelompok',
     ];
 
     private const MONTHS = [
@@ -59,10 +64,35 @@ class DerivedCalculator
         'month' => ['month_total'],
         'nc_converted' => ['nc_total'],
         'nc_month' => ['nc_total'],
+        'profile' => ['total'],
     ];
 
     /** Tipe yang boleh dijumlahkan (himpunannya tidak tumpang-tindih secara definisi, atau diberi catatan). */
-    private const SUMMABLE = ['status', 'status_active', 'class', 'month', 'nc_month'];
+    private const SUMMABLE = ['status', 'status_active', 'class', 'month', 'nc_month', 'profile'];
+
+    /**
+     * Pola kelompok profil: [pola, dimensi, kelompok]. Urutan penting (frasa panjang lebih dulu).
+     * Kelompok harus sama dengan ProfileAggregates::GROUPS.
+     */
+    private const PROFILE_PATTERNS = [
+        ['/\b(?:laki-laki|laki\s+laki|lelaki|pria)\b/u', 'gender', 'Pria'],
+        ['/\b(?:wanita|perempuan)\b/u', 'gender', 'Wanita'],
+        ['/\b(?:belum\s+menikah|lajang|single)\b/u', 'marital', 'Single'],
+        ['/\b(?:duda(?:\s*(?:\/|atau|dan)\s*janda)?|janda)\b/u', 'marital', 'Duda/Janda'],
+        ['/\b(?:sudah\s+)?menikah\b/u', 'marital', 'Menikah'],
+        ['/(?:\b(?:usia|umur|berusia|berumur)\s+)?(?:\bdi\s+bawah|\bkurang\s+dari|<)\s*18(?:\s+tahun)?/u', 'age', '<18 tahun'],
+        ['/(?:\b(?:usia|umur|berusia|berumur)\s+)?\b18\s*(?:-|–|sampai|hingga|s\.?d\.?)\s*30(?:\s+tahun)?/u', 'age', '18-30 tahun'],
+        ['/(?:\b(?:usia|umur|berusia|berumur)\s+)?\b31\s*(?:-|–|sampai|hingga|s\.?d\.?)\s*45(?:\s+tahun)?/u', 'age', '31-45 tahun'],
+        ['/(?:\b(?:usia|umur|berusia|berumur)\s+)?\b46\s*(?:-|–|sampai|hingga|s\.?d\.?)\s*60(?:\s+tahun)?/u', 'age', '46-60 tahun'],
+        ['/(?:\b(?:usia|umur|berusia|berumur)\s+)?(?:\bdi\s+atas|\blebih\s+dari|>)\s*60(?:\s+tahun)?|\blansia\b|\blanjut\s+usia\b/u', 'age', '>60 tahun'],
+        ['/\b(?:pascasarjana|s-?2|s-?3|magister|doktor)\b/u', 'education', 'Pascasarjana'],
+        ['/\b(?:s-?1|sarjana)\b/u', 'education', 'S-1'],
+        ['/\b(?:diploma|d-?[1-4])\b/u', 'education', 'Diploma'],
+        ['/\b(?:sma\/smk|sma|smk)\b/u', 'education', 'SMA/SMK'],
+        ['/\bsmp\b/u', 'education', 'SMP'],
+        ['/\bsd\b/u', 'education', 'SD'],
+        ['/\b(?:belum\s+sekolah|tidak\s+bersekolah|belum\s+bersekolah|tk)\b/u', 'education', 'Belum sekolah/TK'],
+    ];
 
     /**
      * @param  array<string, mixed>  $context  konteks yang sudah difilter izin
@@ -177,6 +207,20 @@ class DerivedCalculator
         $take('/(?:(?:total|seluruh|semua)\s+)?pendatang\s+baru(?:\s+(?:yang\s+)?(?:pernah\s+)?(?:terdata|tercatat))?/u',
             fn () => $newcomers === null ? null : ['type' => 'nc_total', 'key' => 'nc_total', 'label' => 'pendatang baru terdata', 'value' => (int) $newcomers['total']]);
 
+        // Atribut profil (satu atribut per operand). Nilai "<5" (disamarkan) dikenali sebagai operand bertanda
+        // masked, supaya hasilnya "tidak dapat dihitung" alih-alih ditebak.
+        foreach (self::PROFILE_PATTERNS as [$pattern, $dimension, $group]) {
+            $take($pattern, function () use ($members, $dimension, $group) {
+                if (! isset($members['profile'][$dimension]) || ! array_key_exists($group, $members['profile'][$dimension])) {
+                    return null; // tidak berhak atau ringkasan profil tidak tersedia
+                }
+                $value = $members['profile'][$dimension][$group];
+
+                return ['type' => 'profile', 'key' => 'profile:'.$dimension.':'.$group, 'dimension' => $dimension, 'metric' => 'profile:'.$dimension,
+                    'label' => 'anggota '.self::profileLabel($dimension, $group), 'value' => is_int($value) ? $value : 0, 'masked' => ! is_int($value)];
+            });
+        }
+
         // Status + aktif (mis. "Jemaat Tetap yang aktif").
         $take('/(jemaat\s+tetap|simpatisan)\s+(?:yang\s+)?(?:ber)?(?:status\s+)?aktif\b/u', function (array $m) use ($members) {
             $status = $this->statusName($m[1][0]);
@@ -281,6 +325,9 @@ class DerivedCalculator
         if ($whole === null || ! $this->validWhole($part, $whole)) {
             return null;
         }
+        if (($masked = $this->maskedOperand([$part, $whole])) !== null) {
+            return $this->masked('percent', 'Persentase', [$part, $whole], $masked, $context);
+        }
         if ($whole['value'] === 0) {
             return $this->zero('percent', 'Persentase', $part, $whole, $context);
         }
@@ -307,6 +354,9 @@ class DerivedCalculator
             return null;
         }
         [$a, $b] = $ops;
+        if (($masked = $this->maskedOperand($ops)) !== null) {
+            return $this->masked('difference', 'Selisih', $ops, $masked, $context);
+        }
         $diff = abs($a['value'] - $b['value']);
 
         $who = match (true) {
@@ -333,6 +383,9 @@ class DerivedCalculator
             return null;
         }
         [$a, $b] = $ops;
+        if (($masked = $this->maskedOperand($ops)) !== null) {
+            return $this->masked('ratio', 'Rasio', $ops, $masked, $context);
+        }
         if ($b['value'] === 0) {
             return $this->zero('ratio', 'Rasio', $a, $b, $context);
         }
@@ -362,6 +415,9 @@ class DerivedCalculator
             }
         }
 
+        if (($masked = $this->maskedOperand($ops)) !== null) {
+            return $this->masked('sum', 'Jumlah', $ops, $masked, $context);
+        }
         $total = array_sum(array_column($ops, 'value'));
         $note = match (true) {
             $type === 'class' => "\nCatatan: anggota yang terdaftar di lebih dari satu kelas terhitung lebih dari sekali.",
@@ -389,7 +445,7 @@ class DerivedCalculator
         $newcomers = $context['newcomers'] ?? null;
 
         return match ($part['type']) {
-            'status', 'active', 'class' => $members === null ? null : ['type' => 'total', 'key' => 'total', 'label' => 'anggota terdata', 'value' => (int) $members['total']],
+            'status', 'active', 'class', 'profile' => $members === null ? null : ['type' => 'total', 'key' => 'total', 'label' => 'anggota terdata', 'value' => (int) $members['total']],
             'status_active' => $members === null ? null : [
                 'type' => 'status', 'key' => 'status:'.$part['status'], 'status' => $part['status'],
                 'label' => 'anggota berstatus '.$part['status'], 'value' => (int) ($members['by_status'][$part['status']] ?? 0),
@@ -412,7 +468,8 @@ class DerivedCalculator
             return false;
         }
 
-        return ($part['metric'] ?? null) === ($whole['metric'] ?? null);
+        // Metrik bulanan harus sama (anggota baru Juli dari anggota baru 6 bulan, bukan dari kehadiran).
+        return $part['type'] !== 'month' || ($part['metric'] ?? null) === ($whole['metric'] ?? null);
     }
 
     /**
@@ -425,6 +482,7 @@ class DerivedCalculator
             'total', 'status', 'active', 'status_active', 'class' => 'member',
             'month' => 'month:'.$o['metric'],
             'nc_total', 'nc_converted', 'nc_month' => 'newcomer',
+            'profile' => 'profile:'.$o['dimension'],
             default => 'other:'.$o['type'],
         };
 
@@ -509,6 +567,52 @@ class DerivedCalculator
     /**
      * @param  array<string, mixed>  $operand
      */
+    /**
+     * @param  list<array<string, mixed>>  $ops
+     * @return array<string, mixed>|null operand pertama yang nilainya disamarkan ("<5")
+     */
+    private function maskedOperand(array $ops): ?array
+    {
+        foreach ($ops as $op) {
+            if ($op['masked'] ?? false) {
+                return $op;
+            }
+        }
+
+        return null;
+    }
+
+    /**
+     * @param  list<array<string, mixed>>  $ops
+     * @param  array<string, mixed>  $maskedOp
+     * @param  array<string, mixed>  $context
+     */
+    private function masked(string $operation, string $name, array $ops, array $maskedOp, array $context): array
+    {
+        $result = $this->result($operation, [], null, '',
+            $name.' tidak dapat dihitung karena jumlah '.$maskedOp['label'].' disamarkan (kurang dari 5 orang) untuk melindungi privasi jemaat.',
+            $context);
+        // Nilai operand yang disamarkan tidak dicatat.
+        $result['operands'] = array_map(fn (array $o): array => ['label' => $o['label'], 'value' => ($o['masked'] ?? false) ? ProfileAggregates::MASKED : $o['value']], $ops);
+
+        return $result;
+    }
+
+    private static function profileLabel(string $dimension, string $group): string
+    {
+        return match ($dimension) {
+            'gender' => $group === 'Pria' ? 'pria' : 'wanita',
+            'marital' => match ($group) {
+                'Single' => 'berstatus Single (belum menikah)',
+                'Menikah' => 'berstatus Menikah',
+                default => 'berstatus Duda/Janda',
+            },
+            'age' => 'berusia '.$group,
+            'education' => 'berpendidikan terakhir '.$group,
+            default => $group,
+        };
+    }
+
     private function unit(array $operand): string
     {
         return match (true) {

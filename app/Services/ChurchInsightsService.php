@@ -8,6 +8,7 @@ use App\Models\Event;
 use App\Models\Kelas;
 use App\Models\NewCommers;
 use App\Models\User;
+use App\Services\Assistant\ProfileAggregates;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Collection;
@@ -78,6 +79,8 @@ class ChurchInsightsService
                     ->pluck('total', 'stat_anggota')
                     ->map(fn ($total) => (int) $total)
                     ->all(),
+                // Distribusi satu atribut (tanpa tabulasi silang); kelompok < 5 orang disamarkan.
+                'profile' => $this->profileAggregates($assignedTimeIds, $today),
             ];
             $context['birthdays_next_7_days'] = $this->birthdaysBetween($user, $today, $today->copy()->addDays(6), 10);
         }
@@ -459,6 +462,34 @@ class ChurchInsightsService
             ->where('status', 'Present')
             ->whereBetween('attendance_date', [$start->toDateString(), $end->toDateString()])
             ->count();
+    }
+
+    /**
+     * Ringkasan profil (jenis kelamin, status nikah, rentang usia, pendidikan) dari anggota yang boleh
+     * dilihat pengguna (izin + TIME lewat memberQuery). Hanya jumlah per nilai yang diambil dari basis data.
+     *
+     * @return array<string, array<string, int|string>>
+     */
+    private function profileAggregates(Collection $assignedTimeIds, Carbon $today): array
+    {
+        $countBy = fn (string $column): array => $this->memberQuery($assignedTimeIds)
+            ->selectRaw("COALESCE($column, '') AS v, COUNT(*) AS n")
+            ->groupBy('v')
+            ->pluck('n', 'v')
+            ->map(fn ($n) => (int) $n)
+            ->all();
+
+        $ages = $this->memberQuery($assignedTimeIds)
+            ->selectRaw('TIMESTAMPDIFF(YEAR, tgl_lahir, ?) AS age, COUNT(*) AS n', [$today->toDateString()])
+            ->groupBy('age')
+            ->get();
+        $ageRaw = [];
+        foreach ($ages as $row) {
+            $group = ProfileAggregates::ageGroup($row->age === null ? null : (int) $row->age);
+            $ageRaw[$group] = ($ageRaw[$group] ?? 0) + (int) $row->n;
+        }
+
+        return ProfileAggregates::build($countBy('jk'), $countBy('status_nikah'), $ageRaw, $countBy('pend_akhir'));
     }
 
     private function memberQuery(Collection $assignedTimeIds): Builder

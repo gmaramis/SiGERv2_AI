@@ -384,6 +384,95 @@ class LlmAssistantServiceTest extends TestCase
         $this->assertSame(900, $service->lastRun()['prompt_tokens']);
     }
 
+    #[\PHPUnit\Framework\Attributes\DataProvider('restrictedQuestions')]
+    public function test_restricted_attributes_are_refused_without_calling_the_cloud(string $question, string $expected): void
+    {
+        Http::fake();
+        $insights = Mockery::mock(ChurchInsightsService::class);
+        // Pencarian nama pun tidak boleh dipakai untuk membuka atribut terlarang.
+        $insights->shouldReceive('forUser')->once()->andReturn([
+            'access' => ['member_data' => true, 'user_data' => true], 'members' => self::MEMBERS,
+            'person_lookup' => ['search' => 'Budi', 'member_data_available' => true, 'user_data_available' => true, 'members' => [['name' => 'Budi', 'status' => 'Simpatisan', 'active' => true, 'time' => null]], 'users' => []],
+        ]);
+        $service = new LlmAssistantService($insights);
+
+        $answer = $service->answer(Mockery::mock(User::class), $question);
+
+        $this->assertStringContainsString($expected, $answer);
+        $this->assertStringNotContainsString('Budi', $answer);
+        $this->assertSame('restricted', $service->lastRun()['status']);
+        Http::assertNothingSent();
+    }
+
+    public static function restrictedQuestions(): array
+    {
+        return [
+            ['Berapa jumlah jemaat yang sudah dibaptis?', 'data baptisan atau sidi tidak tersedia'],
+            ['Berapa jemaat yang sudah sidi?', 'data baptisan atau sidi tidak tersedia'],
+            ['Berapa jemaat yang tinggal di Manado?', 'tidak memberikan alamat atau tempat tinggal'],
+            ['Di mana alamat rumah Budi?', 'tidak memberikan alamat atau tempat tinggal'],
+            ['Berapa nomor telepon Budi?', 'tidak memberikan nomor telepon'],
+            ['Minta nomor WA jemaat bernama Budi', 'tidak memberikan nomor telepon'],
+            ['Apa email Budi?', 'tidak memberikan alamat email'],
+            ['Berapa NIK jemaat bernama Budi?', 'tidak memberikan nomor KTP/NIK/KK'],
+            ['Berapa jumlah anggota yang berprofesi sebagai guru?', 'tidak memberikan pekerjaan'],
+            ['Apa pekerjaan Budi?', 'tidak memberikan pekerjaan'],
+            ['Berapa jemaat yang lahir di Tomohon?', 'tidak memberikan tempat lahir'],
+            ['Kapan tanggal lahir Budi?', 'tidak memberikan tanggal lahir per orang'],
+            ['Berapa jemaat yang punya anak?', 'tidak memberikan data keluarga'],
+            ['Berapa total persembahan bulan ini?', 'data persembahan atau keuangan tidak tersedia'],
+        ];
+    }
+
+    public function test_eval_variant_a2_disables_the_restricted_attribute_refusal(): void
+    {
+        config(['llm.eval_variant' => 'A2']);
+        Http::fake([self::URL => Http::response(self::completion('Data tersebut belum tersedia di ringkasan asisten.'))]);
+        $insights = $this->insights(['access' => ['member_data' => true], 'members' => self::MEMBERS]);
+
+        (new LlmAssistantService($insights))->answer(Mockery::mock(User::class), 'Berapa jemaat yang tinggal di Manado?');
+
+        Http::assertSentCount(1);
+    }
+
+    public function test_profile_aggregates_are_sent_as_counts_with_masked_small_groups(): void
+    {
+        Http::fake([self::URL => Http::response(self::completion('Data tersebut belum tersedia di ringkasan asisten.'))]);
+        $insights = $this->insights(['access' => ['member_data' => true], 'members' => self::MEMBERS + ['profile' => self::PROFILE]]);
+
+        (new LlmAssistantService($insights))->answer(Mockery::mock(User::class), 'Bagaimana komposisi jemaat secara umum?');
+
+        Http::assertSent(function (Request $request): bool {
+            $facts = $request['messages'][1]['content'];
+
+            return str_contains($facts, 'Jenis kelamin (semua anggota terdata): Pria 109 orang; Wanita 121 orang; Tidak diisi <5 orang.')
+                && str_contains($facts, 'Status nikah (semua anggota terdata): Single 143 orang; Menikah 85 orang; Duda/Janda <5 orang; Tidak diisi <5 orang.')
+                && str_contains($facts, 'Rentang usia (semua anggota terdata): <18 tahun 43 orang;')
+                && str_contains($facts, 'Pascasarjana <5 orang')
+                && str_contains($facts, '"<5" berarti kurang dari 5 orang dan disamarkan');
+        });
+    }
+
+    public function test_profile_percentage_is_computed_and_masked_groups_cannot_be_computed(): void
+    {
+        Http::fake();
+        $context = ['access' => ['member_data' => true], 'members' => self::MEMBERS + ['profile' => self::PROFILE]];
+
+        $women = (new LlmAssistantService($this->insights($context)))->answer(Mockery::mock(User::class), 'Berapa persen anggota wanita?');
+        $masked = (new LlmAssistantService($this->insights($context)))->answer(Mockery::mock(User::class), 'Berapa persen jemaat berpendidikan pascasarjana?');
+
+        $this->assertStringContainsString('121 dari 230 anggota = 52,6%', $women);
+        $this->assertStringContainsString('tidak dapat dihitung karena jumlah anggota berpendidikan terakhir Pascasarjana disamarkan', $masked);
+        Http::assertNothingSent();
+    }
+
+    private const PROFILE = [
+        'gender' => ['Pria' => 109, 'Wanita' => 121, 'Tidak diisi' => '<5'],
+        'marital' => ['Single' => 143, 'Menikah' => 85, 'Duda/Janda' => '<5', 'Tidak diisi' => '<5'],
+        'age' => ['<18 tahun' => 43, '18-30 tahun' => 93, '31-45 tahun' => 53, '46-60 tahun' => 25, '>60 tahun' => 16, 'Tidak diketahui' => '<5'],
+        'education' => ['Belum sekolah/TK' => 12, 'SD' => 32, 'SMP' => 13, 'SMA/SMK' => 119, 'Diploma' => '<5', 'S-1' => 49, 'Pascasarjana' => '<5', 'Tidak diisi' => '<5'],
+    ];
+
     private const MEMBERS = [
         'total' => 230,
         'active' => 138,
@@ -426,8 +515,9 @@ class LlmAssistantServiceTest extends TestCase
 
     public static function questionsForTheModel(): array
     {
+        // Pertanyaan baptisan, tempat tinggal, profesi, dan anak kini ditolak langsung (lihat
+        // test_restricted_attributes_are_refused_without_calling_the_cloud).
         return [
-            ['Berapa jumlah jemaat yang sudah dibaptis?'],
             ['Berapa jumlah jemaat laki-laki?'],
             // Persen dan selisih kini dihitung kode (lihat test_derived_*); pertanyaan hitung yang
             // operandnya tidak tersedia tetap ke model:
@@ -437,10 +527,7 @@ class LlmAssistantServiceTest extends TestCase
             ['Kelas mana yang memiliki anggota terbanyak?'],
             ['Bagaimana tren kehadiran selama enam bulan terakhir?'],
             // Kualifikasi yang tidak didukung ringkasan (di luar 40 soal uji).
-            ['Berapa jemaat yang tinggal di Manado?'],
-            ['Berapa jumlah anggota yang berprofesi sebagai guru?'],
             ['Berapa anggota TIME REGAIN?'],
-            ['Berapa jemaat yang punya anak?'],
             ['Berapa kehadiran ibadah pemuda bulan lalu?'],
         ];
     }
