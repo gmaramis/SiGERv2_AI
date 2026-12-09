@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="id" class="h-full">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,18 +11,24 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
+
 <body class="siger-public h-full bg-white text-slate-800 antialiased">
     <x-toast />
 
     <main class="grid min-h-full lg:grid-cols-[1.05fr_1fr]">
         {{-- Panel identitas --}}
-        <section class="relative hidden overflow-hidden bg-ink-950 lg:flex lg:flex-col lg:justify-between lg:p-12 xl:p-16" aria-hidden="true">
+        <section class="relative hidden overflow-hidden bg-ink-950 lg:flex lg:flex-col lg:justify-between lg:p-12 xl:p-16"
+            aria-hidden="true">
             <div class="pointer-events-none absolute inset-0">
                 <div class="absolute -left-32 -top-32 size-[28rem] rounded-full bg-brand-600/25 blur-3xl"></div>
                 <div class="absolute -bottom-40 right-0 size-[30rem] rounded-full bg-cyan-500/10 blur-3xl"></div>
                 <svg class="absolute inset-0 size-full opacity-[0.07]" xmlns="http://www.w3.org/2000/svg">
-                    <defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0v32" fill="none" stroke="white" stroke-width="1"/></pattern></defs>
-                    <rect width="100%" height="100%" fill="url(#grid)"/>
+                    <defs>
+                        <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+                            <path d="M32 0H0v32" fill="none" stroke="white" stroke-width="1" />
+                        </pattern>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#grid)" />
                 </svg>
             </div>
 
@@ -37,8 +44,10 @@
 
             <div class="relative max-w-md">
                 <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-300">Sistem Informasi Gereja</p>
-                <h2 class="mt-4 text-4xl font-bold leading-[1.15] tracking-tight text-white xl:text-[2.75rem]">Melayani dengan tertib, bertumbuh bersama.</h2>
-                <p class="mt-5 text-[15px] leading-7 text-slate-400">Kelola data jemaat, kehadiran ibadah, kegiatan, kunjungan, dan dokumen gerejawi dalam satu tempat.</p>
+                <h2 class="mt-4 text-4xl font-bold leading-[1.15] tracking-tight text-white xl:text-[2.75rem]">Melayani dengan tertib,
+                    bertumbuh bersama.</h2>
+                <p class="mt-5 text-[15px] leading-7 text-slate-400">Kelola data jemaat, kehadiran ibadah, kegiatan, kunjungan, dan dokumen
+                    gerejawi dalam satu tempat.</p>
 
                 <dl class="mt-10 grid grid-cols-3 gap-4 border-t border-white/10 pt-8">
                     <div>
@@ -82,22 +91,29 @@
                     </div>
                 @endif
 
-                <form method="POST" action="{{ url('/login') }}" class="mt-8 space-y-5" x-data="{ show: false, loading: false }" x-on:submit="loading = true">
+                <form method="POST" action="{{ url('/login') }}" class="mt-8 space-y-5" x-data="{ show: false, loading: false }"
+                    x-on:submit="loading = true">
                     @csrf
                     <div>
                         <label for="email" class="form-label">Email</label>
                         <div class="relative">
-                            <x-icon name="mail" class="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-slate-400" />
-                            <input id="email" name="email" type="email" value="{{ old('email') }}" required autofocus autocomplete="email" placeholder="nama@email.com" class="form-control py-3 pl-10">
+                            <x-icon name="mail"
+                                class="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-slate-400" />
+                            <input id="email" name="email" type="email" value="{{ old('email') }}" required autofocus
+                                autocomplete="email" placeholder="nama@email.com" class="form-control py-3 pl-10">
                         </div>
                     </div>
 
                     <div>
                         <label for="password" class="form-label">Kata sandi</label>
                         <div class="relative">
-                            <x-icon name="shield" class="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-slate-400" />
-                            <input id="password" name="password" :type="show ? 'text' : 'password'" type="password" required autocomplete="current-password" placeholder="••••••••" class="form-control py-3 pl-10 pr-11">
-                            <button type="button" x-on:click="show = !show" class="absolute right-2 top-1/2 -translate-y-1/2 rounded-md p-1.5 text-slate-400 transition hover:bg-slate-100 hover:text-slate-600" :aria-label="show ? 'Sembunyikan kata sandi' : 'Tampilkan kata sandi'" aria-label="Tampilkan kata sandi">
+                            <x-icon name="shield"
+                                class="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-slate-400" />
+                            <input id="password" name="password" :type="show ? 'text' : 'password'" type="password" required
+                                autocomplete="current-password" placeholder="••••••••" class="form-control py-3 pl-10 pr-11">
+                            <button type="button" x-on:click="show = !show"
+                                class="absolute right-2 top-1/2 -translate-y-1/2 rounded-md p-1.5 text-slate-400 transition hover:bg-slate-100 hover:text-slate-600"
+                                :aria-label="show ? 'Sembunyikan kata sandi' : 'Tampilkan kata sandi'" aria-label="Tampilkan kata sandi">
                                 <x-icon name="eye" class="size-4" />
                             </button>
                         </div>
@@ -110,7 +126,8 @@
 
                     <button type="submit" class="btn-primary w-full py-3" x-bind:disabled="loading">
                         <span x-show="!loading">Masuk</span>
-                        <span x-cloak x-show="loading" class="inline-flex items-center gap-2"><span class="size-4 animate-spin rounded-full border-2 border-white/40 border-t-white"></span>Memproses…</span>
+                        <span x-cloak x-show="loading" class="inline-flex items-center gap-2"><span
+                                class="size-4 animate-spin rounded-full border-2 border-white/40 border-t-white"></span>Memproses…</span>
                     </button>
                 </form>
 
@@ -121,4 +138,5 @@
 
     @livewireScripts
 </body>
+
 </html>

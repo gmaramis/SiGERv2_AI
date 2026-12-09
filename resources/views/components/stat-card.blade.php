@@ -30,7 +30,9 @@
     </div>
     @if ($change)
         <p class="mt-4 flex items-center gap-1.5 border-t border-slate-100 pt-3 text-xs font-medium {{ $trendClass }}">
-            @if ($trend === 'up')<x-icon name="trending-up" class="size-3.5" />@endif
+            @if ($trend === 'up')
+                <x-icon name="trending-up" class="size-3.5" />
+            @endif
             {{ $change }}
         </p>
     @endif

@@ -18,6 +18,7 @@
     $tone = array_key_exists($tone, $tones) ? $tone : 'active';
 @endphp
 
-<span {{ $attributes->class('inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-2.5 py-0.5 text-xs font-medium ring-1 ring-inset '.$tones[$tone]) }}>
+<span
+    {{ $attributes->class('inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-2.5 py-0.5 text-xs font-medium ring-1 ring-inset ' . $tones[$tone]) }}>
     <span class="size-1.5 rounded-full {{ $dots[$tone] }}"></span>{{ $slot }}
 </span>

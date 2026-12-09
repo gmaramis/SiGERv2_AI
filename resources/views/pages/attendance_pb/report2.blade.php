@@ -78,20 +78,20 @@
     </div><br />
 
     <table class="noborder">
-    <tr style="border-top: 1px solid; border-bottom: 1px solid;">
-        <th>No</th>
-        <th>Nama</th>
-        <th>Absen</th>
-        <th>Kehadiran</th>
-    </tr>
-    @foreach($items as $i => $item)
-    <tr>
-        <td style="width: 5%">{{ ++$i }}</td>
-        <td>{{ $item->nama_lengkap ?? null }}</td>
-        <td>{{ $item->attendance_type ?? null }}</td>
-        <td>{{ $item->amount ?? null }}</td>
-    </tr>
-    @endforeach
+        <tr style="border-top: 1px solid; border-bottom: 1px solid;">
+            <th>No</th>
+            <th>Nama</th>
+            <th>Absen</th>
+            <th>Kehadiran</th>
+        </tr>
+        @foreach ($items as $i => $item)
+            <tr>
+                <td style="width: 5%">{{ ++$i }}</td>
+                <td>{{ $item->nama_lengkap ?? null }}</td>
+                <td>{{ $item->attendance_type ?? null }}</td>
+                <td>{{ $item->amount ?? null }}</td>
+            </tr>
+        @endforeach
     </table>
 </body>
 

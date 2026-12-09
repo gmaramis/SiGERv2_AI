@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,12 +10,14 @@
     @vite(['resources/css/app.css'])
     <script defer src="https://unpkg.com/alpinejs@3.14.1/dist/cdn.min.js"></script>
 </head>
+
 <body class="siger-public min-h-screen bg-[#f5f7fb] text-slate-900 antialiased">
     <main class="mx-auto w-full max-w-3xl px-4 py-8 sm:px-6 lg:py-12">
         <section class="overflow-hidden rounded-2xl bg-white shadow-raised ring-1 ring-slate-200/80">
             <header class="relative overflow-hidden bg-ink-950 px-6 py-8 text-white sm:px-10">
                 <div class="pointer-events-none absolute -right-20 -top-24 size-72 rounded-full bg-brand-500/25 blur-3xl"></div>
-                <img src="{{ asset('images/logo.png') }}" alt="Logo GSJA Kairos Manado" class="relative mb-5 size-12 rounded-xl bg-white p-1.5">
+                <img src="{{ asset('images/logo.png') }}" alt="Logo GSJA Kairos Manado"
+                    class="relative mb-5 size-12 rounded-xl bg-white p-1.5">
                 {{-- Ganti nama gereja di bawah ini sesuai kebutuhan. --}}
                 <p class="text-sm font-semibold uppercase tracking-[0.18em] text-brand-300">GSJA KAIROS MANADO</p>
                 <h1 class="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">Edit Pengajuan Pemutakhiran Data Jemaat</h1>
@@ -26,17 +29,13 @@
                 </p>
             </header>
 
-            <form
-                method="POST"
-                action="{{ route('member-update-list.update', $submission) }}"
-                class="space-y-8 px-6 py-8 sm:px-10"
+            <form method="POST" action="{{ route('member-update-list.update', $submission) }}" class="space-y-8 px-6 py-8 sm:px-10"
                 x-data="memberUpdateForm({
-    maritalStatus: @js(old('marital_status', $submission->marital_status ?? 'Single')),
-    hasChildren: @js(old('has_children', $submission->has_children ? '1' : '0')),
-    statusBaptisan: @js(old('status_baptisan', $submission->status_baptisan ?? 'Belum')),
-    children: @js(old('children', $submission->children ?? [])),
-})"
-            >
+                    maritalStatus: @js(old('marital_status', $submission->marital_status ?? 'Single')),
+                    hasChildren: @js(old('has_children', $submission->has_children ? '1' : '0')),
+                    statusBaptisan: @js(old('status_baptisan', $submission->status_baptisan ?? 'Belum')),
+                    children: @js(old('children', $submission->children ?? [])),
+                })">
                 @csrf
                 @method('PUT')
 
@@ -59,618 +58,499 @@
 
                 <section aria-labelledby="identity-heading">
 
-    <div class="mb-5">
-        <p class="text-xs font-bold uppercase tracking-wider text-brand-600">Bagian 1</p>
-        <h2 id="identity-heading" class="text-xl font-bold">
-            Identitas Jemaat
-        </h2>
-        <p class="mt-1 text-sm text-slate-600">
-            Mohon isi sesuai data yang sebenarnya.
-        </p>
-    </div>
+                    <div class="mb-5">
+                        <p class="text-xs font-bold uppercase tracking-wider text-brand-600">Bagian 1</p>
+                        <h2 id="identity-heading" class="text-xl font-bold">
+                            Identitas Jemaat
+                        </h2>
+                        <p class="mt-1 text-sm text-slate-600">
+                            Mohon isi sesuai data yang sebenarnya.
+                        </p>
+                    </div>
 
-    <div class="grid gap-5 sm:grid-cols-2">
+                    <div class="grid gap-5 sm:grid-cols-2">
 
-        <div>
-            <label class="mb-2 block text-sm font-semibold">
-                Nomor Jemaat
-            </label>
+                        <div>
+                            <label class="mb-2 block text-sm font-semibold">
+                                Nomor Jemaat
+                            </label>
 
-            <input
-                type="text"
-                name="member_number"
-                value="{{ old('member_number', $submission->member_number) }}"
-                class="form-input"
-                placeholder="Kosongkan bila tidak tahu">
-                
-            <p class="field-help">
-                Kosongkan bila Anda tidak tahu nomor jemaat anda.
-            </p>
-        </div>
+                            <input type="text" name="member_number" value="{{ old('member_number', $submission->member_number) }}"
+                                class="form-input" placeholder="Kosongkan bila tidak tahu">
 
-        <div class="sm:col-span-2">
+                            <p class="field-help">
+                                Kosongkan bila Anda tidak tahu nomor jemaat anda.
+                            </p>
+                        </div>
 
-            <label class="mb-2 block text-sm font-semibold">
-                Nama Lengkap
-                <span class="text-red-600">*</span>
-            </label>
+                        <div class="sm:col-span-2">
 
-            <input
-                type="text"
-                name="nama"
-                value="{{ old('nama', $submission->nama) }}"
-                required
-                class="form-input">
+                            <label class="mb-2 block text-sm font-semibold">
+                                Nama Lengkap
+                                <span class="text-red-600">*</span>
+                            </label>
 
-            @error('nama')
-                <p class="field-error">{{ $message }}</p>
-            @enderror
+                            <input type="text" name="nama" value="{{ old('nama', $submission->nama) }}" required class="form-input">
 
-        </div>
+                            @error('nama')
+                                <p class="field-error">{{ $message }}</p>
+                            @enderror
 
-        <div>
+                        </div>
 
-            <label class="mb-2 block text-sm font-semibold">
-                Jenis Kelamin
-                <span class="text-red-600">*</span>
-            </label>
+                        <div>
 
-            <select
-                name="jk"
-                required
-                class="form-input">
+                            <label class="mb-2 block text-sm font-semibold">
+                                Jenis Kelamin
+                                <span class="text-red-600">*</span>
+                            </label>
 
-                <option value="">Pilih</option>
+                            <select name="jk" required class="form-input">
 
-                <option value="Pria"
-                    @selected(old('jk', $submission->jk)=='Pria')>
-                    Pria
-                </option>
+                                <option value="">Pilih</option>
 
-                <option value="Wanita"
-                    @selected(old('jk', $submission->jk)=='Wanita')>
-                    Wanita
-                </option>
+                                <option value="Pria" @selected(old('jk', $submission->jk) == 'Pria')>
+                                    Pria
+                                </option>
 
-            </select>
+                                <option value="Wanita" @selected(old('jk', $submission->jk) == 'Wanita')>
+                                    Wanita
+                                </option>
 
-        </div>
+                            </select>
 
-        <div>
+                        </div>
 
-            <label class="mb-2 block text-sm font-semibold">
-                Tempat Lahir
-                <span class="text-red-600">*</span>
-            </label>
+                        <div>
 
-            <input
-                type="text"
-                name="tempat_lahir"
-                value="{{ old('tempat_lahir', $submission->tempat_lahir) }}"
-                required
-                class="form-input">
+                            <label class="mb-2 block text-sm font-semibold">
+                                Tempat Lahir
+                                <span class="text-red-600">*</span>
+                            </label>
 
-        </div>
+                            <input type="text" name="tempat_lahir" value="{{ old('tempat_lahir', $submission->tempat_lahir) }}" required
+                                class="form-input">
 
-        <div>
+                        </div>
 
-            <label class="mb-2 block text-sm font-semibold">
-                Tanggal Lahir
-                <span class="text-red-600">*</span>
-            </label>
+                        <div>
 
-            <input
-                type="date"
-                name="birth_date"
-                value="{{ old('birth_date', optional($submission->birth_date)->format('Y-m-d')) }}"
-                max="{{ $today }}"
-                required
-                class="form-input">
+                            <label class="mb-2 block text-sm font-semibold">
+                                Tanggal Lahir
+                                <span class="text-red-600">*</span>
+                            </label>
 
-        </div>
+                            <input type="date" name="birth_date"
+                                value="{{ old('birth_date', optional($submission->birth_date)->format('Y-m-d')) }}"
+                                max="{{ $today }}" required class="form-input">
 
-        <div>
+                        </div>
 
-            <label class="mb-2 block text-sm font-semibold">
-                Nomor HP
-                <span class="text-red-600">*</span>
-            </label>
+                        <div>
 
-            <input
-                type="text"
-                name="phone"
-                value="{{ old('phone', $submission->phone) }}"
-                required
-                class="form-input">
+                            <label class="mb-2 block text-sm font-semibold">
+                                Nomor HP
+                                <span class="text-red-600">*</span>
+                            </label>
 
-        </div>
+                            <input type="text" name="phone" value="{{ old('phone', $submission->phone) }}" required
+                                class="form-input">
 
-        <div class="sm:col-span-2">
+                        </div>
 
-            <label class="mb-2 block text-sm font-semibold">
-                Email
-            </label>
+                        <div class="sm:col-span-2">
 
-            <input
-                type="email"
-                name="email"
-                value="{{ old('email', $submission->email) }}"
-                class="form-input">
+                            <label class="mb-2 block text-sm font-semibold">
+                                Email
+                            </label>
 
-        </div>
+                            <input type="email" name="email" value="{{ old('email', $submission->email) }}" class="form-input">
 
-        <div class="sm:col-span-2">
+                        </div>
 
-            <label class="mb-2 block text-sm font-semibold">
-                Alamat
-                <span class="text-red-600">*</span>
-            </label>
+                        <div class="sm:col-span-2">
 
-            <textarea
-                name="alamat"
-                rows="3"
-                required
-                class="form-input">{{ old('alamat', $submission->alamat) }}</textarea>
+                            <label class="mb-2 block text-sm font-semibold">
+                                Alamat
+                                <span class="text-red-600">*</span>
+                            </label>
 
-        </div>
+                            <textarea name="alamat" rows="3" required class="form-input">{{ old('alamat', $submission->alamat) }}</textarea>
 
-        <div>
+                        </div>
 
-            <label class="mb-2 block text-sm font-semibold">
-                Pendidikan Terakhir
-            </label>
+                        <div>
 
-            <select
-    name="pend_akhir"
-    class="form-input">
+                            <label class="mb-2 block text-sm font-semibold">
+                                Pendidikan Terakhir
+                            </label>
 
-    <option value="">Pilih</option>
+                            <select name="pend_akhir" class="form-input">
 
-    <option value="SD" @selected(old('pend_akhir', $submission->pend_akhir) == 'SD')>SD</option>
+                                <option value="">Pilih</option>
 
-    <option value="SMP" @selected(old('pend_akhir', $submission->pend_akhir) == 'SMP')>SMP</option>
+                                <option value="SD" @selected(old('pend_akhir', $submission->pend_akhir) == 'SD')>SD</option>
 
-    <option value="SMA/SMK" @selected(old('pend_akhir', $submission->pend_akhir) == 'SMA/SMK')>
-        SMA / SMK
-    </option>
+                                <option value="SMP" @selected(old('pend_akhir', $submission->pend_akhir) == 'SMP')>SMP</option>
 
-    <option value="S-1" @selected(old('pend_akhir', $submission->pend_akhir) == 'S-1')>S-1</option>
+                                <option value="SMA/SMK" @selected(old('pend_akhir', $submission->pend_akhir) == 'SMA/SMK')>
+                                    SMA / SMK
+                                </option>
 
-    <option value="S-2" @selected(old('pend_akhir', $submission->pend_akhir) == 'S-2')>S-2</option>
+                                <option value="S-1" @selected(old('pend_akhir', $submission->pend_akhir) == 'S-1')>S-1</option>
 
-    <option value="S-3" @selected(old('pend_akhir', $submission->pend_akhir) == 'S-3')>S-3</option>
+                                <option value="S-2" @selected(old('pend_akhir', $submission->pend_akhir) == 'S-2')>S-2</option>
 
-</select>
+                                <option value="S-3" @selected(old('pend_akhir', $submission->pend_akhir) == 'S-3')>S-3</option>
 
-        </div>
+                            </select>
 
-        <div>
+                        </div>
 
-            <label class="mb-2 block text-sm font-semibold">
-                Pekerjaan
-            </label>
+                        <div>
 
-            <input
-                type="text"
-                name="pekerjaan"
-                value="{{ old('pekerjaan', $submission->pekerjaan) }}"
-                class="form-input">
+                            <label class="mb-2 block text-sm font-semibold">
+                                Pekerjaan
+                            </label>
 
-        </div>
+                            <input type="text" name="pekerjaan" value="{{ old('pekerjaan', $submission->pekerjaan) }}"
+                                class="form-input">
 
-    </div>
+                        </div>
 
-</section>
+                    </div>
+
+                </section>
 
                 <hr class="border-slate-200">
 
                 <section aria-labelledby="church-heading">
 
-    <div class="mb-5">
-        <p class="text-xs font-bold uppercase tracking-wider text-brand-600">Bagian 2</p>
-        <h2 id="church-heading" class="text-xl font-bold">
-            Data Keanggotaan Jemaat
-        </h2>
+                    <div class="mb-5">
+                        <p class="text-xs font-bold uppercase tracking-wider text-brand-600">Bagian 2</p>
+                        <h2 id="church-heading" class="text-xl font-bold">
+                            Data Keanggotaan Jemaat
+                        </h2>
 
-        <p class="mt-1 text-sm text-slate-600">
-            Lengkapi informasi keanggotaan dan pelayanan.
-        </p>
-    </div>
+                        <p class="mt-1 text-sm text-slate-600">
+                            Lengkapi informasi keanggotaan dan pelayanan.
+                        </p>
+                    </div>
 
-    <div class="grid gap-5 sm:grid-cols-2">
+                    <div class="grid gap-5 sm:grid-cols-2">
 
-        {{-- STATUS JEMAAT --}}
+                        {{-- STATUS JEMAAT --}}
 
-        <div>
+                        <div>
 
-            <label class="mb-2 block text-sm font-semibold">
-                Status Jemaat
-                <span class="text-red-600">*</span>
-            </label>
+                            <label class="mb-2 block text-sm font-semibold">
+                                Status Jemaat
+                                <span class="text-red-600">*</span>
+                            </label>
 
-            <select
-                name="stat_anggota"
-                required
-                class="form-input">
+                            <select name="stat_anggota" required class="form-input">
 
-                <option value="">Pilih Status</option>
+                                <option value="">Pilih Status</option>
 
-                <option value="Jemaat Tetap"
-                    @selected(old('stat_anggota', $submission->stat_anggota)=='Jemaat Tetap')>
-                    Jemaat Tetap
-                </option>
+                                <option value="Jemaat Tetap" @selected(old('stat_anggota', $submission->stat_anggota) == 'Jemaat Tetap')>
+                                    Jemaat Tetap
+                                </option>
 
-                <option value="Simpatisan"
-                    @selected(old('stat_anggota', $submission->stat_anggota)=='Simpatisan')>
-                    Simpatisan
-                </option>
+                                <option value="Simpatisan" @selected(old('stat_anggota', $submission->stat_anggota) == 'Simpatisan')>
+                                    Simpatisan
+                                </option>
 
-            </select>
+                            </select>
 
-        </div>
+                        </div>
 
-        {{-- TIME --}}
+                        {{-- TIME --}}
 
-        <div>
+                        <div>
 
-            <label class="mb-2 block text-sm font-semibold">
-                TIME
-            </label>
+                            <label class="mb-2 block text-sm font-semibold">
+                                TIME
+                            </label>
 
-            <select
-                name="id_time"
-                class="form-input">
+                            <select name="id_time" class="form-input">
 
-                <option value="">
-                    Belum bergabung TIME
-                </option>
+                                <option value="">
+                                    Belum bergabung TIME
+                                </option>
 
-                @foreach($times as $time)
+                                @foreach ($times as $time)
+                                    <option value="{{ $time->id }}" @selected(old('id_time', $submission->id_time) == $time->id)>
 
-                    <option
-                        value="{{ $time->id }}"
-                        @selected(old('id_time', $submission->id_time)==$time->id)>
+                                        {{ $time->nama_time }}
 
-                        {{ $time->nama_time }}
+                                    </option>
+                                @endforeach
 
-                    </option>
+                            </select>
 
-                @endforeach
+                            <p class="mt-1 text-xs text-slate-500">
+                                Bila belum tergabung dalam TIME, biarkan pilihan pertama.
+                            </p>
 
-            </select>
+                        </div>
 
-            <p class="mt-1 text-xs text-slate-500">
-                Bila belum tergabung dalam TIME, biarkan pilihan pertama.
-            </p>
+                        {{-- STATUS BAPTISAN --}}
 
-        </div>
+                        <div class="sm:col-span-2">
 
-        {{-- STATUS BAPTISAN --}}
+                            <label class="mb-2 block text-sm font-semibold">
+                                Status Baptisan
+                                <span class="text-red-600">*</span>
+                            </label>
 
-        <div class="sm:col-span-2">
+                            <div class="flex flex-wrap gap-3">
 
-            <label class="mb-2 block text-sm font-semibold">
-                Status Baptisan
-                <span class="text-red-600">*</span>
-            </label>
+                                <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 px-4 py-3">
 
-            <div class="flex flex-wrap gap-3">
+                                    <input type="radio" name="status_baptisan" value="Sudah" x-model="statusBaptisan"
+                                        @checked(old('status_baptisan', $submission->status_baptisan) == 'Sudah')>
 
-                <label
-                    class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 px-4 py-3">
+                                    Sudah Dibaptis
 
-                    <input
-                        type="radio"
-                        name="status_baptisan"
-                        value="Sudah"
-                        x-model="statusBaptisan"
-                         @checked(old('status_baptisan', $submission->status_baptisan) == 'Sudah')>
+                                </label>
 
-                    Sudah Dibaptis
+                                <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 px-4 py-3">
 
-                </label>
+                                    <input type="radio" name="status_baptisan" value="Belum" x-model="statusBaptisan"
+                                        @checked(old('status_baptisan', $submission->status_baptisan) == 'Belum')>
 
-                <label
-                    class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 px-4 py-3">
+                                    Belum Dibaptis
 
-                    <input
-                        type="radio"
-                        name="status_baptisan"
-                        value="Belum"
-                        x-model="statusBaptisan"
-                         @checked(old('status_baptisan', $submission->status_baptisan) == 'Belum')>
+                                </label>
 
-                    Belum Dibaptis
+                            </div>
 
-                </label>
+                        </div>
 
-            </div>
+                        {{-- TANGGAL BAPTISAN --}}
 
-        </div>
+                        <div x-show="statusBaptisan=='Sudah'" x-transition>
 
-        {{-- TANGGAL BAPTISAN --}}
+                            <label class="mb-2 block text-sm font-semibold">
 
-        <div
-            x-show="statusBaptisan=='Sudah'"
-            x-transition>
+                                Tanggal Baptisan
 
-            <label class="mb-2 block text-sm font-semibold">
+                            </label>
 
-                Tanggal Baptisan
+                            <input type="date" name="tgl_baptisan"
+                                value="{{ old('tgl_baptisan', optional($submission->tgl_baptisan)->format('Y-m-d')) }}"
+                                max="{{ $today }}" class="form-input">
 
-            </label>
+                            <p class="field-help">
+                                Kosongkan bila Anda tidak mengingat tanggal baptisan.
+                            </p>
+                        </div>
 
-            <input
-                type="date"
-                name="tgl_baptisan"
-                value="{{ old('tgl_baptisan', optional($submission->tgl_baptisan)->format('Y-m-d')) }}"
-                max="{{ $today }}"
-                class="form-input">
-            
-            <p class="field-help">
-                Kosongkan bila Anda tidak mengingat tanggal baptisan.
-            </p>
-        </div>
+                    </div>
 
-    </div>
-
-</section>
+                </section>
 
                 <hr class="border-slate-200">
 
                 <section aria-labelledby="marriage-heading">
 
-    <div class="mb-5">
-        <p class="text-xs font-bold uppercase tracking-wider text-brand-600">
-            Bagian 3
-        </p>
+                    <div class="mb-5">
+                        <p class="text-xs font-bold uppercase tracking-wider text-brand-600">
+                            Bagian 3
+                        </p>
 
-        <h2
-            id="marriage-heading"
-            class="text-xl font-bold">
+                        <h2 id="marriage-heading" class="text-xl font-bold">
 
-            Data Pernikahan
+                            Data Pernikahan
 
-        </h2>
+                        </h2>
 
-        <p class="mt-1 text-sm text-slate-600">
-            Isi sesuai keadaan saat ini.
-        </p>
+                        <p class="mt-1 text-sm text-slate-600">
+                            Isi sesuai keadaan saat ini.
+                        </p>
 
-    </div>
+                    </div>
 
-    <div class="grid gap-5 sm:grid-cols-2">
+                    <div class="grid gap-5 sm:grid-cols-2">
 
-        <div class="sm:col-span-2">
+                        <div class="sm:col-span-2">
 
-            <label class="mb-2 block text-sm font-semibold">
+                            <label class="mb-2 block text-sm font-semibold">
 
-                Status Pernikahan
-                <span class="text-red-600">*</span>
+                                Status Pernikahan
+                                <span class="text-red-600">*</span>
 
-            </label>
+                            </label>
 
-            <div class="grid gap-3 sm:grid-cols-3">
+                            <div class="grid gap-3 sm:grid-cols-3">
 
-                <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 px-4 py-3">
+                                <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 px-4 py-3">
 
-                    <input
-                        type="radio"
-                        name="marital_status"
-                        value="Single"
-                        x-model="maritalStatus"
-                        @checked(old('marital_status', $submission->marital_status)=='Single')>
+                                    <input type="radio" name="marital_status" value="Single" x-model="maritalStatus"
+                                        @checked(old('marital_status', $submission->marital_status) == 'Single')>
 
-                    Single
+                                    Single
 
-                </label>
+                                </label>
 
-                <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 px-4 py-3">
+                                <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 px-4 py-3">
 
-                    <input
-                        type="radio"
-                        name="marital_status"
-                        value="Menikah"
-                        x-model="maritalStatus"
-                        @checked(old('marital_status', $submission->marital_status)=='Menikah')>
+                                    <input type="radio" name="marital_status" value="Menikah" x-model="maritalStatus"
+                                        @checked(old('marital_status', $submission->marital_status) == 'Menikah')>
 
-                    Menikah
+                                    Menikah
 
-                </label>
+                                </label>
 
-                <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 px-4 py-3">
+                                <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 px-4 py-3">
 
-                    <input
-                        type="radio"
-                        name="marital_status"
-                        value="Duda/Janda"
-                        x-model="maritalStatus"
-                        @checked(old('marital_status', $submission->marital_status)=='Duda/Janda')>
+                                    <input type="radio" name="marital_status" value="Duda/Janda" x-model="maritalStatus"
+                                        @checked(old('marital_status', $submission->marital_status) == 'Duda/Janda')>
 
-                    Duda / Janda
+                                    Duda / Janda
 
-                </label>
+                                </label>
 
-            </div>
+                            </div>
 
-        </div>
+                        </div>
 
-        <div
-            x-show="maritalStatus=='Menikah'"
-            x-transition>
+                        <div x-show="maritalStatus=='Menikah'" x-transition>
 
-            <label class="mb-2 block text-sm font-semibold">
+                            <label class="mb-2 block text-sm font-semibold">
 
-                Nama Pasangan
+                                Nama Pasangan
 
-            </label>
+                            </label>
 
-            <input
-                type="text"
-                name="nm_pasangan"
-                value="{{ old('nm_pasangan', $submission->nm_pasangan) }}"
-                class="form-input">
+                            <input type="text" name="nm_pasangan" value="{{ old('nm_pasangan', $submission->nm_pasangan) }}"
+                                class="form-input">
 
-        </div>
-        
-        <div
-            x-show="maritalStatus=='Menikah'"
-            x-transition>
+                        </div>
 
-            <label class="mb-2 block text-sm font-semibold">
+                        <div x-show="maritalStatus=='Menikah'" x-transition>
 
-                Tanggal Pernikahan
+                            <label class="mb-2 block text-sm font-semibold">
 
-            </label>
+                                Tanggal Pernikahan
 
-            <input
-                type="date"
-                name="tgl_nikah"
-                value="{{ old('tgl_nikah', optional($submission->tgl_nikah)->format('Y-m-d')) }}"
-                max="{{ $today }}"
-                class="form-input">
-            
-            <p class="field-help">
-                Kosongkan bila Anda tidak mengingat tanggal pernikahan.
-            </p>
-        </div>
-        
-         <div
-            x-show="maritalStatus=='Menikah'"
-            x-transition>
+                            </label>
 
-            <label class="mb-2 block text-sm font-semibold">
+                            <input type="date" name="tgl_nikah"
+                                value="{{ old('tgl_nikah', optional($submission->tgl_nikah)->format('Y-m-d')) }}"
+                                max="{{ $today }}" class="form-input">
 
-                Nomor Kartu Keluarga
+                            <p class="field-help">
+                                Kosongkan bila Anda tidak mengingat tanggal pernikahan.
+                            </p>
+                        </div>
 
-            </label>
+                        <div x-show="maritalStatus=='Menikah'" x-transition>
 
-            <input
-                type="text"
-                name="no_kk"
-                value="{{ old('no_kk', $submission->no_kk) }}"
-                class="form-input">
+                            <label class="mb-2 block text-sm font-semibold">
 
-        </div>
+                                Nomor Kartu Keluarga
 
-    </div>
+                            </label>
 
-</section>
+                            <input type="text" name="no_kk" value="{{ old('no_kk', $submission->no_kk) }}" class="form-input">
 
-<hr class="border-slate-200">
+                        </div>
 
-<section aria-labelledby="children-heading">
+                    </div>
 
-    <div class="mb-5">
+                </section>
 
-        <p class="text-xs font-bold uppercase tracking-wider text-brand-600">
-            Bagian 4
-        </p>
+                <hr class="border-slate-200">
 
-        <h2
-            id="children-heading"
-            class="text-xl font-bold">
+                <section aria-labelledby="children-heading">
 
-            Data Anak
+                    <div class="mb-5">
 
-        </h2>
+                        <p class="text-xs font-bold uppercase tracking-wider text-brand-600">
+                            Bagian 4
+                        </p>
 
-        <p class="mt-1 text-sm text-slate-600">
-            Tuliskan nama anak sesuai data keluarga.
-        </p>
+                        <h2 id="children-heading" class="text-xl font-bold">
 
-    </div>
+                            Data Anak
 
-    <div>
+                        </h2>
 
-        <label class="mb-2 block text-sm font-semibold">
+                        <p class="mt-1 text-sm text-slate-600">
+                            Tuliskan nama anak sesuai data keluarga.
+                        </p>
 
-            Apakah memiliki anak?
+                    </div>
 
-        </label>
+                    <div>
 
-        <div class="flex flex-wrap gap-3">
+                        <label class="mb-2 block text-sm font-semibold">
 
-            <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 px-4 py-3">
+                            Apakah memiliki anak?
 
-                <input
-                    type="radio"
-                    name="has_children"
-                    value="1"
-                    x-model="hasChildren"
-                    @checked(old('has_children', $submission->has_children ? '1' : '0')=='1')>
-                Ya
+                        </label>
 
-            </label>
+                        <div class="flex flex-wrap gap-3">
 
-            <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 px-4 py-3">
+                            <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 px-4 py-3">
 
-                <input
-                    type="radio"
-                    name="has_children"
-                    value="0"
-                    x-model="hasChildren"
-                    @checked(old('has_children', $submission->has_children ? '1' : '0')=='0')>
-                Tidak
+                                <input type="radio" name="has_children" value="1" x-model="hasChildren"
+                                    @checked(old('has_children', $submission->has_children ? '1' : '0') == '1')>
+                                Ya
 
-            </label>
+                            </label>
 
-        </div>
+                            <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 px-4 py-3">
 
-    </div>
+                                <input type="radio" name="has_children" value="0" x-model="hasChildren"
+                                    @checked(old('has_children', $submission->has_children ? '1' : '0') == '0')>
+                                Tidak
 
-    <div
-        class="mt-5 space-y-3"
-        x-show="hasChildren=='1'"
-        x-transition>
+                            </label>
 
-        <template
-            x-for="(child,index) in children"
-            :key="index">
+                        </div>
 
-            <div class="flex gap-3">
+                    </div>
 
-                <input
-                    type="text"
-                    class="form-input flex-1"
-                    :name="'children['+index+']'"
-                    x-model="children[index]"
-                    placeholder="Nama Anak">
+                    <div class="mt-5 space-y-3" x-show="hasChildren=='1'" x-transition>
 
-                <button
-                    type="button"
-                    @click="removeChild(index)"
-                    class="rounded-xl bg-red-600 px-4 text-white">
+                        <template x-for="(child,index) in children" :key="index">
 
-                    Hapus
+                            <div class="flex gap-3">
 
-                </button>
+                                <input type="text" class="form-input flex-1" :name="'children[' + index + ']'" x-model="children[index]"
+                                    placeholder="Nama Anak">
 
-            </div>
+                                <button type="button" @click="removeChild(index)" class="rounded-xl bg-red-600 px-4 text-white">
 
-        </template>
+                                    Hapus
 
-        <button
-            type="button"
-            @click="if(children.length < 6) addChild()"
-            class="rounded-xl border border-slate-800 px-5 py-2 font-semibold">
+                                </button>
 
-            + Tambah Nama Anak
-            
-        </button>
-        <p class="mt-2 text-xs text-slate-500">
-            Maksimal 6 nama anak.
-        </p>
-        
-        {{-- Error validasi --}}
-        @error('children')
-            <p class="mt-2 text-sm text-red-600">
-                {{ $message }}
-            </p>
-        @enderror
-    </div>
+                            </div>
 
-</section>
+                        </template>
+
+                        <button type="button" @click="if(children.length < 6) addChild()"
+                            class="rounded-xl border border-slate-800 px-5 py-2 font-semibold">
+
+                            + Tambah Nama Anak
+
+                        </button>
+                        <p class="mt-2 text-xs text-slate-500">
+                            Maksimal 6 nama anak.
+                        </p>
+
+                        {{-- Error validasi --}}
+                        @error('children')
+                            <p class="mt-2 text-sm text-red-600">
+                                {{ $message }}
+                            </p>
+                        @enderror
+                    </div>
+
+                </section>
 
                 <hr class="border-slate-200">
 
@@ -686,23 +566,32 @@
 
                     <div>
                         <label for="notes" class="mb-2 block text-sm font-semibold">Catatan tambahan</label>
-                        <textarea id="notes" name="notes" rows="4" maxlength="1000" class="form-input" placeholder="Misalnya: nomor sebelumnya sudah tidak aktif, ada koreksi nama, atau informasi lain yang perlu diketahui admin.">{{ old('notes', $submission->notes) }}</textarea>
-                        @error('notes') <p class="field-error">{{ $message }}</p> @enderror
+                        <textarea id="notes" name="notes" rows="4" maxlength="1000" class="form-input"
+                            placeholder="Misalnya: nomor sebelumnya sudah tidak aktif, ada koreksi nama, atau informasi lain yang perlu diketahui admin.">{{ old('notes', $submission->notes) }}</textarea>
+                        @error('notes')
+                            <p class="field-error">{{ $message }}</p>
+                        @enderror
                     </div>
 
                     <label class="mt-5 flex items-start gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm leading-6">
-                        <input type="checkbox" name="privacy_consent" value="1" @checked(old('privacy_consent', $submission->privacy_consent)) required class="mt-1 h-4 w-4 rounded border-slate-300 text-slate-900 focus:ring-slate-900">
+                        <input type="checkbox" name="privacy_consent" value="1" @checked(old('privacy_consent', $submission->privacy_consent)) required
+                            class="mt-1 h-4 w-4 rounded border-slate-300 text-slate-900 focus:ring-slate-900">
                         <span>
-                            Saya menyatakan bahwa data yang saya isi adalah benar dan menyetujui penggunaannya untuk administrasi serta pelayanan internal gereja.
+                            Saya menyatakan bahwa data yang saya isi adalah benar dan menyetujui penggunaannya untuk administrasi serta
+                            pelayanan internal gereja.
                             <span class="font-semibold text-red-600">*</span>
                         </span>
                     </label>
-                    @error('privacy_consent') <p class="field-error">{{ $message }}</p> @enderror
+                    @error('privacy_consent')
+                        <p class="field-error">{{ $message }}</p>
+                    @enderror
                 </section>
 
                 <div class="flex flex-col-reverse gap-3 border-t border-slate-200 pt-6 sm:flex-row sm:items-center sm:justify-between">
-                    <p class="text-xs leading-5 text-slate-500">Data akan masuk sebagai pengajuan dan belum langsung mengubah data jemaat utama.</p>
-                    <button type="submit" class="inline-flex min-h-12 items-center justify-center rounded-xl bg-brand-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-brand-700 focus:outline-none focus:ring-4 focus:ring-brand-200">
+                    <p class="text-xs leading-5 text-slate-500">Data akan masuk sebagai pengajuan dan belum langsung mengubah data jemaat
+                        utama.</p>
+                    <button type="submit"
+                        class="inline-flex min-h-12 items-center justify-center rounded-xl bg-brand-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-brand-700 focus:outline-none focus:ring-4 focus:ring-brand-200">
                         Simpan Perubahan Data
                     </button>
                 </div>
@@ -711,51 +600,82 @@
     </main>
 
     <style>
-        [x-cloak] { display: none !important; }
-        .form-input { width: 100%; border-radius: 0.75rem; border: 1px solid rgb(203 213 225); background: #fff; padding: 0.75rem 0.875rem; font-size: 0.875rem; line-height: 1.25rem; color: rgb(15 23 42); outline: none; transition: border-color .15s ease, box-shadow .15s ease; }
-        .form-input:focus { border-color: #3895f3; box-shadow: 0 0 0 4px rgb(56 149 243 / 0.15); }
-        .field-help { margin-top: .35rem; font-size: .75rem; line-height: 1rem; color: rgb(100 116 139); }
-        .field-error { margin-top: .35rem; font-size: .75rem; line-height: 1rem; color: rgb(185 28 28); }
+        [x-cloak] {
+            display: none !important;
+        }
+
+        .form-input {
+            width: 100%;
+            border-radius: 0.75rem;
+            border: 1px solid rgb(203 213 225);
+            background: #fff;
+            padding: 0.75rem 0.875rem;
+            font-size: 0.875rem;
+            line-height: 1.25rem;
+            color: rgb(15 23 42);
+            outline: none;
+            transition: border-color .15s ease, box-shadow .15s ease;
+        }
+
+        .form-input:focus {
+            border-color: #3895f3;
+            box-shadow: 0 0 0 4px rgb(56 149 243 / 0.15);
+        }
+
+        .field-help {
+            margin-top: .35rem;
+            font-size: .75rem;
+            line-height: 1rem;
+            color: rgb(100 116 139);
+        }
+
+        .field-error {
+            margin-top: .35rem;
+            font-size: .75rem;
+            line-height: 1rem;
+            color: rgb(185 28 28);
+        }
     </style>
 
     <script>
-function memberUpdateForm(initialData = {}) {
+        function memberUpdateForm(initialData = {}) {
 
-    return {
+            return {
 
-        maritalStatus: initialData.maritalStatus ??
-            @json(old('marital_status', $submission->marital_status ?? 'Single')),
+                maritalStatus: initialData.maritalStatus ??
+                    @json(old('marital_status', $submission->marital_status ?? 'Single')),
 
-        hasChildren: String(
-            initialData.hasChildren ??
-            @json(old('has_children', $submission->has_children ? '1' : '0'))
-        ),
+                hasChildren: String(
+                    initialData.hasChildren ??
+                    @json(old('has_children', $submission->has_children ? '1' : '0'))
+                ),
 
-        statusBaptisan: initialData.statusBaptisan ??
-            @json(old('status_baptisan', $submission->status_baptisan ?? 'Belum')),
+                statusBaptisan: initialData.statusBaptisan ??
+                    @json(old('status_baptisan', $submission->status_baptisan ?? 'Belum')),
 
-        children: initialData.children ??
-            @json(old('children', $submission->children ?? [])),
+                children: initialData.children ??
+                    @json(old('children', $submission->children ?? [])),
 
-        addChild() {
+                addChild() {
 
-            if (this.children.length >= 6) {
-                return;
-            }
+                    if (this.children.length >= 6) {
+                        return;
+                    }
 
-            this.children.push('');
+                    this.children.push('');
 
-        },
+                },
 
-        removeChild(index) {
+                removeChild(index) {
 
-            this.children.splice(index, 1);
+                    this.children.splice(index, 1);
+
+                }
+
+            };
 
         }
-
-    };
-
-}
-</script>
+    </script>
 </body>
+
 </html>

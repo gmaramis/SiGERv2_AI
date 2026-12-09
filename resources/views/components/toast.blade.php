@@ -3,42 +3,26 @@
     $errorMessage = session('error');
     $validationMessages = isset($errors) ? $errors->all() : [];
     $hasError = $errorMessage || count($validationMessages) > 0;
-    $initialMessage = $hasError
-        ? ($errorMessage ?: 'Data belum berhasil disimpan. Periksa kembali isian berikut:')
-        : $successMessage;
+    $initialMessage = $hasError ? ($errorMessage ?: 'Data belum berhasil disimpan. Periksa kembali isian berikut:') : $successMessage;
 @endphp
 
-<div
-    data-toast
-    data-type="{{ $hasError ? 'error' : 'success' }}"
-    @if (! $successMessage && ! $hasError) hidden @endif
+<div data-toast data-type="{{ $hasError ? 'error' : 'success' }}" @if (!$successMessage && !$hasError) hidden @endif
     @class([
         'fixed right-4 top-20 z-50 flex w-[calc(100%-2rem)] max-w-sm items-start gap-3 rounded-xl border border-l-4 bg-white p-4 shadow-pop animate-fade-in',
-        'hidden' => ! $successMessage && ! $hasError,
+        'hidden' => !$successMessage && !$hasError,
         'border-rose-200 border-l-rose-500' => $hasError,
-        'border-emerald-200 border-l-emerald-500' => ! $hasError,
-    ])
-    role="{{ $hasError ? 'alert' : 'status' }}"
-    aria-live="{{ $hasError ? 'assertive' : 'polite' }}"
->
-    <span
-        data-toast-icon="success"
-        @if ($hasError) hidden @endif
-        @class([
-            'flex size-8 shrink-0 items-center justify-center rounded-full bg-emerald-50 text-emerald-700',
-            'hidden' => $hasError,
-        ])
-    >
+        'border-emerald-200 border-l-emerald-500' => !$hasError,
+    ]) role="{{ $hasError ? 'alert' : 'status' }}" aria-live="{{ $hasError ? 'assertive' : 'polite' }}">
+    <span data-toast-icon="success" @if ($hasError) hidden @endif @class([
+        'flex size-8 shrink-0 items-center justify-center rounded-full bg-emerald-50 text-emerald-700',
+        'hidden' => $hasError,
+    ])>
         <x-icon name="check" class="size-4" />
     </span>
-    <span
-        data-toast-icon="error"
-        @unless ($hasError) hidden @endunless
-        @class([
-            'flex size-8 shrink-0 items-center justify-center rounded-full bg-rose-50 text-rose-700',
-            'hidden' => ! $hasError,
-        ])
-    >
+    <span data-toast-icon="error" @unless ($hasError) hidden @endunless @class([
+        'flex size-8 shrink-0 items-center justify-center rounded-full bg-rose-50 text-rose-700',
+        'hidden' => !$hasError,
+    ])>
         <x-icon name="close" class="size-4" />
     </span>
     <div class="pt-1 text-sm text-slate-800">
@@ -51,7 +35,10 @@
             </ul>
         @endif
     </div>
-    <button type="button" data-toast-dismiss aria-label="Tutup notifikasi" class="ml-auto rounded p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-600"><x-icon name="close" class="size-4" /></button>
+    <button type="button" data-toast-dismiss aria-label="Tutup notifikasi"
+        class="ml-auto rounded p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-600">
+        <x-icon name="close" class="size-4" />
+    </button>
 </div>
 
 @once
@@ -111,10 +98,13 @@
             };
 
             if (document.readyState === 'loading') {
-                document.addEventListener('DOMContentLoaded', initializeToast, { once: true });
+                document.addEventListener('DOMContentLoaded', initializeToast, {
+                    once: true
+                });
             } else {
                 initializeToast();
             }
-        })();
+        })
+        ();
     </script>
 @endonce

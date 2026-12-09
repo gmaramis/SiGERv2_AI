@@ -35,9 +35,12 @@
             <tbody>
                 @forelse ($rows as $row)
                     <tr>
-                        <td class="whitespace-nowrap">{{ $row->attendance_date ? \Illuminate\Support\Carbon::parse($row->attendance_date)->locale('id')->translatedFormat('l, d F Y') : '-' }}</td>
+                        <td class="whitespace-nowrap">
+                            {{ $row->attendance_date ? \Illuminate\Support\Carbon::parse($row->attendance_date)->locale('id')->translatedFormat('l, d F Y') : '-' }}
+                        </td>
                         <td><x-badge tone="brand">{{ $row->attendance_type_name }}</x-badge></td>
-                        <td class="text-right font-semibold tabular-nums text-emerald-700">{{ number_format((int) $row->present_total, 0, ',', '.') }}</td>
+                        <td class="text-right font-semibold tabular-nums text-emerald-700">
+                            {{ number_format((int) $row->present_total, 0, ',', '.') }}</td>
                         <td class="text-right tabular-nums text-rose-600">{{ number_format((int) $row->absent_total, 0, ',', '.') }}</td>
                         <td class="text-right tabular-nums">{{ number_format((int) $row->total, 0, ',', '.') }}</td>
                     </tr>

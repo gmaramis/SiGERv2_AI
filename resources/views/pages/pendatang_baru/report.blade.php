@@ -78,24 +78,24 @@
     </div><br />
 
     <table class="noborder">
-    <tr style="border-top: 1px solid; border-bottom: 1px solid;">
-        <th>No</th>
-        <th>Nama</th>
-        <th>Tgl. Lahir</th>
-        <th>Pekerjaan</th>
-        <th>Telp</th>
-        <th>Tgl. Kedatangan</th>
-    </tr>
-    @foreach($items as $i => $item)
-    <tr>
-        <td style="width: 5%">{{ ++$i ;}}</td>
-        <td>{{ $item->nama_lengkap ?? null }}</td>
-        <td>{{ \Carbon\Carbon::parse($item->tgl_lahir)->format('d F Y') ?? null }}</td>
-        <td>{{ $item->pekerjaan ?? null }}</td>
-        <td>{{ $item->no_telp ?? null }}</td>
-        <td>{{ \Carbon\Carbon::parse($item->tgl_datang)->format('d F Y') ?? null }}</td>
-    </tr>
-    @endforeach
+        <tr style="border-top: 1px solid; border-bottom: 1px solid;">
+            <th>No</th>
+            <th>Nama</th>
+            <th>Tgl. Lahir</th>
+            <th>Pekerjaan</th>
+            <th>Telp</th>
+            <th>Tgl. Kedatangan</th>
+        </tr>
+        @foreach ($items as $i => $item)
+            <tr>
+                <td style="width: 5%">{{ ++$i }}</td>
+                <td>{{ $item->nama_lengkap ?? null }}</td>
+                <td>{{ \Carbon\Carbon::parse($item->tgl_lahir)->format('d F Y') ?? null }}</td>
+                <td>{{ $item->pekerjaan ?? null }}</td>
+                <td>{{ $item->no_telp ?? null }}</td>
+                <td>{{ \Carbon\Carbon::parse($item->tgl_datang)->format('d F Y') ?? null }}</td>
+            </tr>
+        @endforeach
     </table>
 </body>
 

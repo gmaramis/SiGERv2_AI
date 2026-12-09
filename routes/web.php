@@ -95,6 +95,7 @@ Route::middleware('auth')->prefix('admin')->group(function (): void {
     Route::get('/anggotas', AnggotaIndex::class)->name('anggotas.index');
     Route::get('/anggotas/create', AnggotaForm::class)->name('anggotas.create');
     Route::get('/anggotas/{anggota}/edit', AnggotaForm::class)->name('anggotas.edit');
+    Route::get('/ulang-tahun', \App\Livewire\UlangTahunIndex::class)->name('ulang-tahun.index');
     Route::get('/anaks', AnakIndex::class)->name('anaks.index');
     Route::get('/anaks/create', AnakForm::class)->name('anaks.create');
     Route::get('/anaks/{anak}/edit', AnakForm::class)->name('anaks.edit');

@@ -51,7 +51,7 @@ export default {
                 },
             },
             animation: {
-                'fade-in': 'fade-in 200ms ease-out both',
+                'fade-in': 'fade-in 200ms ease-out backwards',
             },
         },
     },

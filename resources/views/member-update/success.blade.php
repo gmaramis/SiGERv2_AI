@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,6 +9,7 @@
     <link rel="icon" type="image/png" href="{{ asset('images/logo.png') }}">
     @vite(['resources/css/app.css'])
 </head>
+
 <body class="siger-public min-h-screen bg-[#f5f7fb] text-slate-900 antialiased">
     <main class="mx-auto flex min-h-screen w-full max-w-xl items-center px-4 py-8 sm:px-6">
         <section class="w-full rounded-3xl bg-white p-7 text-center shadow-xl ring-1 ring-slate-200/80 sm:p-10">
@@ -21,9 +23,11 @@
             <div class="mt-7 rounded-2xl border border-slate-200 bg-slate-50 p-4">
                 <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Kode pengajuan</p>
                 <p class="mt-1 font-mono text-lg font-bold tracking-wide text-slate-900">{{ $submissionCode }}</p>
-                <p class="mt-2 text-xs leading-5 text-slate-500">Simpan kode ini apabila Anda perlu menghubungi admin gereja terkait pengajuan ini.</p>
+                <p class="mt-2 text-xs leading-5 text-slate-500">Simpan kode ini apabila Anda perlu menghubungi admin gereja terkait
+                    pengajuan ini.</p>
             </div>
         </section>
     </main>
 </body>
+
 </html>

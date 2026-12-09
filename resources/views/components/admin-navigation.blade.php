@@ -2,6 +2,7 @@
     $groups = [
         'DATA JEMAAT' => [
             ['anggotas.index', 'Jemaat', 'users', 'view_any_anggota'],
+            ['ulang-tahun.index', 'Ulang Tahun', 'cake', 'view_any_anggota'],
             ['member-update-list.index', 'Pemutakhiran Data', 'refresh', 'view_any_anggota'],
             ['anaks.index', 'Data Anak', 'baby', 'view_any_anak'],
             ['anggota-kelas.index', 'Anggota Kelas', 'user-check', 'view_any_anggota::kelas'],
@@ -55,17 +56,31 @@
     $user = auth()->user();
     $isSuperAdmin = $user?->hasRole('super_admin') ?? false;
     $groups = collect($groups)
-        ->map(fn (array $items) => collect($items)->filter(fn (array $item) => Route::has($item[0]) && ($isSuperAdmin || $user?->can($item[3]))))
-        ->filter(fn ($items) => $items->isNotEmpty());
-    $isActive = fn (string $routeName): bool => request()->routeIs($routeName, \Illuminate\Support\Str::beforeLast($routeName, '.index').'.*');
+        ->map(
+            fn(array $items) => collect($items)->filter(
+                fn(array $item) => Route::has($item[0]) && ($isSuperAdmin || $user?->can($item[3])),
+            ),
+        )
+        ->filter(fn($items) => $items->isNotEmpty());
+    $isActive = fn(string $routeName): bool => request()->routeIs(
+        $routeName,
+        \Illuminate\Support\Str::beforeLast($routeName, '.index') . '.*',
+    );
 @endphp
 
 <nav class="space-y-1" aria-label="Navigasi utama">
-    <a href="{{ route('admin.dashboard') }}" @class(['nav-link', 'nav-link-active' => request()->routeIs('admin.dashboard')])>
-        <x-icon name="grid" class="size-[18px] shrink-0" />Dashboard
+    <a href="{{ route('admin.dashboard') }}" @class([
+        'nav-link',
+        'nav-link-active' => request()->routeIs('admin.dashboard'),
+    ])>
+        <x-icon name="grid" class="size-[18px] shrink-0" />
+        Dashboard
     </a>
     @if (Route::has('assistant.index'))
-        <a href="{{ route('assistant.index') }}" @class(['nav-link', 'nav-link-active' => request()->routeIs('assistant.index')])>
+        <a href="{{ route('assistant.index') }}" @class([
+            'nav-link',
+            'nav-link-active' => request()->routeIs('assistant.index'),
+        ])>
             <x-icon name="sparkles" class="size-[18px] shrink-0" />
             <span class="flex-1">Asisten Gereja</span>
             <span class="rounded-md bg-brand-500/15 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-brand-300">AI</span>
@@ -75,7 +90,8 @@
     @foreach ($groups as $heading => $items)
         @php $groupActive = $items->contains(fn ($item) => $isActive($item[0])); @endphp
         <details class="group/nav pt-4" @if ($groupActive || $loop->first) open @endif>
-            <summary class="flex cursor-pointer list-none items-center justify-between gap-3 rounded-md px-3 pb-1.5 text-[11px] font-semibold tracking-[0.08em] text-slate-500 transition hover:text-slate-300 [&::-webkit-details-marker]:hidden">
+            <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-3 rounded-md px-3 pb-1.5 text-[11px] font-semibold tracking-[0.08em] text-slate-500 transition hover:text-slate-300 [&::-webkit-details-marker]:hidden">
                 <span>{{ $heading }}</span>
                 <x-icon name="chevron-down" class="size-3.5 transition duration-200 group-open/nav:rotate-180" />
             </summary>

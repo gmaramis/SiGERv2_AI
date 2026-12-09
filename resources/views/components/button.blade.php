@@ -8,7 +8,7 @@
         'danger' => 'btn-danger-soft',
         'danger-solid' => 'btn-danger',
     ];
-    $classes = ($variants[$variant] ?? $variants['primary']).($size === 'sm' ? ' btn-sm' : '');
+    $classes = ($variants[$variant] ?? $variants['primary']) . ($size === 'sm' ? ' btn-sm' : '');
 @endphp
 
 @if ($href)

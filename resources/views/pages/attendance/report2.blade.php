@@ -75,25 +75,26 @@
     <div class="text-center">
         <div class="text-lg text-bold">LAPORAN REKAP KEHADIRAN ANGGOTA JEMAAT</div>
         <div class="text-lg text-bold">{{ strtoupper($attendance_type->name ?? null) }}</div>
-        <div class="text-lg">{{ $tanggal != '' ? \Carbon\Carbon::parse($tanggal)->format('d F Y') : '' }} s/d {{ $tanggal_akhir != '' ? \Carbon\Carbon::parse($tanggal_akhir)->format('d F Y') : '' }} </div>
+        <div class="text-lg">{{ $tanggal != '' ? \Carbon\Carbon::parse($tanggal)->format('d F Y') : '' }} s/d
+            {{ $tanggal_akhir != '' ? \Carbon\Carbon::parse($tanggal_akhir)->format('d F Y') : '' }} </div>
     </div><br />
 
     <table class="noborder">
-    <tr style="border-top: 1px solid; border-bottom: 1px solid;">
-        <th>No</th>
-        <th>Nama</th>
-        {{-- <th>Absen</th> --}}
-        <th>Jumlah<br />Kehadiran</th>
-    </tr>
-    @foreach($items as $i => $item)
-    <tr>
-        <td style="width: 5%">{{ ++$i }}</td>
-        <td>{{ $item->nama ?? null }}</td>
-        
-        {{-- <td>{{ $item->attendance_type ?? null }}</td> --}}
-        <td>{{ $item->amount ?? null }}</td>
-    </tr>
-    @endforeach
+        <tr style="border-top: 1px solid; border-bottom: 1px solid;">
+            <th>No</th>
+            <th>Nama</th>
+            {{-- <th>Absen</th> --}}
+            <th>Jumlah<br />Kehadiran</th>
+        </tr>
+        @foreach ($items as $i => $item)
+            <tr>
+                <td style="width: 5%">{{ ++$i }}</td>
+                <td>{{ $item->nama ?? null }}</td>
+
+                {{-- <td>{{ $item->attendance_type ?? null }}</td> --}}
+                <td>{{ $item->amount ?? null }}</td>
+            </tr>
+        @endforeach
     </table>
 </body>
 
