@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Http\Controllers\Api\Concerns\MembatasiAkses;
 use App\Http\Controllers\Controller;
 use App\Models\NCModel;
 use App\Models\NewCommers;
@@ -23,8 +24,12 @@ use Endroid\QrCode\Writer\PngWriter;
 
 class NcController extends Controller
 {
+    use MembatasiAkses;
+
     public function index(Request $request)
     {
+        $this->batasiId($request, NewCommers::class, 'view_any_new::commers');
+
         $items = NewCommers::where(function ($query) use ($request) {
             return $request->input('id') ?
                 $query->where('id', $request->input('id')) : '';
@@ -104,6 +109,8 @@ class NcController extends Controller
 
     public function update(Request $request)
     {
+        $this->batasiId($request, NewCommers::class, 'update_new::commers');
+
         $validator = Validator::make($request->all(), [
             'id' => ['required', 'exists:newcommers,id'],
             'nama_lengkap' => ['required'],
@@ -203,7 +210,8 @@ class NcController extends Controller
                 'code' => '1',
                 'message' => 'Sukses',
                 'status' => true,
-                'anggotas' => $array
+                'anggotas' => $array,
+                'token' => $nc->createToken('login', ['app'])->plainTextToken
             ];
             return response()->json($response, 200);
         } catch (QueryException $e) {
@@ -226,8 +234,9 @@ class NcController extends Controller
 
     public function changePassword(Request $request)
     {
+        $this->batasiId($request, $request->user()::class, null);
+
         $validator = Validator::make($request->all(), [
-            'id' => ['required', 'exists:users,id'],
             'password_lama' => ['required'],
             'password_baru' => ['required', 'min:6'],
             'ketik_ulang' => ['required']
@@ -253,7 +262,7 @@ class NcController extends Controller
                 return response()->json($response, 200);
             }
 
-            $user = NewCommers::findOrFail($request->id);
+            $user = $request->user();
 
             if (!Hash::check($request->password_lama, $user->password, [])) {
                 $response = [
@@ -265,6 +274,7 @@ class NcController extends Controller
             }
             $user->password = bcrypt($request->password_baru);
             $user->update();
+            $this->keluarkanPerangkatLain($request);
 
             $response = [
                 'code' => '1',
@@ -293,6 +303,8 @@ class NcController extends Controller
 
     public function qrcode(Request $request)
     {
+        $this->batasiId($request, NewCommers::class, 'update_new::commers');
+
         $validator = Validator::make($request->all(), [
             'id' => ['required', 'exists:newcommers,id']
         ]);

@@ -2,7 +2,9 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Http\Controllers\Api\Concerns\MembatasiAkses;
 use App\Http\Controllers\Controller;
+use App\Models\Anggota;
 use App\Models\TimeRequest;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Validator;
@@ -10,8 +12,12 @@ use Illuminate\Database\QueryException;
 
 class TimeRequestController extends Controller
 {
+    use MembatasiAkses;
+
     public function store(Request $request)
     {
+        $this->batasiId($request, Anggota::class, 'create_time::request', 'id_anggota');
+
         $validator = Validator::make($request->all(), [
             'id_anggota' => ['required', 'exists:anggota,id'],
             'id_time' => ['required', 'exists:time,id']

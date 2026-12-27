@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Http\Controllers\Api\Concerns\MembatasiAkses;
 use App\Http\Controllers\Controller;
 use App\Models\User;
 use Illuminate\Database\QueryException;
@@ -24,6 +25,8 @@ use Endroid\QrCode\Writer\PngWriter;
 
 class UserController extends Controller
 {
+    use MembatasiAkses;
+
     public function index(Request $request)
     {
         $items = User::whereHas(
@@ -43,6 +46,8 @@ class UserController extends Controller
 
     public function update(Request $request)
     {
+        $this->batasiId($request, User::class, 'update_user');
+
         $validator = Validator::make($request->all(), [
             'id' => ['required', 'exists:users,id'],
             'name' => ['required', 'string'],
@@ -106,6 +111,8 @@ class UserController extends Controller
 
     public function changePassword(Request $request)
     {
+        $this->batasiId($request, User::class, null);
+
         $validator = Validator::make($request->all(), [
             'id' => ['required', 'exists:users,id'],
             'password_lama' => ['required'],
@@ -136,6 +143,7 @@ class UserController extends Controller
 
             $user->password = bcrypt($request->password_baru);
             $user->update();
+            $this->keluarkanPerangkatLain($request);
 
             $response = [
                 'code' => '1',
@@ -272,7 +280,8 @@ class UserController extends Controller
                 'code' => '1',
                 'message' => 'Sukses',
                 'status' => true,
-                'user' => $user->toArray()
+                'user' => $user->toArray(),
+                'token' => $user->createToken('login', ['app'])->plainTextToken
             ];
             return response()->json($response, 200);
         } catch (QueryException $e) {
@@ -295,6 +304,8 @@ class UserController extends Controller
 
     public function qrcode(Request $request)
     {
+        $this->batasiId($request, User::class, 'update_user');
+
         $validator = Validator::make($request->all(), [
             'id' => ['required', 'exists:users,id']
         ]);

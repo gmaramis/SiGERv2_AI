@@ -2,7 +2,9 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Http\Controllers\Api\Concerns\MembatasiAkses;
 use App\Http\Controllers\Controller;
+use App\Models\User;
 use App\Models\AttendanceType;
 use App\Models\AttendanceUser;
 use Illuminate\Http\Request;
@@ -11,8 +13,12 @@ use Illuminate\Support\Facades\Validator;
 
 class AttendanceUserController extends Controller
 {
+    use MembatasiAkses;
+
     public function index(Request $request)
     {
+        $this->batasiId($request, User::class, 'view_any_attendance::user');
+
         $items = AttendanceUser::selectRaw('attendance_users.*')
             ->join('users', 'attendance_users.id_user', '=', 'users.id')
             ->with('user', 'attendance_type')
@@ -38,6 +44,8 @@ class AttendanceUserController extends Controller
 
     public function store(Request $request)
     {
+        $this->batasiId($request, User::class, 'create_attendance::user');
+
         $validator = Validator::make($request->all(), [
             'id' => ['required'],
             'kode' => ['required'],

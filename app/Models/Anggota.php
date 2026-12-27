@@ -2,16 +2,25 @@
 
 namespace App\Models;
 
+use Illuminate\Auth\Authenticatable;
+use Illuminate\Contracts\Auth\Authenticatable as AuthenticatableContract;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Laravel\Sanctum\HasApiTokens;
 
-class Anggota extends Model
+class Anggota extends Model implements AuthenticatableContract
 {
     use HasFactory;
 
     protected $table = 'anggota';
 
     protected $guarded = [];
+
+    // Login lewat API memakai token Sanctum.
+    use Authenticatable, HasApiTokens;
+
+    // Hash kata sandi tidak boleh ikut dalam respons JSON.
+    protected $hidden = ['password', 'remember_token'];
 
     public function time()
     {

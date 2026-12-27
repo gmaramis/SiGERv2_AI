@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Http\Controllers\Api\Concerns\MembatasiAkses;
 use App\Http\Controllers\Controller;
 use App\Models\AttendancePb;
 use App\Models\AttendanceType;
@@ -11,8 +12,12 @@ use Barryvdh\DomPDF\Facade\Pdf;
 
 class AttendancePbController extends Controller
 {
+    use MembatasiAkses;
+
     public function index(Request $request)
     {
+        $this->batasiId($request, NewCommers::class, 'view_any_attendance::pb');
+
         $items = AttendancePb::with('anggota', 'attendance_type')
             ->where(function ($query) use ($request) {
                 return $request->input('id') ?
@@ -35,6 +40,8 @@ class AttendancePbController extends Controller
 
     public function statistik(Request $request)
     {
+        $this->batasiId($request, NewCommers::class, 'view_any_attendance::pb');
+
         try {
             $id = $request->id ?? null;
             $items = AttendancePb::selectRaw('count(*) as count, attendance_pb.id_attendance_type, attendance_types.name')

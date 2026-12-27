@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Http\Controllers\Api\Concerns\MembatasiAkses;
 use App\Http\Controllers\Controller;
 use App\Models\JadwalAj;
 use App\Models\LaporanAj;
@@ -12,11 +13,14 @@ use Illuminate\Support\Facades\Validator;
 
 class LaporanController extends Controller
 {
+    use MembatasiAkses;
+
     public function index(Request $request)
     {
 
+        $user = $this->staf($request);
+
         try {
-            $user = User::find($request->id);
 
             if (!$user) {
                 $response = [
@@ -141,6 +145,8 @@ class LaporanController extends Controller
 
     public function store(Request $request)
     {
+        $this->wajibIzin($request, 'create_laporan::aj');
+
         $validator = Validator::make($request->all(), [
             'id_jadwal' => ['required', 'integer', 'exists:jadwalaj,id'],
             'tgl_kunjungan' => ['required'],
@@ -200,6 +206,8 @@ class LaporanController extends Controller
 
     public function update(Request $request)
     {
+        $this->wajibIzin($request, 'update_laporan::aj');
+
         $validator = Validator::make($request->all(), [
             'id' => ['required', 'integer', 'exists:laporanaj,id'],
             'id_jadwal' => ['required', 'integer', 'exists:jadwalaj,id'],
@@ -254,6 +262,8 @@ class LaporanController extends Controller
 
     public function destroy(Request $request)
     {
+        $this->wajibIzin($request, 'delete_laporan::aj');
+
         $validator = Validator::make($request->all(), [
             'id' => ['required', 'integer', 'exists:laporanaj,id']
         ]);

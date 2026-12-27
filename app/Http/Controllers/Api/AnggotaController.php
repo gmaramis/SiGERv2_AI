@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Http\Controllers\Api\Concerns\MembatasiAkses;
 use App\Http\Controllers\Controller;
 use App\Models\Anggota;
 use App\Models\User;
@@ -22,9 +23,11 @@ use Endroid\QrCode\Writer\PngWriter;
 
 class AnggotaController extends Controller
 {
+    use MembatasiAkses;
+
     public function index(Request $request)
     {
-        $user = User::findOrFail($request->id);
+        $user = $this->staf($request);
         $arr = $user->times;
         $where = [];
         foreach ($arr as $a) {
@@ -81,6 +84,7 @@ class AnggotaController extends Controller
 
     public function update(Request $request)
     {
+        $this->batasiId($request, Anggota::class, 'update_anggota');
 
         $validator = Validator::make($request->all(), [
             'id' => ['required', 'exists:anggota,id'],
@@ -177,7 +181,8 @@ class AnggotaController extends Controller
                 'code' => '1',
                 'message' => 'Sukses',
                 'status' => true,
-                'anggota' => $anggota->toArray()
+                'anggota' => $anggota->toArray(),
+                'token' => $anggota->createToken('login', ['app'])->plainTextToken
             ];
             return response()->json($response, 200);
         } catch (QueryException $e) {
@@ -200,8 +205,9 @@ class AnggotaController extends Controller
 
     public function changePassword(Request $request)
     {
+        $this->batasiId($request, $request->user()::class, null);
+
         $validator = Validator::make($request->all(), [
-            'id' => ['required', 'exists:users,id'],
             'password_lama' => ['required'],
             'password_baru' => ['required', 'min:6'],
             'ketik_ulang' => ['required']
@@ -227,7 +233,7 @@ class AnggotaController extends Controller
                 return response()->json($response, 200);
             }
 
-            $user = User::findOrFail($request->id);
+            $user = $request->user();
 
             if (!Hash::check($request->password_lama, $user->password, [])) {
                 $response = [
@@ -240,6 +246,7 @@ class AnggotaController extends Controller
 
             $user->password = bcrypt($request->password_baru);
             $user->update();
+            $this->keluarkanPerangkatLain($request);
 
             $response = [
                 'code' => '1',
@@ -268,6 +275,8 @@ class AnggotaController extends Controller
 
     public function qrcode(Request $request)
     {
+        $this->batasiId($request, Anggota::class, 'update_anggota');
+
         $validator = Validator::make($request->all(), [
             'id' => ['required', 'exists:anggota,id']
         ]);

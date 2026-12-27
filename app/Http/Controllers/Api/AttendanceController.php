@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Http\Controllers\Api\Concerns\MembatasiAkses;
 use App\Http\Controllers\Controller;
 use App\Models\Anggota;
 use App\Models\Attendance;
@@ -16,8 +17,12 @@ use Illuminate\Support\Facades\Validator;
 
 class AttendanceController extends Controller
 {
+    use MembatasiAkses;
+
     public function index(Request $request)
     {
+        $this->batasiId($request, Anggota::class, 'view_any_attendance');
+
         $items = Attendance::with('anggota', 'attendance_type')
             ->where(function ($query) use ($request) {
                 return $request->input('id') ?
@@ -41,6 +46,16 @@ class AttendanceController extends Controller
 
     public function store(Request $request)
     {
+        if (! $this->punyaIzin($request, 'create_attendance')) {
+            // Jemaat dan pendatang baru hanya boleh mencatat kehadirannya sendiri.
+            $akun = $request->user();
+            $jemaat = $request->status == 'member';
+            $this->batasiId($request, $jemaat ? Anggota::class : NewCommers::class, null);
+        
+            $kodePendatangBaru = str_starts_with((string) $request->kode, 'doR5nUw5DyFTeXgVcluXBWhRPF0vYL3ZrDyU8R5WsaIrSsIWmf97ZbRwYS309ElC8wXxrd52Q8NpEDwwDgmA9ERM1BBBK2k5ClUD-');
+            abort_if($kodePendatangBaru && ($jemaat || $akun->qrcode !== $request->kode), 403, 'Anda hanya dapat mengakses data milik sendiri.');
+        }
+
         $validator = Validator::make($request->all(), [
             'id' => ['required'],
             'id_attendance_type' => ['required', 'exists:attendance_types,id'],
@@ -327,6 +342,8 @@ class AttendanceController extends Controller
 
     public function statistik(Request $request)
     {
+        $this->batasiId($request, Anggota::class, 'view_any_attendance');
+
         $id = $request->id ?? null;
         $items = Attendance::selectRaw('count(*) as count, attendances.id_attendance_type, attendance_types.name')
             ->join('attendance_types', 'attendances.id_attendance_type', '=', 'attendance_types.id')
