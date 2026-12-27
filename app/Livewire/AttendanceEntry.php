@@ -7,6 +7,8 @@ use App\Models\Attendance;
 use App\Models\AttendanceType;
 use Carbon\CarbonImmutable;
 use Illuminate\Contracts\View\View;
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 use Livewire\Attributes\Url;
@@ -15,12 +17,13 @@ use Livewire\WithPagination;
 
 /**
  * Mencatat kehadiran banyak jemaat berturut-turut untuk satu ibadah.
+ * AttendancePbEntry memakai layar yang sama untuk pendatang baru.
  */
 class AttendanceEntry extends Component
 {
     use WithPagination;
 
-    private const RESULT_LIMIT = 8;
+    protected const RESULT_LIMIT = 8;
 
     #[Url(as: 'tanggal')]
     public string $attendance_date = '';
@@ -42,7 +45,7 @@ class AttendanceEntry extends Component
 
     public function mount(): void
     {
-        $this->authorize('create', Attendance::class);
+        $this->authorize('create', $this->recordModel());
 
         // Nilai dari alamat URL bisa apa saja, jadi pastikan jenisnya memang ada.
         $this->id_attendance_type = is_numeric($this->id_attendance_type)
@@ -96,7 +99,7 @@ class AttendanceEntry extends Component
 
     public function record(int $anggotaId): void
     {
-        $this->authorize('create', Attendance::class);
+        $this->authorize('create', $this->recordModel());
 
         if (! $this->id_attendance_type || ! AttendanceType::whereKey($this->id_attendance_type)->exists()) {
             $this->fail('Pilih jenis ibadah dulu.');
@@ -118,28 +121,28 @@ class AttendanceEntry extends Component
 
         // Baris jemaat dikunci supaya klik ganda atau dua petugas tidak membuat absen ganda.
         [$member, $created] = DB::transaction(function () use ($anggotaId, $time): array {
-            $member = Anggota::whereKey($anggotaId)->lockForUpdate()->firstOrFail();
+            $member = $this->personModel()::whereKey($anggotaId)->lockForUpdate()->firstOrFail();
             $record = [
                 'id_anggota' => $member->id,
                 'id_attendance_type' => $this->id_attendance_type,
                 'attendance_date' => $this->attendance_date,
             ];
-            if (Attendance::where($record)->exists()) {
+            if ($this->blockedReason($member) !== null || $this->recordModel()::where($record)->exists()) {
                 return [$member, false];
             }
-            Attendance::create($record + ['attendance_time' => $time, 'status' => 'Present']);
+            $this->recordModel()::create($record + ['attendance_time' => $time, 'status' => 'Present']);
 
             return [$member, true];
         });
 
         if (! $created) {
-            $this->fail($member->nama.' sudah tercatat di ibadah ini.');
+            $this->fail($this->personName($member).' '.($this->blockedReason($member) ?? 'sudah tercatat di ibadah ini').'.');
 
             return;
         }
 
         $this->search = '';
-        $this->notice = $member->nama.' tercatat hadir.';
+        $this->notice = $this->personName($member).' tercatat hadir.';
         $this->noticeIsError = false;
         $this->resetPage('hadir');
         $this->dispatch('fokus-cari');
@@ -147,11 +150,11 @@ class AttendanceEntry extends Component
 
     public function undo(int $attendanceId): void
     {
-        $record = Attendance::with('anggota')->findOrFail($attendanceId);
+        $record = $this->recordModel()::with('anggota')->findOrFail($attendanceId);
         $this->authorize('delete', $record);
         $record->delete();
 
-        $this->notice = ($record->anggota?->nama ?? 'Absensi').' dibatalkan.';
+        $this->notice = ($this->personName($record->anggota) ?? 'Absensi').' dibatalkan.';
         $this->noticeIsError = false;
     }
 
@@ -165,6 +168,7 @@ class AttendanceEntry extends Component
         }
 
         return view('livewire.attendance-entry', [
+            'labels' => $this->labels(),
             'autoTime' => $this->isAutoTime(),
             'isToday' => $this->isToday(),
             'dateLabel' => $this->validDate()
@@ -177,61 +181,109 @@ class AttendanceEntry extends Component
             'searchReady' => $this->searchReady(),
             'present' => $total ? $this->presentQuery()->with('anggota')->latest('id')->paginate(8, pageName: 'hadir') : null,
             'presentTotal' => $total,
-        ])->layout('components.admin-layout', ['title' => 'Absen Ibadah']);
+        ])->layout('components.admin-layout', ['title' => $this->labels()['title']]);
     }
 
-    private function results(): Collection
+    /** @return class-string<Model> */
+    protected function recordModel(): string
+    {
+        return Attendance::class;
+    }
+
+    /** @return class-string<Model> */
+    protected function personModel(): string
+    {
+        return Anggota::class;
+    }
+
+    protected function personRelations(): array
+    {
+        return ['time'];
+    }
+
+    protected function labels(): array
+    {
+        return [
+            'title' => 'Absen Ibadah',
+            'subtitle' => 'Pilih ibadahnya sekali, lalu catat jemaat satu per satu.',
+            'indexRoute' => 'attendances.index',
+        ];
+    }
+
+    protected function personInfo(Model $person): string
+    {
+        return collect([$person->time?->nama_time, $person->stat_anggota])->filter()->implode(' · ');
+    }
+
+    /** Alasan orang ini tidak boleh dicatat di layar ini, atau null bila boleh. */
+    protected function blockedReason(Model $person): ?string
+    {
+        return null;
+    }
+
+    protected function nameColumn(): string
+    {
+        return (new ($this->personModel()))->kolomNama();
+    }
+
+    protected function personName(?Model $person): ?string
+    {
+        return $person?->{$this->nameColumn()};
+    }
+
+    protected function results(): Collection
     {
         if (! $this->searchReady()) {
             return collect();
         }
 
-        $members = $this->memberQuery()->with('time')->orderBy('nama')->limit(self::RESULT_LIMIT)->get();
+        $members = $this->memberQuery()->with($this->personRelations())->orderBy($this->nameColumn())->limit(self::RESULT_LIMIT)->get();
         $statuses = $this->id_attendance_type && $this->validDate()
-            ? Attendance::where('id_attendance_type', $this->id_attendance_type)
+            ? $this->recordModel()::where('id_attendance_type', $this->id_attendance_type)
                 ->where('attendance_date', $this->attendance_date)
                 ->whereIn('id_anggota', $members->modelKeys())
                 ->pluck('status', 'id_anggota')
             : collect();
-        $topId = $members->first(fn (Anggota $member) => ! $statuses->has($member->id))?->id;
+        $topId = $members->first(fn (Model $member) => ! $statuses->has($member->id) && $this->blockedReason($member) === null)?->id;
 
-        return $members->map(fn (Anggota $member) => [
+        return $members->map(fn (Model $member) => [
             'id' => $member->id,
-            'name' => $member->nama,
-            'info' => collect([$member->time?->nama_time, $member->stat_anggota])->filter()->implode(' · '),
+            'name' => $this->personName($member),
+            'info' => $this->personInfo($member),
             'recorded' => $statuses->has($member->id),
             'present' => $statuses->get($member->id) === 'Present',
+            'blocked' => $this->blockedReason($member) !== null,
             'top' => $member->id === $topId,
         ]);
     }
 
-    private function memberQuery()
+    protected function memberQuery(): Builder
     {
-        return Anggota::query()->cariNama($this->search);
+        return $this->personModel()::query()->cariNama($this->search);
     }
 
-    private function searchReady(): bool
+    protected function searchReady(): bool
     {
         return mb_strlen(trim(str_replace(['%', '_', '\\'], ' ', $this->search))) >= 2;
     }
 
-    private function presentQuery()
+    protected function presentQuery(): Builder
     {
-        return Attendance::query()
+        return $this->recordModel()::query()
             ->where('id_attendance_type', $this->id_attendance_type)
             ->where('attendance_date', $this->attendance_date)
             ->where('status', 'Present');
     }
 
     /** Tanpa kata kunci: jenis yang paling baru dipakai, dilengkapi jenis terbaru. */
-    private function types(): Collection
+    protected function types(): Collection
     {
         $search = trim($this->typeSearch);
         if ($search !== '') {
             return AttendanceType::where('name', 'like', '%'.$search.'%')->latest('id')->limit(8)->get();
         }
 
-        $recentIds = Attendance::query()
+        $recentIds = $this->recordModel()::query()
             ->where('attendance_date', '>=', $this->churchNow()->subDays(60)->toDateString())
             ->groupBy('id_attendance_type')
             ->orderByRaw('MAX(id) DESC')
@@ -244,34 +296,34 @@ class AttendanceEntry extends Component
         );
     }
 
-    private function isAutoTime(): bool
+    protected function isAutoTime(): bool
     {
         return $this->isToday() && ! $this->manualTime;
     }
 
-    private function isToday(): bool
+    protected function isToday(): bool
     {
         return $this->attendance_date === $this->churchNow()->toDateString();
     }
 
-    private function validDate(): bool
+    protected function validDate(): bool
     {
         return (bool) preg_match('/^(\d{4})-(\d{2})-(\d{2})$/', $this->attendance_date, $m)
             && checkdate((int) $m[2], (int) $m[3], (int) $m[1]);
     }
 
-    private function churchNow(): CarbonImmutable
+    protected function churchNow(): CarbonImmutable
     {
         return CarbonImmutable::now(config('app.church_timezone'));
     }
 
-    private function fail(string $message): void
+    protected function fail(string $message): void
     {
         $this->notice = $message;
         $this->noticeIsError = true;
     }
 
-    private function clearNotice(): void
+    protected function clearNotice(): void
     {
         $this->notice = '';
         $this->noticeIsError = false;

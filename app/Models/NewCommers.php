@@ -2,14 +2,20 @@
 
 namespace App\Models;
 
+use App\Models\Concerns\CariNama;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class NewCommers extends Model
 {
-    use HasFactory;
+    use CariNama, HasFactory;
     protected $table = 'newcommers';
     protected $guarded = [];
+
+    public function kolomNama(): string
+    {
+        return 'nama_lengkap';
+    }
 
     public function jadwal()
     {

@@ -1,10 +1,10 @@
 <section class="page max-w-6xl">
     <div class="page-head">
         <div>
-            <h1 class="page-title">Absen Ibadah</h1>
-            <p class="page-subtitle">Pilih ibadahnya sekali, lalu catat jemaat satu per satu.</p>
+            <h1 class="page-title">{{ $labels['title'] }}</h1>
+            <p class="page-subtitle">{{ $labels['subtitle'] }}</p>
         </div>
-        <a href="{{ route('attendances.index', array_filter(['tanggal' => $attendance_date, 'jenis' => $id_attendance_type])) }}" class="btn-secondary">
+        <a href="{{ route($labels['indexRoute'], array_filter(['tanggal' => $attendance_date, 'jenis' => $id_attendance_type])) }}" class="btn-secondary">
             Lihat daftar absensi
         </a>
     </div>
@@ -84,12 +84,12 @@
             <div class="mt-3 space-y-1.5" x-ref="hasil" data-kata="{{ $search }}">
                 @foreach ($results as $member)
                     <button type="button" wire:key="member-{{ $member['id'] }}" wire:click="record({{ $member['id'] }})"
-                        wire:loading.class="pointer-events-none" wire:target="record" @disabled($member['recorded'])
+                        wire:loading.class="pointer-events-none" wire:target="record" @disabled($member['recorded'] || $member['blocked'])
                         @if ($member['top']) data-teratas @endif @class([
                             'flex min-h-14 w-full items-center justify-between gap-3 rounded-lg border px-3.5 py-2 text-left transition',
-                            'cursor-default border-slate-200 bg-slate-100' => $member['recorded'],
+                            'cursor-default border-slate-200 bg-slate-100' => $member['recorded'] || $member['blocked'],
                             'border-brand-500 bg-brand-50 hover:bg-brand-100' => $member['top'],
-                            'border-slate-300 bg-white hover:bg-brand-50' => !$member['recorded'] && !$member['top'],
+                            'border-slate-300 bg-white hover:bg-brand-50' => !$member['recorded'] && !$member['blocked'] && !$member['top'],
                         ])>
                         <span class="min-w-0">
                             <span class="block text-sm font-semibold text-slate-900">{{ $member['name'] }}</span>
@@ -97,6 +97,8 @@
                         </span>
                         @if ($member['recorded'])
                             <span @class(['shrink-0 text-xs font-semibold', 'text-emerald-700' => $member['present'], 'text-rose-600' => !$member['present']])>{{ $member['present'] ? 'Sudah hadir' : 'Tercatat tidak hadir' }}</span>
+                        @elseif ($member['blocked'])
+                            <span class="shrink-0 text-xs font-semibold text-slate-600">Catat di Absensi Jemaat</span>
                         @elseif ($member['top'])
                             <span class="hidden shrink-0 text-xs font-semibold text-brand-700 sm:inline">Tekan Enter</span>
                         @endif
@@ -124,12 +126,12 @@
                     @foreach ($present as $record)
                         <li wire:key="present-{{ $record->id }}" class="flex items-center justify-between gap-3 py-2">
                             <span class="min-w-0">
-                                <span class="block text-sm font-semibold text-slate-900">{{ $record->anggota?->nama ?? '-' }}</span>
+                                <span class="block text-sm font-semibold text-slate-900">{{ $record->anggota?->{$record->anggota->kolomNama()} ?? '-' }}</span>
                                 <span class="block text-xs tabular-nums text-slate-500">Pukul {{ str_replace(':', '.', substr((string) $record->attendance_time, 0, 5)) }}</span>
                             </span>
                             @can('delete', $record)
                                 <button type="button" wire:click="undo({{ $record->id }})" wire:confirm="Batalkan kehadiran ini?"
-                                    aria-label="Batalkan kehadiran {{ $record->anggota?->nama }}" class="row-action-danger">Batalkan</button>
+                                    aria-label="Batalkan kehadiran {{ $record->anggota?->{$record->anggota->kolomNama()} }}" class="row-action-danger">Batalkan</button>
                             @endcan
                         </li>
                     @endforeach

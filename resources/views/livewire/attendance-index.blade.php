@@ -1,13 +1,13 @@
 <section class="page">
     <div class="page-head">
         <div>
-            <h1 class="page-title">Absensi Jemaat</h1>
-            <p class="page-subtitle">Kelola laporan kehadiran jemaat.</p>
+            <h1 class="page-title">{{ $labels['title'] }}</h1>
+            <p class="page-subtitle">{{ $labels['subtitle'] }}</p>
         </div>
-        @can('create', App\Models\Attendance::class)
-            <a href="{{ route('attendances.create') }}" class="btn-primary">
+        @can('create', $recordModel)
+            <a href="{{ route($labels['route'].'.create') }}" class="btn-primary">
                 <x-icon name="plus" class="size-4" />
-                Absen Ibadah
+                {{ $labels['button'] }}
             </a>
         @endcan
     </div>
@@ -32,7 +32,7 @@
             </select>
         </div>
         <div>
-            <label for="filter-name" class="form-label">Nama jemaat</label>
+            <label for="filter-name" class="form-label">Nama {{ strtolower($labels['person']) }}</label>
             <input id="filter-name" type="search" autocomplete="off" wire:model.live.debounce.300ms="search"
                 placeholder="Nama depan atau belakang" class="search-input sm:max-w-none">
         </div>
@@ -50,7 +50,7 @@
             <table class="table-base">
                 <thead>
                     <tr>
-                        <th scope="col">Jemaat</th>
+                        <th scope="col">{{ $labels['person'] }}</th>
                         <th scope="col">Jenis</th>
                         @if ($tanggal === '')
                             <th scope="col">Tanggal</th>
@@ -63,7 +63,7 @@
                 <tbody>
                     @forelse($attendances as $record)
                         <tr wire:key="attendance-{{ $record->id }}">
-                            <td>{{ $record->anggota?->nama ?? '-' }}</td>
+                            <td>{{ $record->anggota?->{$record->anggota->kolomNama()} ?? '-' }}</td>
                             <td>{{ $record->attendance_type?->name ?? '-' }}</td>
                             @if ($tanggal === '')
                                 <td class="whitespace-nowrap">
@@ -80,7 +80,7 @@
                                         <x-icon name="refresh" class="size-3.5" />
                                         Ubah status
                                     </button>
-                                    <a href="{{ route('attendances.edit', $record) }}" class="row-action ml-1">
+                                    <a href="{{ route($labels['route'].'.edit', $record) }}" class="row-action ml-1">
                                         <x-icon name="pencil" class="size-3.5" />
                                         Edit
                                     </a>

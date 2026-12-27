@@ -26,11 +26,11 @@ class AttendanceIndex extends Component
 
     public function mount(): void
     {
-        $this->authorize('viewAny', Attendance::class);
+        $this->authorize('viewAny', $this->recordModel());
 
         if (! request()->query->has('tanggal')) {
             $today = now(config('app.church_timezone'))->toDateString();
-            $this->tanggal = (string) Attendance::where('attendance_date', '<=', $today)->max('attendance_date');
+            $this->tanggal = (string) $this->recordModel()::where('attendance_date', '<=', $today)->max('attendance_date');
         }
         $this->normalizeDate();
     }
@@ -61,7 +61,7 @@ class AttendanceIndex extends Component
 
     public function toggleStatus(int $id): void
     {
-        $record = Attendance::findOrFail($id);
+        $record = $this->recordModel()::findOrFail($id);
         $this->authorize('update', $record);
         $record->update(['status' => $record->status === 'Present' ? 'Absent' : 'Present']);
         $this->dispatch('notify', message: 'Status berhasil diubah.', type: 'success');
@@ -69,7 +69,7 @@ class AttendanceIndex extends Component
 
     public function delete(int $id): void
     {
-        $record = Attendance::findOrFail($id);
+        $record = $this->recordModel()::findOrFail($id);
         $this->authorize('delete', $record);
         $record->delete();
         $this->dispatch('notify', message: 'Data berhasil dihapus.', type: 'success');
@@ -80,23 +80,41 @@ class AttendanceIndex extends Component
         $counts = $this->filtered()->toBase()->selectRaw('status, COUNT(*) AS total')->groupBy('status')->pluck('total', 'status');
 
         return view('livewire.attendance-index', [
+            'recordModel' => $this->recordModel(),
+            'labels' => $this->labels(),
             'attendances' => $this->filtered()->with(['anggota', 'attendance_type'])->latest('id')->paginate(15),
             'presentTotal' => (int) ($counts['Present'] ?? 0),
             'absentTotal' => (int) ($counts['Absent'] ?? 0),
             'types' => AttendanceType::query()
                 ->when($this->tanggal !== '', fn (Builder $query) => $query->whereIn(
-                    'id', Attendance::select('id_attendance_type')->where('attendance_date', $this->tanggal)
+                    'id', $this->recordModel()::select('id_attendance_type')->where('attendance_date', $this->tanggal)
                 ))
                 ->orderBy('name')->pluck('name', 'id'),
             'dateLabel' => $this->tanggal === ''
                 ? 'Semua tanggal'
                 : Carbon::parse($this->tanggal)->locale('id')->translatedFormat('l, j F Y'),
-        ])->layout('components.admin-layout', ['title' => 'Absensi Jemaat']);
+        ])->layout('components.admin-layout', ['title' => $this->labels()['title']]);
     }
 
-    private function filtered(): Builder
+    protected function recordModel(): string
     {
-        return Attendance::query()
+        return Attendance::class;
+    }
+
+    protected function labels(): array
+    {
+        return [
+            'title' => 'Absensi Jemaat',
+            'subtitle' => 'Kelola laporan kehadiran jemaat.',
+            'person' => 'Jemaat',
+            'button' => 'Absen Ibadah',
+            'route' => 'attendances',
+        ];
+    }
+
+    protected function filtered(): Builder
+    {
+        return $this->recordModel()::query()
             ->when($this->tanggal !== '', fn (Builder $query) => $query->where('attendance_date', $this->tanggal))
             ->when($this->jenis !== '', fn (Builder $query) => $query->where('id_attendance_type', (int) $this->jenis))
             ->when(trim($this->search) !== '', fn (Builder $query) => $query->whereHas(
@@ -104,7 +122,7 @@ class AttendanceIndex extends Component
             ));
     }
 
-    private function normalizeDate(): void
+    protected function normalizeDate(): void
     {
         $this->tanggal = substr($this->tanggal, 0, 10);
         if (! preg_match('/^(\d{4})-(\d{2})-(\d{2})$/', $this->tanggal, $m) || ! checkdate((int) $m[2], (int) $m[3], (int) $m[1])) {

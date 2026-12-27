@@ -5,9 +5,14 @@ namespace Tests\Feature;
 use App\Livewire\AttendanceEntry;
 use App\Livewire\AttendanceForm;
 use App\Livewire\AttendanceIndex;
+use App\Livewire\AttendancePbEntry;
+use App\Livewire\AttendancePbForm;
+use App\Livewire\AttendancePbIndex;
 use App\Models\Anggota;
 use App\Models\Attendance;
+use App\Models\AttendancePb;
 use App\Models\AttendanceType;
+use App\Models\NewCommers;
 use App\Models\User;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\DB;
@@ -51,13 +56,22 @@ class AttendanceEntryTest extends TestCase
             $table->string('name');
             $table->timestamps();
         });
-        Schema::create('attendances', function (Blueprint $table) {
+        foreach (['attendances', 'attendance_pb'] as $name) {
+            Schema::create($name, function (Blueprint $table) {
+                $table->id();
+                $table->unsignedBigInteger('id_anggota');
+                $table->unsignedBigInteger('id_attendance_type');
+                $table->date('attendance_date');
+                $table->time('attendance_time');
+                $table->string('status');
+                $table->timestamps();
+            });
+        }
+        Schema::create('newcommers', function (Blueprint $table) {
             $table->id();
-            $table->unsignedBigInteger('id_anggota');
-            $table->unsignedBigInteger('id_attendance_type');
-            $table->date('attendance_date');
-            $table->time('attendance_time');
-            $table->string('status');
+            $table->string('nama_lengkap');
+            $table->date('tgl_datang')->nullable();
+            $table->unsignedBigInteger('converted_anggota_id')->nullable();
             $table->timestamps();
         });
 
@@ -242,6 +256,66 @@ class AttendanceEntryTest extends TestCase
             ->call('save')
             ->assertHasNoErrors();
         $this->assertSame('Absent', $record->fresh()->status);
+    }
+
+    public function test_newcomers_use_the_same_entry_screen_with_their_own_records(): void
+    {
+        $newcomer = NewCommers::create(['nama_lengkap' => 'Jessica Oley', 'tgl_datang' => '2026-12-20']);
+        NewCommers::create(['nama_lengkap' => 'Soleman Rekaan']);
+        $this->member('Oleana Jemaat');
+
+        Livewire::test(AttendancePbEntry::class)
+            ->assertSee('Absen Pendatang Baru')
+            ->call('chooseType', $this->service->id)
+            ->set('search', 'ole')
+            ->assertSee('Jessica Oley')->assertSee('Datang 20 Desember 2026')
+            ->assertDontSee('Soleman Rekaan')->assertDontSee('Oleana Jemaat')
+            ->call('record', $newcomer->id)
+            ->assertSee('Jessica Oley tercatat hadir.')
+            ->call('record', $newcomer->id)
+            ->assertSee('Jessica Oley sudah tercatat di ibadah ini.')
+            ->call('undo', AttendancePb::sole()->id)
+            ->assertSee('Jessica Oley dibatalkan.');
+        $this->assertSame([0, 0], [Attendance::count(), AttendancePb::count()]);
+    }
+
+    public function test_newcomer_who_became_a_member_is_not_recorded_as_newcomer(): void
+    {
+        $member = $this->member('Jessica Oley');
+        $converted = NewCommers::create(['nama_lengkap' => 'Jessica Oley', 'converted_anggota_id' => $member->id]);
+
+        Livewire::test(AttendancePbEntry::class)
+            ->call('chooseType', $this->service->id)
+            ->set('search', 'jess')
+            ->assertSee('Catat di Absensi Jemaat')
+            ->assertDontSee('Tekan Enter')
+            ->call('record', $converted->id)
+            ->assertSee('sudah menjadi Simpatisan, catat di Absensi Jemaat.');
+        $this->assertSame(0, AttendancePb::count());
+    }
+
+    public function test_newcomer_index_and_edit_form(): void
+    {
+        $newcomer = NewCommers::create(['nama_lengkap' => 'Jessica Oley']);
+        $record = AttendancePb::create(['id_anggota' => $newcomer->id, 'id_attendance_type' => $this->service->id,
+            'attendance_date' => '2026-12-20', 'attendance_time' => '09:00:00', 'status' => 'Present']);
+        $this->attend($this->member('Budi Jemaat'), $this->service, '2026-12-27');
+
+        Livewire::test(AttendancePbIndex::class)
+            ->assertSet('tanggal', '2026-12-20')
+            ->assertSee('Absensi Pendatang Baru')
+            ->assertSee('Jessica Oley')->assertDontSee('Budi Jemaat')
+            ->assertSee("/admin/attendance-pb/{$record->id}/edit")
+            ->set('search', 'zzz')->assertDontSee('Jessica Oley')
+            ->call('toggleStatus', $record->id);
+        $this->assertSame('Absent', $record->fresh()->status);
+
+        Livewire::test(AttendancePbForm::class, ['attendancePb' => $record->fresh()])
+            ->set('status', 'Present')->call('save')->assertHasNoErrors();
+        $this->assertSame('Present', $record->fresh()->status);
+
+        $this->denied = ['create'];
+        Livewire::test(AttendancePbEntry::class)->assertForbidden();
     }
 
     private function member(string $name): Anggota

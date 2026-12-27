@@ -39,6 +39,7 @@ use App\Livewire\OikosIndex;
 use App\Livewire\JurnalOikos;
 use App\Livewire\FonnteForm;
 use App\Livewire\FonnteIndex;
+use App\Livewire\AttendancePbEntry;
 use App\Livewire\AttendancePbForm;
 use App\Livewire\AttendancePbIndex;
 use App\Livewire\NewCommersForm;
@@ -142,7 +143,7 @@ Route::middleware('auth')->prefix('admin')->group(function (): void {
     Route::get('/fonntes/create', FonnteForm::class)->name('fonntes.create');
     Route::get('/fonntes/{fonnte}/edit', FonnteForm::class)->name('fonntes.edit');
     Route::get('/attendance-pb', AttendancePbIndex::class)->name('attendance-pb.index');
-    Route::get('/attendance-pb/create', AttendancePbForm::class)->name('attendance-pb.create');
+    Route::get('/attendance-pb/create', AttendancePbEntry::class)->name('attendance-pb.create');
     Route::get('/attendance-pb/{attendancePb}/edit', AttendancePbForm::class)->name('attendance-pb.edit');
     Route::get('/new-commers', NewCommersIndex::class)->name('new-commers.index');
     Route::get('/new-commers/create', NewCommersForm::class)->name('new-commers.create');
