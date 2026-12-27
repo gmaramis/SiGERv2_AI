@@ -30,7 +30,17 @@ class ApiAccessTest extends TestCase
         DB::purge('sqlite');
 
         (require database_path('migrations/2024_04_18_134340_create_permission_tables.php'))->up();
-        (require database_path('migrations/2026_12_28_000000_create_personal_access_tokens_table_if_missing.php'))->up();
+        // Susunan tabel di server: dibuat Sanctum lama, tanpa expires_at.
+        Schema::create('personal_access_tokens', function (Blueprint $table): void {
+            $table->id();
+            $table->morphs('tokenable');
+            $table->string('name');
+            $table->string('token', 64)->unique();
+            $table->text('abilities')->nullable();
+            $table->timestamp('last_used_at')->nullable();
+            $table->timestamps();
+        });
+        (require database_path('migrations/2026_12_28_000000_prepare_personal_access_tokens_table.php'))->up();
 
         $tabel = [
             'users' => ['name', 'email', 'password', 'remember_token', 'custom_fields', 'photo', 'qrcode'],
@@ -226,6 +236,15 @@ class ApiAccessTest extends TestCase
         $this->withToken($budi->createToken('login', ['app'])->plainTextToken)->getJson('/api/card/1')->assertNotFound();
         $this->app['auth']->forgetGuards();
         $this->withToken($this->anggota('Sari', '0822')->createToken('login', ['app'])->plainTextToken)->getJson('/api/card/1')->assertForbidden();
+    }
+
+    public function test_migration_creates_token_table_when_missing_and_can_run_twice(): void
+    {
+        Schema::drop('personal_access_tokens');
+        $migrasi = require database_path('migrations/2026_12_28_000000_prepare_personal_access_tokens_table.php');
+        $migrasi->up();
+        $migrasi->up();
+        $this->assertTrue(Schema::hasColumn('personal_access_tokens', 'expires_at'));
     }
 
     public function test_logout_revokes_token(): void
