@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
@@ -40,5 +41,20 @@ class Anggota extends Model
     public function attendances()
     {
         return $this->hasMany(Attendance::class, 'id_anggota', 'id');
+    }
+
+    /**
+     * Cocokkan setiap kata yang diketik dengan awal salah satu kata pada nama
+     * (nama depan, tengah, atau belakang).
+     */
+    public function scopeCariNama(Builder $query, string $kata): void
+    {
+        $words = preg_split('/\s+/u', str_replace(['%', '_', '\\'], ' ', $kata), -1, PREG_SPLIT_NO_EMPTY);
+
+        foreach ($words as $word) {
+            $query->where(fn (Builder $query) => $query
+                ->where('nama', 'like', $word.'%')
+                ->orWhere('nama', 'like', '% '.$word.'%'));
+        }
     }
 }

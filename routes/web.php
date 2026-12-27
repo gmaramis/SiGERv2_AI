@@ -12,6 +12,7 @@ use App\Livewire\AnggotaForm;
 use App\Livewire\AnggotaIndex;
 use App\Livewire\AttendanceTypeForm;
 use App\Livewire\AttendanceTypeIndex;
+use App\Livewire\AttendanceEntry;
 use App\Livewire\AttendanceForm;
 use App\Livewire\AttendanceIndex;
 use App\Livewire\ChurchAssistant;
@@ -103,7 +104,7 @@ Route::middleware('auth')->prefix('admin')->group(function (): void {
     Route::get('/attendance-types/create', AttendanceTypeForm::class)->name('attendance-types.create');
     Route::get('/attendance-types/{attendanceType}/edit', AttendanceTypeForm::class)->name('attendance-types.edit');
     Route::get('/attendances', AttendanceIndex::class)->name('attendances.index');
-    Route::get('/attendances/create', AttendanceForm::class)->name('attendances.create');
+    Route::get('/attendances/create', AttendanceEntry::class)->name('attendances.create');
     Route::get('/attendances/{attendance}/edit', AttendanceForm::class)->name('attendances.edit');
     Route::get('/attendance-users', AttendanceUserIndex::class)->name('attendance-users.index');
     Route::get('/attendance-users/create', AttendanceUserForm::class)->name('attendance-users.create');

@@ -35,6 +35,13 @@
                 @endforeach
             </select>
         </div>
+        <div>
+            <label for="status" class="form-label">Status</label>
+            <select id="status" wire:model="status" required class="form-control">
+                <option value="Present">Hadir</option>
+                <option value="Absent">Tidak hadir</option>
+            </select>
+        </div>
         <div class="form-actions sm:col-span-2">
             <a href="{{ url('/admin/attendances') }}" class="btn-secondary">Batal</a>
             <button type="submit" class="btn-primary">
