@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Http\Controllers\Api\Concerns\MembatasiAkses;
 use App\Http\Controllers\Controller;
 use App\Models\Jadwal;
 use App\Models\JadwalModel;
@@ -12,10 +13,13 @@ use Illuminate\Support\Facades\Validator;
 
 class JadwalPbController extends Controller
 {
+    use MembatasiAkses;
+
     public function index(Request $request)
     {
+        $user = $this->staf($request);
+
         try {
-            $user = User::find($request->id);
 
             if (!$user) {
                 $response = [
@@ -62,6 +66,8 @@ class JadwalPbController extends Controller
 
     public function store(Request $request)
     {
+        $this->wajibIzin($request, 'create_jadwal');
+
         $validator = Validator::make($request->all(), [
             'tgl_kunjungan' => ['required'],
             'id_pb' => ['required', 'integer', 'exists:newcommers,id'],
@@ -117,6 +123,8 @@ class JadwalPbController extends Controller
 
     public function update(Request $request)
     {
+        $this->wajibIzin($request, 'update_jadwal');
+
         $validator = Validator::make($request->all(), [
             'id' => ['required', 'integer', 'exists:jadwal,id'],
             'tgl_kunjungan' => ['required'],
@@ -167,6 +175,8 @@ class JadwalPbController extends Controller
 
     public function destroy(Request $request)
     {
+        $this->wajibIzin($request, 'delete_jadwal');
+
         $validator = Validator::make($request->all(), [
             'id' => ['required', 'integer', 'exists:jadwal,id']
         ]);

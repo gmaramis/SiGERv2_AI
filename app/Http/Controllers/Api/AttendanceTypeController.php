@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Http\Controllers\Api\Concerns\MembatasiAkses;
 use App\Http\Controllers\Controller;
 use App\Models\AttendanceType;
 use Illuminate\Http\Request;
@@ -19,6 +20,8 @@ use Endroid\QrCode\Writer\PngWriter;
 
 class AttendanceTypeController extends Controller
 {
+    use MembatasiAkses;
+
     public function index(Request $request)
     {
         $items = AttendanceType::where(function ($query) use ($request) {
@@ -32,6 +35,11 @@ class AttendanceTypeController extends Controller
             ->take($request->input('limit') ?? 10)
             ->get();
 
+        // Kode QR kehadiran hanya untuk staf, agar tidak bisa dipakai absen dari luar gereja.
+        if (! $this->punyaIzin($request, 'view_any_attendance::type')) {
+            $items->makeHidden('qrcode');
+        }
+
         $response = [
             'code' => 1,
             'message' => 'Sukses',
@@ -42,6 +50,8 @@ class AttendanceTypeController extends Controller
 
     public function qrcode(Request $request)
     {
+        $this->wajibIzin($request, 'update_attendance::type');
+
         $validator = Validator::make($request->all(), [
             'id' => ['required', 'exists:attendance_types,id']
         ]);

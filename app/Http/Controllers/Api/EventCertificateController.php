@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Http\Controllers\Api\Concerns\MembatasiAkses;
 use App\Http\Controllers\Controller;
 use App\Models\EventRegistration;
 use Illuminate\Support\Facades\Storage;
@@ -10,9 +11,12 @@ use Illuminate\Support\Str;
 
 class EventCertificateController extends Controller
 {
+    use MembatasiAkses;
+
     public function index(int $id): void
     {
         $eventRegistration = EventRegistration::with('event')->findOrFail($id);
+        $this->wajibPemilikAtauIzin(request(), $eventRegistration->id_anggota, 'view_any_event::registration', 'view_any_event::certificate');
         $event = $eventRegistration->event;
 
         abort_unless($event, 404, 'Kegiatan untuk registrasi ini tidak ditemukan.');

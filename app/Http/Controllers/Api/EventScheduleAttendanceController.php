@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Http\Controllers\Api\Concerns\MembatasiAkses;
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 use App\Models\EventRegistration;
@@ -11,8 +12,12 @@ use Illuminate\Database\QueryException;
 
 class EventScheduleAttendanceController extends Controller
 {
+    use MembatasiAkses;
+
     public function store(Request $request)
     {
+        $this->wajibIzin($request, 'create_event::schedule::attendance');
+
         $validator = Validator::make($request->all(), [
             'event_schedule_id' => ['required', 'integer', 'exists:event_schedules,id'],
             'qrcode' => ['required', 'string']

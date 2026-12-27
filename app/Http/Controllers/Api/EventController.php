@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Http\Controllers\Api\Concerns\MembatasiAkses;
 use App\Http\Controllers\Controller;
 use App\Models\Event;
 use Illuminate\Http\Request;
@@ -20,6 +21,8 @@ use Endroid\QrCode\Writer\PngWriter;
 
 class EventController extends Controller
 {
+    use MembatasiAkses;
+
     public function index(Request $request)
     {
         $items = Event::where(function ($query) use ($request) {
@@ -43,6 +46,8 @@ class EventController extends Controller
 
     public function settingCard(Request $request)
     {
+        $this->wajibIzin($request, 'update_event');
+
         try {
             $id = $request->input('id');
 
@@ -95,6 +100,8 @@ class EventController extends Controller
 
     function preview(Request $request)
     {
+        $this->wajibIzin($request, 'view_any_event');
+
         $event = Event::findOrFail(request('id'));
         // $event = Event::findOrFail($event_registration->event_id);
         // $imageName = Str::slug($event_registration->name) . '.' . "jpg";

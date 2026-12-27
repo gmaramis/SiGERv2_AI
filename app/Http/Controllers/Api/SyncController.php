@@ -47,7 +47,6 @@ class SyncController extends Controller
                     'id' => $user->id,
                     'nama' => $user->name,
                     'email' => $user->email,
-                    'password' => $user->password,
                     // Prioritas: Anggota (by Email) -> Custom Fields -> Null
                     'no_hp' => $anggotaFound ? $anggotaFound->no_telp : ($customFields['no_hp'] ?? $customFields['phone'] ?? null),
                     'tgl_lahir' => $anggotaFound ? $anggotaFound->tgl_lahir : ($customFields['tgl_lahir'] ?? $customFields['dob'] ?? null),

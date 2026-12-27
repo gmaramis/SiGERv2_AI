@@ -2,7 +2,9 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Http\Controllers\Api\Concerns\MembatasiAkses;
 use App\Http\Controllers\Controller;
+use App\Models\Anggota;
 use App\Models\Event;
 use Illuminate\Http\Request;
 use App\Models\EventRegistration;
@@ -25,8 +27,12 @@ use Endroid\QrCode\Writer\PngWriter;
 
 class EventRegistrationController extends Controller
 {
+    use MembatasiAkses;
+
     public function store(Request $request)
     {
+        $this->batasiId($request, Anggota::class, 'create_event::registration', 'id_anggota');
+
         $validator = Validator::make($request->all(), [
             'event_id' => ['required', 'integer', 'exists:events,id'],
             'id_anggota' => ['required', 'integer', 'exists:anggota,id'],
@@ -141,6 +147,7 @@ class EventRegistrationController extends Controller
 
     function cek(Request $request)
     {
+        $this->wajibIzin($request, 'view_any_event::registration', 'create_event::schedule::attendance');
 
         $validator = Validator::make($request->all(), [
             'qrcode' => ['required', 'string', 'max:2555']
@@ -191,6 +198,8 @@ class EventRegistrationController extends Controller
     function card(Request $request)
     {
         $event_registration = EventRegistration::findOrFail(request('id'));
+        $this->wajibPemilikAtauIzin($request, $event_registration->id_anggota, 'view_any_event::registration');
+
         $event = Event::findOrFail($event_registration->event_id);
         $imageName = Str::slug($event_registration->name) . '.' . "jpg";
 

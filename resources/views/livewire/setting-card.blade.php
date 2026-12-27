@@ -612,7 +612,9 @@
                 fetch('/api/setting-card', {
                         method: 'POST', // Metode permintaan HTTP
                         headers: {
-                            'Content-Type': 'application/json' // Jenis konten yang dikirimkan
+                            'Content-Type': 'application/json', // Jenis konten yang dikirimkan
+                            'Accept': 'application/json',
+                            'X-CSRF-TOKEN': '{{ csrf_token() }}'
                         },
                         body: JSON.stringify(data) // Mengubah objek menjadi string JSON
                     })
