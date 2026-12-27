@@ -68,6 +68,12 @@ return [
     'timezone' => env('APP_TIMEZONE', 'UTC'),
 
     /*
+    | Zona waktu gereja, dipakai untuk tanggal dan jam otomatis saat mencatat
+    | absensi ibadah walaupun zona waktu aplikasi/server berbeda.
+    */
+    'church_timezone' => env('CHURCH_TIMEZONE', 'Asia/Makassar'),
+
+    /*
     |--------------------------------------------------------------------------
     | Application Locale Configuration
     |--------------------------------------------------------------------------

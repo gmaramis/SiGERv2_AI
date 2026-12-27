@@ -2,12 +2,13 @@
 
 namespace App\Models;
 
+use App\Models\Concerns\CariNama;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class Anggota extends Model
 {
-    use HasFactory;
+    use CariNama, HasFactory;
 
     protected $table = 'anggota';
 
